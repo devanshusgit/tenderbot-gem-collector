@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8189191",
   "title": "Sealing Wax (V3) Conforming to IS 868",
   "description": "Sealing Wax (V3) Conforming to IS 868",
-  "organisation": "Indian Railways",
-  "ministry": "Ministry of Railways",
+  "organisation": "Diesel Loco Modernisation Works",
+  "ministry": "Ministry Of Railways",
   "department": "Indian Railways",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "Sealing Wax (V3) Conforming to IS 868",
   "quantity": 200,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T10:49:39+05:30",
   "closing_at": "2026-12-11T09:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 3
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/J7HV1-swG0GKRuig2xmyI-KhW8qcSfJx197uVcEM4gg",
+      "page": 3
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 5
     }
   ],
   "tags": [
@@ -34,5 +49,188 @@
   ],
   "source_fetched_at": "2026-11-28T05:13:46.931Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-12T09:00:00+05:30",
+  "office": "Diesel Loco Modernisation Works, Patiala",
+  "buyer_email": "amm2dmw@dmw.railnet.gov.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "tender_type": "Single Packet Bid",
+  "offer_validity": "120 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:05:18.085425+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "1399221c65c0619e54263b268bac60c10a77a42948123eae9db898dd38e1acde",
+  "document_pages": 5,
+  "eligibility": [
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 3,
+      "consignee": "Vivek Bhatia",
+      "address": "147003,Dy CMM/D-1 DMW",
+      "quantity": 200,
+      "quantity_label": "Quantity",
+      "delivery_days": 45
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 3,
+      "parameters": [
+        {
+          "group": "Specification",
+          "parameter": "Conforming to IS 868: 2026",
+          "value": "Yes"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Grade",
+          "value": "Grade 1"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Type",
+          "value": "Type 1"
+        },
+        {
+          "group": "Packaging",
+          "parameter": "Form",
+          "value": "Sticks"
+        },
+        {
+          "group": "Packaging",
+          "parameter": "Mass of each sealing wax",
+          "value": "500 gm, 1 kg, 4 kg, 10 kg"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 4,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods"
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8189191",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 11-12-2026 09:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 12-12-2026 09:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 120 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Indian Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Diesel Loco Modernisation Works",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Diesel Loco Modernisation Works, Patiala",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :cmm2@dmw.railnet.gov.in Buyer Email id: amm2dmw@dmw.railnet.gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 200",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Sealing Wax (V3) Conforming to IS 868 (Q3)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "tender_type",
+      "page": 1,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 3,
+      "quote": "Conforming to IS 868: 2026: Yes | Grade: Grade 1 | Type: Type 1 | Form: Sticks | Mass of each sealing wax: 500 gm, 1 kg, 4 kg, 10 kg",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "consignees",
+      "page": 3,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Vivek Bhatia | 147003,Dy CMM/D-1 DMW | 200 | 45",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 4,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10067920"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

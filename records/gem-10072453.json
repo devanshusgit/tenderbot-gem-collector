@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8193190",
   "title": "Electrocautery Machine (V2)",
   "description": "Electrocautery Machine (V2)",
-  "organisation": "Department of Military Affairs",
-  "ministry": "Ministry of Defence",
-  "department": "Department of Military Affairs",
+  "organisation": "Indian Air Force",
+  "ministry": "Ministry Of Defence",
+  "department": "Department Of Military Affairs",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Electrocautery Machine (V2)",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T09:55:44+05:30",
   "closing_at": "2026-12-17T10:00:00+05:30",
   "status": "active",
@@ -27,6 +27,26 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/XpTPb1UMGOP7XBFlgbaLvnozQWsB45DBz04tUuvbXe8",
+      "page": 4
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8193190/CLM0010/ATC_d91701ec-3317-4afa-b7a51795069206874_HODSURG@4AFH.pdf",
+      "page": 9
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 10
     }
   ],
   "tags": [
@@ -34,5 +54,418 @@
   ],
   "source_fetched_at": "2026-11-28T14:30:31.666Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-18T10:00:00+05:30",
+  "buyer_email": "protectspace.1@gov.in",
+  "emd_required": false,
+  "bidder_turnover_lakhs": 2.45,
+  "oem_turnover_lakhs": 8,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience: Yes | Partial | Experience - 3 year (s)",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 62,
+  "offer_validity": "180 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:09:20.120511+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "3b506c92e2b3c26bb610b8c09b7c955540bdbed76f97115a44143e9f58d4fe2b",
+  "document_pages": 10,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 2.45 Lakh (s) (GeM PDF, p. 1)",
+    "OEM average turnover (last 3 years): 8 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years Of Experience: Yes | Partial | Experience - 3 year (s) (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "Past performance: 50 % (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 6,
+      "consignee": "***********",
+      "address": "***********West Medinipur",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 20
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Microprocessor controlled Surgical Generator",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Type of Output of Electro Surgical Generator",
+          "value": "Monopolar and Bipolar outputs designed for all surgical procedures including general surgery, gynecology, minimal invasive surgery, Orthopaedic and Oral surgery"
+        },
+        {
+          "group": null,
+          "parameter": "Machine should be able to monitor changes in tissue impedance continuously and adjusts power",
+          "value": "Yes"
+        },
+        {
+          "group": null,
+          "parameter": "Low cut or equivalent mode of the Monopolar Out put",
+          "value": "For delicate tissue or Laparoscopic cases having at least power of 200 watts or more"
+        },
+        {
+          "group": null,
+          "parameter": "Pure cut mode of monopolar Out put",
+          "value": "For clean, precise cut in general surgery having at least power of 200 W or more"
+        },
+        {
+          "group": null,
+          "parameter": "Blend mode of Monopolar output cutting mode",
+          "value": "For cutting with homeostasis having at least power of 200W or more."
+        },
+        {
+          "group": null,
+          "parameter": "Adjustability of out put power indifferent cut modes",
+          "value": "Depending on tissue density by less than 15% or 5 w whichever is greater"
+        },
+        {
+          "group": null,
+          "parameter": "Number of coagulation modes available",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Maximum power in coagulation mode",
+          "value": "120 W or More"
+        },
+        {
+          "group": null,
+          "parameter": "Number of Bipolar modes available",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Maximum power of Bipolar mode",
+          "value": "70W or more"
+        },
+        {
+          "group": null,
+          "parameter": "Patient plate monitoring facility",
+          "value": "Yes"
+        },
+        {
+          "group": null,
+          "parameter": "Power efficiency",
+          "value": "95 or more"
+        },
+        {
+          "group": null,
+          "parameter": "Availibility of Advance Cutting modes",
+          "value": "For skin incision"
+        },
+        {
+          "group": null,
+          "parameter": "Audio visual alarm and deactivate output Facility if contact between patient and patient plate is not proper",
+          "value": "Yes"
+        },
+        {
+          "group": null,
+          "parameter": "Automatic stop facility in case of any error",
+          "value": "Yes"
+        },
+        {
+          "group": null,
+          "parameter": "Number of hand switch for monopolar mode",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Number of foot switch for monopolar mode",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Number of hand switch for Bipolar mode",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Number of foot switch for bipolar mode",
+          "value": "1"
+        },
+        {
+          "group": null,
+          "parameter": "Type of key board for power settings",
+          "value": "Touch screen"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Type of Display",
+          "value": "LED/LCD/TFT"
+        },
+        {
+          "group": null,
+          "parameter": "Display for power",
+          "value": "Individual display for Bipolar and Monopolar cut and Monopolar coagulation"
+        },
+        {
+          "group": null,
+          "parameter": "RF leakage current in mA",
+          "value": "?150"
+        },
+        {
+          "group": null,
+          "parameter": "Power supply",
+          "value": "230V (+/- 15%) 50Hz"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Number of Monopolar Foot Switch Provided",
+          "value": "1"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Number of Bipolar Foot Switch provided",
+          "value": "1"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Hand Switching Pencil",
+          "value": "Reusable"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Patient plate",
+          "value": "Reusable"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Number of Bipolar forceps provided",
+          "value": "1"
+        },
+        {
+          "group": "ACCESSORIES",
+          "parameter": "Number of Forceps cord provided",
+          "value": "1"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Compliance to Medical Device Rules (MDR) 2017 as amended till date",
+          "value": "Yes"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Manufacturing unit certification",
+          "value": "ISO:13485 (Latest)"
+        },
+        {
+          "group": "WARRANTY",
+          "parameter": "Warranty in years (Option of comprehensive warranty is available through bidding only, which if opted will supersede normal warranty in the catalogue)",
+          "value": "3, 4, 5 Or higher (year)"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 8,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Actual delivery (and Installation & Commissioning (if covered in scope of supply)) is to be done at following address AIR FORCE HOSPITAL KALAIKUNDA C/O AFS KALAIKUNDA MIDNAPORE,WEST BENGAL -721303 . . . 3. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card. b. Copy of GSTIN. c. Copy of Cancelled Cheque. d. Copy of EFT Mandate duly certified by Bank. 4. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 5. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support."
+    },
+    {
+      "page": 9,
+      "text": "6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. POINT WISE COMPLIANCE SHEET SHOULD BE UPLOADED BY THE SELLER IN ATC. OFFERED PRODUCTS S PECIFICATION DOCUMENT TO BE UPLOADED. 2. COMPLETE EQUIPMENT SHOULD HAVE 5 YEAR WARRANTY AND 5 YEARS CAMC AFTER EXPIRY OF WARRA NTY PERIOD. A COMPREHENSIVE LIST OF DISPOSABLE PART/ITEMS NOT COVERED UNDER WARRANTY OR CAMC IF ANY SHOULD BE PROVIDED. 3. CAMC TO BE PROVIDED A RATE NOT MORE THAN 5% OF THE COST OF THE EQUIPMENT/YEAR FOR 5 YEA RS, POST WARRANT PERIOD WITHOUT ANY ESCALATION. COST OF CAMC IS NOT COVERED UNDER CURRE NT PROCUREMENT. . 7. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8193190",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 17-12-2026 10:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 18-12-2026 10:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 180 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Defence",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Military Affairs",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Indian Air Force",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :healers.east@gov.in Buyer Email id: protectspace.1@gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Electrocautery Machine (V2) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 2.45 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "oem_turnover_lakhs",
+      "page": 1,
+      "quote": "(( 33 ))/OEM Average Turnover (Last 3 Years): 8 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience: Yes | Partial | Experience - 3 year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 50 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 3,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 3,
+      "quote": "() /Duration of ePBG required (Months).: 62",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Microprocessor controlled Surgical Generator: Yes",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Type of Output of Electro Surgical Generator: Monopolar and Bipolar outputs designed for all surgical procedures including general surgery, gynecology, minimal invasive surgery, Orthopaedic and Oral surgery | Machine should be able to monitor changes in tissue impedance continuously and adjusts power: Yes | Low cut or equivalent mode of the Monopolar Out put: For delicate tissue or Laparoscopic cases having at least power of 200 watts or more | Pure cut mode of monopolar Out put: For clean, precise cut in general surgery having at least power of 200 W or more | Blend mode of Monopolar output cutting mode: For cutting with homeostasis having at least power of 200W or more. | Adjustability of out put power indifferent cut modes: Depending on tissue density by less than 15% or 5 w whichever is greater | Number of coagulation modes available: 1 | Maximum power in coagulation mode: 120 W or More | Number of Bipolar modes available: 1 | Maximum power of Bipolar mode: 70W or more | Patient plate monitoring facility: Yes | Power efficiency: 95 or more | Availibility of Advance Cutting modes: For skin incision | Audio visual alarm and deactivate output Facility if contact between patient and patient plate is not proper: Yes | Automatic stop facility in case of any error: Yes | Number of hand switch for monopolar mode: 1 | Number of foot switch for monopolar mode: 1 | Number of hand switch for Bipolar mode: 1 | Number of foot switch for bipolar mode: 1 | Type of key board for power settings: Touch screen",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 6,
+      "quote": "Type of Display: LED/LCD/TFT | Display for power: Individual display for Bipolar and Monopolar cut and Monopolar coagulation | RF leakage current in mA: ?150 | Power supply: 230V (+/- 15%) 50Hz | Number of Monopolar Foot Switch Provided: 1 | Number of Bipolar Foot Switch provided: 1 | Hand Switching Pencil: Reusable | Patient plate: Reusable | Number of Bipolar forceps provided: 1 | Number of Forceps cord provided: 1 | Compliance to Medical Device Rules (MDR) 2017 as amended till date: Yes | Manufacturing unit certification: ISO:13485 (Latest) | Warranty in years (Option of comprehensive warranty is available through bidding only, which if opted will supersede normal warranty in the catalogue): 3, 4, 5 Or higher (year)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "consignees",
+      "page": 6,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | *********** | ***********West Medinipur | 1 | 20",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Actual delivery (and Installation & Commissioning (if covered in scope of supply)) is to be done at following address AIR FORCE HOSPITAL KALAIKUNDA C/O AFS KALAIKUNDA MIDNAPORE,WEST BENGAL -721303 . . . 3. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card. b. Copy of GSTIN. c. Copy of Cancelled Cheque. d. Copy of EFT Mandate duly certified by Bank. 4. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 5. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. POINT WISE COMPLIANCE SHEET SHOULD BE UPLOADED BY THE SELLER IN ATC. OFFERED PRODUCTS S PECIFICATION DOCUMENT TO BE UPLOADED. 2. COMPLETE EQUIPMENT SHOULD HAVE 5 YEAR WARRANTY AND 5 YEARS CAMC AFTER EXPIRY OF WARRA NTY PERIOD. A COMPREHENSIVE LIST OF DISPOSABLE PART/ITEMS NOT COVERED UNDER WARRANTY OR CAMC IF ANY SHOULD BE PROVIDED. 3. CAMC TO BE PROVIDED A RATE NOT MORE THAN 5% OF THE COST OF THE EQUIPMENT/YEAR FOR 5 YEA RS, POST WARRANT PERIOD WITHOUT ANY ESCALATION. COST OF CAMC IS NOT COVERED UNDER CURRE NT PROCUREMENT. . 7. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10072453"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

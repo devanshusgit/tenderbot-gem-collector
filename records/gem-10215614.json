@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8316911",
   "title": "Primary Current Injection Kit",
   "description": "Primary Current Injection Kit",
-  "organisation": "Power Development Department Jammu and Kashmir",
-  "ministry": "",
-  "department": "Power Development Department Jammu and Kashmir",
+  "organisation": "N/a",
+  "ministry": "Jammu & Kashmir",
+  "department": "Power Development Department Jammu And Kashmir",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Primary Current Injection Kit",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T10:09:28+05:30",
   "closing_at": "2026-12-07T12:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/RvZHLk-fbSs8EfOSFF-N1D1sKg-ie1RQ27cs_ev4aG0",
+      "page": 4
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8316911/CLM0010/injection_6bb36ff7-6a28-4e25-b83f1795667428070_Ajaz.mudasir.pdf",
+      "page": 5
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 7
     }
   ],
   "tags": [
@@ -34,5 +49,314 @@
   ],
   "source_fetched_at": "2026-11-27T15:47:08.500Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-08T12:00:00+05:30",
+  "office": "Office Of Superintending Engineer Procurement Sgr",
+  "buyer_email": "ajazmudasir@gmail.com",
+  "emd_required": false,
+  "bidder_turnover_lakhs": 2,
+  "oem_turnover_lakhs": 2,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 12,
+  "offer_validity": "40 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:08:30.927634+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "fa815e5ca181b48f4dbacfe738773f8d44d96d08bce9eef97ac157b7f5b43f51",
+  "document_pages": 7,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 2 Lakh (s) (GeM PDF, p. 1)",
+    "OEM average turnover (last 3 years): 2 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "Past performance: 10 % (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 5,
+      "consignee": "Vikas Hangloo",
+      "address": "190001,Office of the Electric Central Store Division Pampore Srinagar KPDCL Pin Code - 192121",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 30
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "GENERIC",
+          "parameter": "Output Current Ranges",
+          "value": "0 to 2000 A"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Description of store",
+          "value": "Primary Current Injection Kit for Substations, Primary Current Injection Kit for Substations (400 KV Current Transformer)"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Duty cycle, Minimum",
+          "value": "2.5 Minutes ON, 10 Minutes ON, 15 Minutes OFF, 20 Minutes OFF"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Open circuit voltage (in Volts)",
+          "value": "5, 6, 7, 12"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Continuous current control",
+          "value": "By variable AutoTransformer, By Digital microprocessor control"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Timer (in seconds)",
+          "value": "0 to 999, 0 to 9999"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Display",
+          "value": "LCD, LED, TFT"
+        },
+        {
+          "group": "GENERIC",
+          "parameter": "Display parameters",
+          "value": "Current, Voltage"
+        },
+        {
+          "group": "CONSTRUCTION",
+          "parameter": "Mobility of the kit",
+          "value": "Sturdy, Easily portable, Modular type, Weight of each module: < 50 Kg"
+        },
+        {
+          "group": "CONSTRUCTION",
+          "parameter": "Copper cable set for each unit",
+          "value": "2x10 m length, 120 Sq. mm cable size, 2x5m length, 240 sq.mm cable size, 2x10 m length, 480 Sq. mm cable size, 2x10 m length, 480 Sq. mm cable size with C-clamp at one end of both cables"
+        },
+        {
+          "group": "CONSTRUCTION",
+          "parameter": "Accessories for each unit",
+          "value": "Clamps, Connectors, Spare fuses, Power supply cable, Instruction manual, Calibration certificte"
+        },
+        {
+          "group": "CONSTRUCTION",
+          "parameter": "Extension board to connect input power supply cable of the kit",
+          "value": "Provided to suit current injection upto 765kV AIS Substation Equipments, No"
+        },
+        {
+          "group": "CONSTRUCTION",
+          "parameter": "Protection and Safety",
+          "value": "Fuses, MCB, ON Indications"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Demonstration and Commissioning at site",
+          "value": "Yes, No"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Agreed to provide necessary training for the user department Engineers for the supplied instruments (where kits is being supplied)",
+          "value": "Yes, No"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Agreed to furnish after sales service details with documentary evidence of having established mechanism in India for prompt services",
+          "value": "Yes, No"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 5,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8316911",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 07-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 08-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 40 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Jammu & Kashmir",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Power Development Department Jammu And Kashmir",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: N/a",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Office Of Superintending Engineer Procurement Sgr",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :epc.2ndsrinagar@jk.gov.in Buyer Email id: ajazmudasir@gmail.com",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Primary Current Injection Kit (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 2 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "oem_turnover_lakhs",
+      "page": 1,
+      "quote": "(( 33 ))/OEM Average Turnover (Last 3 Years): 2 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 10 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 3,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 3,
+      "quote": "() /Duration of ePBG required (Months).: 12",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Output Current Ranges: 0 to 2000 A | Description of store: Primary Current Injection Kit for Substations, Primary Current Injection Kit for Substations (400 KV Current Transformer) | Duty cycle, Minimum: 2.5 Minutes ON, 10 Minutes ON, 15 Minutes OFF, 20 Minutes OFF | Open circuit voltage (in Volts): 5, 6, 7, 12 | Continuous current control: By variable AutoTransformer, By Digital microprocessor control | Timer (in seconds): 0 to 999, 0 to 9999 | Display: LCD, LED, TFT | Display parameters: Current, Voltage | Mobility of the kit: Sturdy, Easily portable, Modular type, Weight of each module: < 50 Kg | Copper cable set for each unit: 2x10 m length, 120 Sq. mm cable size, 2x5m length, 240 sq.mm cable size, 2x10 m length, 480 Sq. mm cable size, 2x10 m length, 480 Sq. mm cable size with C-clamp at one end of both cables | Accessories for each unit: Clamps, Connectors, Spare fuses, Power supply cable, Instruction manual, Calibration certificte | Extension board to connect input power supply cable of the kit: Provided to suit current injection upto 765kV AIS Substation Equipments, No | Protection and Safety: Fuses, MCB, ON Indications | Demonstration and Commissioning at site: Yes, No | Agreed to provide necessary training for the user department Engineers for the supplied instruments (where kits is being supplied): Yes, No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Agreed to furnish after sales service details with documentary evidence of having established mechanism in India for prompt services: Yes, No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Vikas Hangloo | 190001,Office of the Electric Central Store Division Pampore Srinagar KPDCL Pin Code - 192121 | 1 | 30",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10215614"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

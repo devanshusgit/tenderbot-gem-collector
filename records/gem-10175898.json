@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8282579",
   "title": "FPGA Development and Evaluation Board",
   "description": "FPGA Development and Evaluation Board",
-  "organisation": "Department of Space",
-  "ministry": "Department of Space",
-  "department": "Department of Space",
+  "organisation": "Indian Space Research Organization",
+  "ministry": "Department Of Space",
+  "department": "Department Of Space",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "FPGA Development and Evaluation Board",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T09:28:30+05:30",
   "closing_at": "2026-12-16T15:00:00+05:30",
   "status": "active",
@@ -27,6 +27,31 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "name": "View Document",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/documentdownload/10175898/1794896051.pdf",
+      "page": 3
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/fYAMNPMzYy2hDTQYQ7McMfZmO5epp2O8J__kTy9fLoc",
+      "page": 4
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8282579/CLM0010/FPGA_bf594248-012c-4290-af281795584491205_psole_gpa.doc",
+      "page": 8
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 10
     }
   ],
   "tags": [
@@ -34,5 +59,376 @@
   ],
   "source_fetched_at": "2026-11-28T14:29:47.901Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-17T15:00:00+05:30",
+  "office": "Laboratory For Electrooptics Systems",
+  "buyer_email": "buycon16.isro.ka@gembuyer.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Single Packet Bid",
+  "epbg_percentage": 3,
+  "epbg_duration_months": 14,
+  "offer_validity": "180 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:10:21.784134+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "41f2d9f12137a6a5b34d25cb50f5b4f2f1dd0e93e74a39ececa99d3f1fbb4cae",
+  "document_pages": 10,
+  "eligibility": [
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 5,
+      "consignee": "Simsan P K",
+      "address": "560058,Laboratory for Electro- Optics Systems (LEOS) First Cross, First Phase Peenya Industrial Estate",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 60
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Processor",
+          "parameter": "APU",
+          "value": "Quad A53, NA"
+        },
+        {
+          "group": "Processor",
+          "parameter": "GPU",
+          "value": "Yes"
+        },
+        {
+          "group": "Processor",
+          "parameter": "Main Memory",
+          "value": "DDR4, 4GB, 2133 MT/s, upgradeable"
+        },
+        {
+          "group": "Processor",
+          "parameter": "RPU",
+          "value": "No"
+        },
+        {
+          "group": "Processor",
+          "parameter": "Video Codec",
+          "value": "Yes"
+        },
+        {
+          "group": "Programmable Logic",
+          "parameter": "# of logic cells",
+          "value": "85K"
+        },
+        {
+          "group": "Programmable Logic",
+          "parameter": "# of DSP SLICE",
+          "value": "90"
+        },
+        {
+          "group": "Programmable Logic",
+          "parameter": "# of MMCM",
+          "value": "4"
+        },
+        {
+          "group": "Peripheral Connectivity",
+          "parameter": "USB 2.0 Host",
+          "value": "NA"
+        },
+        {
+          "group": "Peripheral Connectivity",
+          "parameter": "MiniPCIe / mSATA dual slot",
+          "value": "No"
+        },
+        {
+          "group": "Peripheral Connectivity",
+          "parameter": "USB Type-C 3.1 Gen1 Dual-Role Device",
+          "value": "Yes"
+        },
+        {
+          "group": "Network Connectivity",
+          "parameter": "On-board Wi-Fi",
+          "value": "Yes"
+        },
+        {
+          "group": "Network Connectivity",
+          "parameter": "SFP+ 10G Ethernet",
+          "value": "No"
+        },
+        {
+          "group": "Network Connectivity",
+          "parameter": "WLAN / WWAN / LoRa",
+          "value": "No"
+        },
+        {
+          "group": "Network Connectivity",
+          "parameter": "Ethernet 1G w/ IEEE 1588",
+          "value": "Yes"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Flash",
+          "value": "128 Mib"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "SSD",
+          "value": "No"
+        },
+        {
+          "group": null,
+          "parameter": "SD",
+          "value": "NA"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "HDMI Source",
+          "value": "Yes"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "Audio Codec",
+          "value": "Yes"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "HDMI Sink",
+          "value": "Yes"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "DisplayPort",
+          "value": "Yes"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "Pcam",
+          "value": "No"
+        },
+        {
+          "group": "Multimedia",
+          "parameter": "Camera",
+          "value": "NA"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "High-speed - FMC Gigabit",
+          "value": "No"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "Mid-speed - SYZYGY",
+          "value": "No"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "Low speed - Pmod",
+          "value": "NA"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "Mid-speed - FMC",
+          "value": "No"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "FMC",
+          "value": "NA"
+        },
+        {
+          "group": "Additional Parameters",
+          "parameter": "Additional Info",
+          "value": "Manufacturers Authorization Letter"
+        },
+        {
+          "group": "Additional Parameters",
+          "parameter": "Power",
+          "value": "USB"
+        },
+        {
+          "group": "Warranty/Service",
+          "parameter": "Warranty",
+          "value": "1.0 Or higher (year)"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 6,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Warranty Warranty period of the supplied products shall be as given in specifications from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 4. Generic Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is lower), subject to the maximum of quoted GST %. 5. Generic Data Sheet of the product(s) offered in the bid, are to be uploaded along with the bid documents. Buyers can match and verify the Data Sheet with the product specifications offered. In case of any unexplained mismatch of technical parameters, the bid is liable for rejection. 6. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 7. Generic The buyer organization is an institution eligible for concessional rates of GST as notified by the Government of India. The goods for which bids have been invited fall under classification of GST concession and the conditions for eligibility of concession are met by the institution. A certificate to this effect will be issued by Buyer to the Seller after award of the Contract. Sellers are requested to submit their bids after accounting for the Concessional rate of GST. Applicable Concessional rate of GST : 5 % Notification No.and date : 06/2018 & 07/2018 dated 25/01/2018"
+    },
+    {
+      "page": 7,
+      "text": "8. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Tender Terms & Conditions 1) As per Tender Terms the Liquidated Damages: if the vendor fails to deliver the items on or b efore the agreed date, purchase will recover as Liquidated Damages @0.5% per week or part there of subject to a maximum of 10% of the order value. 2) Liquidated Damage: The time and date stipulated in the contract for completion of the work shall be deemed to be the essence of the contract. If the Contractor fails to deliver the Stores within the time specified in the Contract or any extension thereof or if the Contractor fails to maintain the required progress or comply with the relevant provisions of the general conditio ns of contract or special conditions of contract, if any and clear the site on or before the contr act or extended date of completion, the Purchaser shall, without prejudice to any other right or remedy available under the law to Purchaser on account of such breach, recover from the Contractor as Liquidated Damages a sum one half of one percent [0.5 percent] of the Contrac t price of the undelivered Stores for each calendar week of delay or part thereof. The total Liq uidated Damages shall not exceed Ten percent [10 percent] of the Contract price of the unit or units so delayed. Adherence and acceptance to this Clause is Compulsory or otherwise the Tender will be rejected. In case of delay in delivery of the Stores beyond the delivery date sti pulated in the Purchase Order/Contract or any extension thereof, such Stores shall be receive d without prejudice to the right of the Purchaser to claim Liquidated Damages and without pr ejudice to the terms and conditions of the Purchase Order/Contract. 3) In this tender either the Indian agent on behalf of the principal/OEM or the principal /OEM its elf can bid, but both cannot bid simultaneously for the same item. Indian agents while quotin g on behalf of their principals shall provide necessary latest authorisation letter obtained fro m their principals/manufacturers. 2.If an agent submits bid on behalf of the principal/OEM, th e same agent shall not submit a bid on behalf of another principal/OEM in this tender for the same item. If submitted, all offers will be liable for rejection. 4) AS PER GOVERNMENT OF INDIA, MINISTRY OF FINANCE ORDER (PUBLIC PROCUREMENT NO 1) DATED 23 JULY, 2020, ANY BIDDER FROM A COUNTRY WHICH SHARES A LAND BORDER WI TH INDIA WILL BE ELIGIBLE TO BID IN ANY PROCUREMENT WEATHER OF GOODS, SERVICE (IN CLUDING CONSULTANCY SERVICES AND NON CONSULTANCY SERVICES) OR WORKS (INCLUDI NG TURNKEY PROJECTS) ONLY IF THE BIDDER IS REGISTERED WITH THE COMPETENT AUTHOR ITIES. DEPARTMENT OF INDUSTRY AND INTERNAL TRADE (DPIIT) NEW DELHI 5) ii. False declarations will be in breach of the code of Integrity under Rule 175(1)(i)(h) of the General Financial Rules (GFR) for which a bidder or its successors can be debarred for up to t wo years as per Rule 151 (iii) of the general Financial Rules along with such other actions as may be permissible under Law. A supplier who has been debarred by any procuring entry for violation of this order shall not be eligible for preference under this order for procurement by any other procuring entity for the duration of the debarment. The debarment for such other p rocuring entities shall take effect prospectively from the date on which it comes to the notice of other procurement entities, in the manner prescribed. 6) Product Scope shall offer only standard and catalogued product for Equipment / Spares Car ds / assemblies. If the above offered Equipment / Cards / Assemblies are under development / to be developed the bid will not be considered. 7) The percentage of local content should be specifically mentioned in the offer, without which it will be summarily rejected 8) PAYMENT TERM: OUR NORMAL PAYMENT TERMS IS 100% PAYMENT WITHIN 30 DAYS AFTER RECEIPT AND ACCEPTANCE OF MATERIALS. NOTE: Bidders shall fill and submit Commercial compliance statement and Land border sharing declaration as per attached format in ATC in their letterhead without which yo ur offer will not be considered."
+    },
+    {
+      "page": 8,
+      "text": ". 9. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8282579",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 16-12-2026 15:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 17-12-2026 15:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 180 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Department Of Space",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Space",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Indian Space Research Organization",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Laboratory For Electrooptics Systems",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :buyer233.isro.ka@nic.in Buyer Email id: buycon16.isro.ka@gembuyer.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: FPGA Development and Evaluation Board (Q3) ( PAC Only )",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Compliance of BoQ specification and supporting document *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 2,
+      "quote": "(%)/ePBG Percentage(%): 3.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 2,
+      "quote": "() /Duration of ePBG required (Months).: 14",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "APU: Quad A53, NA | GPU: Yes | Main Memory: DDR4, 4GB, 2133 MT/s, upgradeable | RPU: No | Video Codec: Yes | # of logic cells: 85K | # of DSP SLICE: 90 | # of MMCM: 4 | USB 2.0 Host: NA | MiniPCIe / mSATA dual slot: No | USB Type-C 3.1 Gen1 Dual-Role Device: Yes | On-board Wi-Fi: Yes | SFP+ 10G Ethernet: No | WLAN / WWAN / LoRa: No | Ethernet 1G w/ IEEE 1588: Yes | Flash: 128 Mib",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "SSD: No | SD: NA | HDMI Source: Yes | Audio Codec: Yes | HDMI Sink: Yes | DisplayPort: Yes | Pcam: No | Camera: NA | High-speed - FMC Gigabit: No | Mid-speed - SYZYGY: No | Low speed - Pmod: NA | Mid-speed - FMC: No | FMC: NA | Additional Info: Manufacturers Authorization Letter | Power: USB | Warranty: 1.0 Or higher (year)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Simsan P K | 560058,Laboratory for Electro- Optics Systems (LEOS) First Cross, First Phase Peenya Industrial Estate | 1 | 60",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Warranty Warranty period of the supplied products shall be as given in specifications from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 4. Generic Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is lower), subject to the maximum of quoted GST %. 5. Generic Data Sheet of the product(s) offered in the bid, are to be uploaded along with the bid documents. Buyers can match and verify the Data Sheet with the product specifications offered. In case of any unexplained mismatch of technical parameters, the bid is liable for rejection. 6. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 7. Generic The buyer organization is an institution eligible for concessional rates of GST as notified by the Government of India. The goods for which bids have been invited fall under classification of GST concession and the conditions for eligibility of concession are met by the institution. A certificate to this effect will be issued by Buyer to the Seller after award of the Contract. Sellers are requested to submit their bids after accounting for the Concessional rate of GST. Applicable Concessional rate of GST : 5 % Notification No.and date : 06/2018 & 07/2018 dated 25/01/2018",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 7,
+      "quote": "8. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Tender Terms & Conditions 1) As per Tender Terms the Liquidated Damages: if the vendor fails to deliver the items on or b efore the agreed date, purchase will recover as Liquidated Damages @0.5% per week or part there of subject to a maximum of 10% of the order value. 2) Liquidated Damage: The time and date stipulated in the contract for completion of the work shall be deemed to be the essence of the contract. If the Contractor fails to deliver the Stores within the time specified in the Contract or any extension thereof or if the Contractor fails to maintain the required progress or comply with the relevant provisions of the general conditio ns of contract or special conditions of contract, if any and clear the site on or before the contr act or extended date of completion, the Purchaser shall, without prejudice to any other right or remedy available under the law to Purchaser on account of such breach, recover from the Contractor as Liquidated Damages a sum one half of one percent [0.5 percent] of the Contrac t price of the undelivered Stores for each calendar week of delay or part thereof. The total Liq uidated Damages shall not exceed Ten percent [10 percent] of the Contract price of the unit or units so delayed. Adherence and acceptance to this Clause is Compulsory or otherwise the Tender will be rejected. In case of delay in delivery of the Stores beyond the delivery date sti pulated in the Purchase Order/Contract or any extension thereof, such Stores shall be receive d without prejudice to the right of the Purchaser to claim Liquidated Damages and without pr ejudice to the terms and conditions of the Purchase Order/Contract. 3) In this tender either the Indian agent on behalf of the principal/OEM or the principal /OEM its elf can bid, but both cannot bid simultaneously for the same item. Indian agents while quotin g on behalf of their principals shall provide necessary latest authorisation letter obtained fro m their principals/manufacturers. 2.If an agent submits bid on behalf of the principal/OEM, th e same agent shall not submit a bid on behalf of another principal/OEM in this tender for the same item. If submitted, all offers will be liable for rejection. 4) AS PER GOVERNMENT OF INDIA, MINISTRY OF FINANCE ORDER (PUBLIC PROCUREMENT NO 1) DATED 23 JULY, 2020, ANY BIDDER FROM A COUNTRY WHICH SHARES A LAND BORDER WI TH INDIA WILL BE ELIGIBLE TO BID IN ANY PROCUREMENT WEATHER OF GOODS, SERVICE (IN CLUDING CONSULTANCY SERVICES AND NON CONSULTANCY SERVICES) OR WORKS (INCLUDI NG TURNKEY PROJECTS) ONLY IF THE BIDDER IS REGISTERED WITH THE COMPETENT AUTHOR ITIES. DEPARTMENT OF INDUSTRY AND INTERNAL TRADE (DPIIT) NEW DELHI 5) ii. False declarations will be in breach of the code of Integrity under Rule 175(1)(i)(h) of the General Financial Rules (GFR) for which a bidder or its successors can be debarred for up to t wo years as per Rule 151 (iii) of the general Financial Rules along with such other actions as may be permissible under Law. A supplier who has been debarred by any procuring entry for violation of this order shall not be eligible for preference under this order for procurement by any other procuring entity for the duration of the debarment. The debarment for such other p rocuring entities shall take effect prospectively from the date on which it comes to the notice of other procurement entities, in the manner prescribed. 6) Product Scope shall offer only standard and catalogued product for Equipment / Spares Car ds / assemblies. If the above offered Equipment / Cards / Assemblies are under development / to be developed the bid will not be considered. 7) The percentage of local content should be specifically mentioned in the offer, without which it will be summarily rejected 8) PAYMENT TERM: OUR NORMAL PAYMENT TERMS IS 100% PAYMENT WITHIN 30 DAYS AFTER RECEIPT AND ACCEPTANCE OF MATERIALS. NOTE: Bidders shall fill and submit Commercial compliance statement and Land border sharing declaration as per attached format in ATC in their letterhead without which yo ur offer will not be considered.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": ". 9. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10175898"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

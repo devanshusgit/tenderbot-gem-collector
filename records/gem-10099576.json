@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8216553",
   "title": "Digital Multimeter (V2)",
   "description": "Digital Multimeter (V2)",
-  "organisation": "Department of Atomic Energy",
-  "ministry": "Department of Atomic Energy",
-  "department": "Department of Atomic Energy",
+  "organisation": "Directorate Of Purchase And Stores",
+  "ministry": "Department Of Atomic Energy",
+  "department": "Department Of Atomic Energy",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Digital Multimeter (V2)",
   "quantity": 25,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-25T17:24:45+05:30",
   "closing_at": "2026-12-07T17:00:00+05:30",
   "status": "active",
@@ -27,6 +27,26 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 3
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/-4a7Y4cbHg5xIndXVDEYXnCmgais5tqcnkqInpeezgg",
+      "page": 3
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Oct/GEM_2026_B_8216553/CLM0010/HINDRANCE_8a650a26-5e45-4e07-8db31793268426549_apod3.pdf",
+      "page": 6
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261125",
+      "page": 7
     }
   ],
   "tags": [
@@ -34,5 +54,337 @@
   ],
   "source_fetched_at": "2026-11-27T16:03:56.073Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-08T17:00:00+05:30",
+  "office": "Directorate Of Purchase And Stores",
+  "buyer_email": "apod3@dpsdae.gov.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Experience Criteria,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "offer_validity": "90 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:32:31.298639+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "8ec8bc2ec53262105c9e47a0ef44411cd4a080f2cba9105a0beb4e489a31ae87",
+  "document_pages": 7,
+  "eligibility": [
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 5,
+      "consignee": "Dattatray Ashok Vispute",
+      "address": "400085,Material Receipt Cell (MRC), North Gate, Central Stores Unit, BARC, TROMBAY, MUMBAI",
+      "quantity": 25,
+      "quantity_label": "Quantity",
+      "delivery_days": 60
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 3,
+      "parameters": [
+        {
+          "group": "General Specification",
+          "parameter": "Type",
+          "value": "Handheld"
+        },
+        {
+          "group": "General Specification",
+          "parameter": "Display (Digits)",
+          "value": "3.5"
+        },
+        {
+          "group": "General Specification",
+          "parameter": "Measurement Type",
+          "value": "True RMS"
+        },
+        {
+          "group": "General Specification",
+          "parameter": "Display Count",
+          "value": "6000"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Voltage",
+          "value": "1000 V"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Voltage Accuracy",
+          "value": "0.5 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Voltage Resolution",
+          "value": "100 mV"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Voltage",
+          "value": "1000 V"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Voltage Accuracy",
+          "value": "1 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Voltage Resolution",
+          "value": "1 mV"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Current",
+          "value": "10 A"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Current Accuracy",
+          "value": "1.5 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "DC Current Resolution",
+          "value": "10 mA"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Current",
+          "value": "10 A"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Current Accuracy",
+          "value": "1.5 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "AC Current Resolution",
+          "value": "100 mA"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Resistance",
+          "value": "60 M?"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Resistance Accuracy",
+          "value": "2 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Resistance Resolution",
+          "value": "100 ?"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Capacitance Range (Micro farad)",
+          "value": "1 to 100"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Capacitance Accuracy",
+          "value": "5 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Capacitance Resolution",
+          "value": "1 nF"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Frequency",
+          "value": "10000 kHz"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Frequency Accuracy",
+          "value": "0.1 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Frequency Resolution",
+          "value": "10 Hz"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Temperature Range",
+          "value": "-50 to 1000 °C"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Temperature Accuracy",
+          "value": "2 %"
+        },
+        {
+          "group": "Electrical Measurement",
+          "parameter": "Temperature Resolution",
+          "value": "1 °C"
+        },
+        {
+          "group": "Power Supply",
+          "parameter": "Power Supply",
+          "value": "AA Battery"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 5,
+      "text": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 2. Warranty Warranty period of the supplied products shall be 1 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses FILE REFERENCE NO.: DPS/CPU/04/D3/5727 BIDDER SHALL MENTION FILE NO. DPS/CPU/04/D3/5727 FOR ALL FUTURE CORRESPONDENCE TO BE DONE WITH THIS DEPARTMENT PERTAINING TO THIS BID. 1. THE SUPPLIER SHALL BE LIABLE TO FOLLOW THE SECURITY FORMALITIES OF THE DEPARTMENT. THE D RIVER OF THE VEHICLE & THE PERSON ACCOMPANYING SHOULD HAVE VALID ID PROOF/PAN CARD WITHO UT WHICH THEY CANNOT ENTER BARC PREMISES. ELECTRONIC EQUIPMENTS LIKE MOBILE PHONES, CAME RAS, PEN DRIVES, SIM CARDS, MUSIC PLAYERS ETC ARE NOT ALLOWED. IF GPRS SYSTEM IS INSTALLED IN THE VEHICLE THE DECLARATION IN THIS REGARD TO BE SEND TO CSU EACH TIME AND THE SAME SHALL BE DEACTIVATED BEFORE ENTERING NORTH GATE, BARC. 2. ALL THE DOCUMENTS UPLOADED SHOULD BE ON THE BIDDER'S LETTERHEAD. DOCUMENTS CLEARLY SP ECIFYING THE ACCEPTANCE OF ALL THE TECHNICAL SPECIFICATIONS, ADDITIONAL SPECIFICATION PARAME TERS AND TERMS & CONDITIONS SHOULD BE UPLOADED 3. IN THE EVENT OF AN ORDER, MATERIAL SHOULD BE DELIVERED TO ASSISTANT STORES OFFICER, MATE RIAL RECEIVING CELL, BARC NORTH GATE, TROMBAY, MUMBAI – 400 085. SMALL PACKAGES WILL BE RECE IVED AT THE “RECEIPT SHED” ADJACENT TO THE NORTH GATE, BARC, TROMBAY BETWEEN 1000 HOURS T O 1530 HOURS ON ALL WORKING DAYS WHILE HEAVY AND BULKY MATERIAL WILL HAVE TO BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, TROMBAY. IN ORDER TO DETERMINE WHICH MATERIAL SHO ULD BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, THE PERSON / TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIAIBLY REPORT TO THE STOREKEE PER INCHARGE, RECEIPT SHED, ADJACENT TO NORTH GATE, BARC, TROMBAY FOR APPROPRIATE DECISION . THE PACKAGES AGAINST THE CONSIGNMENTS BEING SUPPLIED SHOULD INVARIABLY CONTAIN GEM CONT RACT NUMBER ALONGWITH OTHER RELEVANT DETAILS. THE PERSON/TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIABLY C"
+    },
+    {
+      "page": 6,
+      "text": "ALL ON/REPORT TO THE STORE KEEPER INCHARGE, RECEIPT SHED ADJACENT TO NORTH GATE, BARC, TRO MBAY FOR APPROPRIATE DECISION. 4. VECHICLES WITH GPS FACILITY WILL NOT BE ALLOWED ENTRY INSIDE PURCHASER’S PREMISES. IN VIEW OF THE ABOVE, THE CONSIGNMENTS SHOULD BE DISPATCHED ONLY THROUGH VEHICLES WITHOUT GPS S YSTEM. OURS BEING A GOVERNMENT OF INDIA DEPARTMENT NOT ENGAGED IN ANY COMMERCIAL ACTIVITY AND D O NOT AVAIL INPUT TAX CREDIT, GST NO. IS NOT APPLICABLE FOR INLAND TRANSACTION. 5. NOTE TO BIDDER:- IN THE EVENT OF ORDER, THE CONTRACTOR SHOULD SUPPLY THE MATERIAL WITHIN THE ORIGINAL DELIV ERY PERIOD MENTIONED IN THE CONTRACT. IF NOT, THE HINDRANCE REGISTER SHOULD BE SUBMITTED WHICH IS MANDATORY DOCUMENT FOR CONSIDERATION OF GRANTING DP EXTENSION (IF REQUIRED). THE CONTRACTOR IS REQUIRED TO MAINTAIN HINDRANCE REGISTER FOR REPORTING HINDRANCE, IF ANY , WHILE EXECUTING THE WORK, AS PER ANNEXURE-X. THE CONTRACTOR SHALL GET RECORD OF HINDRA NCES IN THE HINDRANCE REGISTER(S) APPROVED/ ENDORSED BY THE PURCHASER. SUCH HINDRANCE IN THE WORK ENDORSED BY THE PURCHASER WILL ONLY BE TAKEN INTO CONSIDERATION FOR GRANTING D ELIVERY DATE RE-FIXATION. . 4. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8216553",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 07-12-2026 17:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 08-12-2026 17:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 90 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :hod_dps_gem@dpsdae.gov.in Buyer Email id: apod3@dpsdae.gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 25",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Digital Multimeter (V2) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Experience Criteria,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 3,
+      "quote": "Type: Handheld | Display (Digits): 3.5 | Measurement Type: True RMS | Display Count: 6000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "DC Voltage: 1000 V | DC Voltage Accuracy: 0.5 % | DC Voltage Resolution: 100 mV | AC Voltage: 1000 V | AC Voltage Accuracy: 1 % | AC Voltage Resolution: 1 mV | DC Current: 10 A | DC Current Accuracy: 1.5 % | DC Current Resolution: 10 mA | AC Current: 10 A | AC Current Accuracy: 1.5 % | AC Current Resolution: 100 mA | Resistance: 60 M? | Resistance Accuracy: 2 % | Resistance Resolution: 100 ? | Capacitance Range (Micro farad): 1 to 100 | Capacitance Accuracy: 5 % | Capacitance Resolution: 1 nF | Frequency: 10000 kHz | Frequency Accuracy: 0.1 % | Frequency Resolution: 10 Hz | Temperature Range: -50 to 1000 °C | Temperature Accuracy: 2 % | Temperature Resolution: 1 °C | Power Supply: AA Battery",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Dattatray Ashok Vispute | 400085,Material Receipt Cell (MRC), North Gate, Central Stores Unit, BARC, TROMBAY, MUMBAI | 25 | 60",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 2. Warranty Warranty period of the supplied products shall be 1 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses FILE REFERENCE NO.: DPS/CPU/04/D3/5727 BIDDER SHALL MENTION FILE NO. DPS/CPU/04/D3/5727 FOR ALL FUTURE CORRESPONDENCE TO BE DONE WITH THIS DEPARTMENT PERTAINING TO THIS BID. 1. THE SUPPLIER SHALL BE LIABLE TO FOLLOW THE SECURITY FORMALITIES OF THE DEPARTMENT. THE D RIVER OF THE VEHICLE & THE PERSON ACCOMPANYING SHOULD HAVE VALID ID PROOF/PAN CARD WITHO UT WHICH THEY CANNOT ENTER BARC PREMISES. ELECTRONIC EQUIPMENTS LIKE MOBILE PHONES, CAME RAS, PEN DRIVES, SIM CARDS, MUSIC PLAYERS ETC ARE NOT ALLOWED. IF GPRS SYSTEM IS INSTALLED IN THE VEHICLE THE DECLARATION IN THIS REGARD TO BE SEND TO CSU EACH TIME AND THE SAME SHALL BE DEACTIVATED BEFORE ENTERING NORTH GATE, BARC. 2. ALL THE DOCUMENTS UPLOADED SHOULD BE ON THE BIDDER'S LETTERHEAD. DOCUMENTS CLEARLY SP ECIFYING THE ACCEPTANCE OF ALL THE TECHNICAL SPECIFICATIONS, ADDITIONAL SPECIFICATION PARAME TERS AND TERMS & CONDITIONS SHOULD BE UPLOADED 3. IN THE EVENT OF AN ORDER, MATERIAL SHOULD BE DELIVERED TO ASSISTANT STORES OFFICER, MATE RIAL RECEIVING CELL, BARC NORTH GATE, TROMBAY, MUMBAI – 400 085. SMALL PACKAGES WILL BE RECE IVED AT THE “RECEIPT SHED” ADJACENT TO THE NORTH GATE, BARC, TROMBAY BETWEEN 1000 HOURS T O 1530 HOURS ON ALL WORKING DAYS WHILE HEAVY AND BULKY MATERIAL WILL HAVE TO BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, TROMBAY. IN ORDER TO DETERMINE WHICH MATERIAL SHO ULD BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, THE PERSON / TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIAIBLY REPORT TO THE STOREKEE PER INCHARGE, RECEIPT SHED, ADJACENT TO NORTH GATE, BARC, TROMBAY FOR APPROPRIATE DECISION . THE PACKAGES AGAINST THE CONSIGNMENTS BEING SUPPLIED SHOULD INVARIABLY CONTAIN GEM CONT RACT NUMBER ALONGWITH OTHER RELEVANT DETAILS. THE PERSON/TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIABLY C",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "ALL ON/REPORT TO THE STORE KEEPER INCHARGE, RECEIPT SHED ADJACENT TO NORTH GATE, BARC, TRO MBAY FOR APPROPRIATE DECISION. 4. VECHICLES WITH GPS FACILITY WILL NOT BE ALLOWED ENTRY INSIDE PURCHASER’S PREMISES. IN VIEW OF THE ABOVE, THE CONSIGNMENTS SHOULD BE DISPATCHED ONLY THROUGH VEHICLES WITHOUT GPS S YSTEM. OURS BEING A GOVERNMENT OF INDIA DEPARTMENT NOT ENGAGED IN ANY COMMERCIAL ACTIVITY AND D O NOT AVAIL INPUT TAX CREDIT, GST NO. IS NOT APPLICABLE FOR INLAND TRANSACTION. 5. NOTE TO BIDDER:- IN THE EVENT OF ORDER, THE CONTRACTOR SHOULD SUPPLY THE MATERIAL WITHIN THE ORIGINAL DELIV ERY PERIOD MENTIONED IN THE CONTRACT. IF NOT, THE HINDRANCE REGISTER SHOULD BE SUBMITTED WHICH IS MANDATORY DOCUMENT FOR CONSIDERATION OF GRANTING DP EXTENSION (IF REQUIRED). THE CONTRACTOR IS REQUIRED TO MAINTAIN HINDRANCE REGISTER FOR REPORTING HINDRANCE, IF ANY , WHILE EXECUTING THE WORK, AS PER ANNEXURE-X. THE CONTRACTOR SHALL GET RECORD OF HINDRA NCES IN THE HINDRANCE REGISTER(S) APPROVED/ ENDORSED BY THE PURCHASER. SUCH HINDRANCE IN THE WORK ENDORSED BY THE PURCHASER WILL ONLY BE TAKEN INTO CONSIDERATION FOR GRANTING D ELIVERY DATE RE-FIXATION. . 4. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10099576"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

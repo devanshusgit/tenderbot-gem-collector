@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8315070",
   "title": "165626,U103.02. 0200,U103.02. 0300",
   "description": "165626,U103.02. 0200,U103.02. 0300",
-  "organisation": "Department of Defence Production",
-  "ministry": "Ministry of Defence",
-  "department": "Department of Defence Production",
+  "organisation": "Hindustan Aeronautics Limited (hal)",
+  "ministry": "Ministry Of Defence",
+  "department": "Department Of Defence Production",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "165626,U103.02. 0200,U103.02. 0300",
   "quantity": 76,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-25T15:59:25+05:30",
   "closing_at": "2026-12-16T16:00:00+05:30",
   "status": "active",
@@ -27,6 +27,31 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "Buyer technical specification",
+      "url": "https://mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/1273753/54/78/703/CatalogAttrs/SpecificationDocument/2026/11/25/123_2026-11-25-15-49-17_e3ea6d9a7d4ff74f1c052a070b233bfb.pdf",
+      "page": 4
+    },
+    {
+      "name": "Buyer technical specification",
+      "url": "https://mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/1273753/54/78/703/CatalogAttrs/SpecificationDocument/2026/11/25/123_2026-11-25-15-51-56_c63d247df39ff986fe3a197bab68464a.pdf",
+      "page": 5
+    },
+    {
+      "name": "Buyer technical specification",
+      "url": "https://mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/1273753/54/78/703/CatalogAttrs/SpecificationDocument/2026/11/25/123_2026-11-25-15-53-44_9781e9e9c97bd2335652ccdc3729d13c.pdf",
+      "page": 5
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261125",
+      "page": 7
     }
   ],
   "tags": [
@@ -34,5 +59,172 @@
   ],
   "source_fetched_at": "2026-11-28T14:29:58.941Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-17T16:00:00+05:30",
+  "buyer_email": "buycon31.halh.ts@gembuyer.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "tender_type": "Two Packet Bid",
+  "offer_validity": "30 (Days)",
+  "source_document_fetched_at": "2026-11-28T21:50:16.044490+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "e217f99e44f956b0c3a84be425a82c9f6c08647e5da0c8026d75963bc7a648b8",
+  "document_pages": 7,
+  "eligibility": [
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 4,
+      "consignee": "***********",
+      "address": "***********Rangareddi",
+      "quantity": 54,
+      "quantity_label": "Quantity",
+      "delivery_days": 365
+    },
+    {
+      "page": 5,
+      "consignee": "***********",
+      "address": "***********Rangareddi",
+      "quantity": 11,
+      "quantity_label": "Quantity",
+      "delivery_days": 365
+    },
+    {
+      "page": 5,
+      "consignee": "***********",
+      "address": "***********Rangareddi",
+      "quantity": 11,
+      "quantity_label": "Quantity",
+      "delivery_days": 365
+    }
+  ],
+  "technical_specifications": [],
+  "buyer_added_terms": [
+    {
+      "page": 5,
+      "text": "1. Generic Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is lower), subject to the maximum of quoted GST %."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8315070",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 16-12-2026 16:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 17-12-2026 16:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 30 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Defence",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Defence Production",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Hindustan Aeronautics Limited (hal)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :rajaiah.k@hal-india.co.in Buyer Email id: buycon31.halh.ts@gembuyer.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 76",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: 165626 , U103.02. 0200 , U103.02. 0300",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "consignees",
+      "page": 4,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | *********** | ***********Rangareddi | 54 | 365",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | *********** | ***********Rangareddi | 11 | 365",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | *********** | ***********Rangareddi | 11 | 365",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "1. Generic Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is lower), subject to the maximum of quoted GST %.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10213457"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

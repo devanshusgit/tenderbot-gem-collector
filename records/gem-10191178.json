@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8295978",
   "title": "Fixed Computer Workstation (V2)",
   "description": "Fixed Computer Workstation (V2)",
-  "organisation": "Department of Atomic Energy",
-  "ministry": "Department of Atomic Energy",
-  "department": "Department of Atomic Energy",
+  "organisation": "Directorate Of Purchase And Stores",
+  "ministry": "Department Of Atomic Energy",
+  "department": "Department Of Atomic Energy",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Fixed Computer Workstation (V2)",
   "quantity": 6,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-27T10:55:00+05:30",
   "closing_at": "2026-12-14T10:00:00+05:30",
   "status": "active",
@@ -27,6 +27,31 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "name": "View Document",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/downloadMseMiiDoc/10191178/1795157793.pdf",
+      "page": 3
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/1xEgbZJoHUgAy4EQ5ZQEIwD2j-0bPK_6gsH6lgZ6xPE",
+      "page": 4
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8295978/CLM0010/HBK_c49b8405-1001-4a5c-bb9a1795158781803_poa3@dpsdae.gov.in.docx",
+      "page": 10
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261127",
+      "page": 11
     }
   ],
   "tags": [
@@ -34,5 +59,437 @@
   ],
   "source_fetched_at": "2026-11-28T14:24:17.103Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-15T10:00:00+05:30",
+  "office": "Directorate Of Purchase And Stores",
+  "buyer_email": "poa3@dpsdae.gov.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 40,
+  "offer_validity": "90 (Days)",
+  "source_document_fetched_at": "2026-11-28T20:04:08.197342+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "9dc9a2757dfeea03169e1a67d7f9afb312636c8836bb1a1e57e79c78fdf10127",
+  "document_pages": 11,
+  "eligibility": [
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 7,
+      "consignee": "Dattatray Ashok Vispute",
+      "address": "400085,Material Receipt Cell (MRC), North Gate, Central Stores Unit, BARC, TROMBAY, MUMBAI",
+      "quantity": 6,
+      "quantity_label": "Quantity",
+      "delivery_days": 45
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Processor and Platform",
+          "parameter": "Processor Number",
+          "value": "Intel Core Ultra 7 265, Intel Core Ultra 5 245K, Intel Core Ultra 7 265K, Intel Core Ultra 5 250K Plus, Intel Core Ultra 9 285, Intel Core Ultra 7 270K Plus, Intel Core Ultra 9 285K Or higher"
+        },
+        {
+          "group": "Remote Management",
+          "parameter": "Hardware-Based Out-of-Band Management",
+          "value": "Supported Or higher"
+        },
+        {
+          "group": "Remote Management",
+          "parameter": "TPM Implementation",
+          "value": "Discrete (Hardware Based) TPM 2.0"
+        },
+        {
+          "group": "Graphics",
+          "parameter": "Number of Factory-Fitted Discrete GPUs",
+          "value": "1 x Discrete GPU, 2 x Identical Discrete GPUs, 3 x Identical Discrete GPUs, 4 x Identical Discrete GPUs Or higher"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "GPU Model",
+          "value": "NVIDIA RTX A1000 8GB, NVIDIA RTX 2000 Ada Generation 16GB, NVIDIA RTX PRO 2000 Blackwell 16GB, NVIDIA RTX 4000 SFF Ada Generation 20GB, NVIDIA RTX 4000 Ada Generation 20GB, NVIDIA RTX PRO 4000 Blackwell SFF Edition 24GB, NVIDIA RTX 4500 Ada Generation 24GB, NVIDIA RTX PRO 4000 Blackwell Workstation Edition 24GB, NVIDIA RTX 5000 Ada Generation 32GB, NVIDIA RTX 6000 Ada Generation 48GB, NVIDIA RTX PRO 4500 Blackwell Workstation Edition 32GB, NVIDIA RTX PRO 5000 Blackwell 48GB, NVIDIA RTX PRO 5000 Blackwell 72GB, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB, NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "System Memory (RAM) Type",
+          "value": "DDR5 Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "ECC Memory Support",
+          "value": "Non-ECC Memory, ECC Memory Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "Installed System Memory (RAM) (in GB)",
+          "value": "16, 32, 64, 96, 128, 192, 256, 384, 512, 768, 1024, 1536, 2048 Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "Maximum System Memory Supported (in GB)",
+          "value": "256, 512, 1024, 2048 Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "Total DIMM Slots",
+          "value": "4, 8, 16 Or higher"
+        },
+        {
+          "group": "Memory (RAM)",
+          "parameter": "DIMM Slots Populated",
+          "value": "1"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Primary NVMe SSD Capacity (in GB)",
+          "value": "1024, 2048, 4096, 8192 Or higher"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Primary NVMe SSD Interface",
+          "value": "PCIe 4.0 x4 NVMe, PCIe 5.0 x4 NVMe Or higher"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Total Number of M dot 2 Storage Slots",
+          "value": "3.0 Or higher"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Additional Storage Type",
+          "value": "No Additional Storage"
+        },
+        {
+          "group": "Storage",
+          "parameter": "Additional Storage Capacity (in GB)",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "RAID",
+          "parameter": "RAID Controller Type",
+          "value": "No RAID Controller"
+        },
+        {
+          "group": "RAID",
+          "parameter": "RAID Levels Supported",
+          "value": "No RAID"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "Total PCIe x16 Physical Slots",
+          "value": "1.0 Or higher"
+        },
+        {
+          "group": "Expansion",
+          "parameter": "Highest PCIe Generation Supported by x16 Slot",
+          "value": "PCIe 5.0 Or higher"
+        },
+        {
+          "group": "Connectivity",
+          "parameter": "Wired Ethernet Capability",
+          "value": "1 x 1 GbE"
+        },
+        {
+          "group": "Connectivity",
+          "parameter": "Wireless LAN Standard",
+          "value": "Wi-Fi 7 / IEEE 802.11be Or higher"
+        },
+        {
+          "group": "Connectivity",
+          "parameter": "Bluetooth Version",
+          "value": "Bluetooth 5.4 Or higher"
+        },
+        {
+          "group": "Ports",
+          "parameter": "Number of USB Type A Version 2 Point 0 Ports",
+          "value": "3 Or higher"
+        },
+        {
+          "group": "Ports",
+          "parameter": "Number of USB Type A Version 3 Point 2 Gen 1 Ports",
+          "value": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Number of USB Type A 3 Point 2 Gen 2 Ports",
+          "value": "6 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Number of Type C 3 Point 2 Gen 1 Ports",
+          "value": "0, 1, 2, 3 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Number of Type C 3 Point 2 Gen 2 Ports",
+          "value": "0, 1, 2, 3 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Number of Type C 3 x Gen 2x2 Ports",
+          "value": "2 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Number of Type C Thunderbolt Ports",
+          "value": "No Thunderbolt Port"
+        },
+        {
+          "group": null,
+          "parameter": "Other I/O Ports",
+          "value": "DisplayPort, Mini DisplayPort, 3.5 mm Audio Combo"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Availability of Monitor",
+          "value": "Yes"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Panel Type",
+          "value": "In Plane Switching (IPS)"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Minimum Screen Size (in CMs)",
+          "value": "68.1 to 73, 73.1 to 78, 78.1 to 83, 83.1 to 88, 88.1 to 93, 93.1 to 98, 98.1 to 108, 108.1 to 113, 113.1 to 118, 118.1 to 123, 123.1 to 128, 128.1 to 133 Or higher"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Maximum Resolution (Horizontal x Vertical Pixels)",
+          "value": "1920 × 1080"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Maximum Brightness (in Nits)",
+          "value": "200 to 250, 251 to 300, 301 to 350, 351 to 400, 401 to 500, 501 to 600 Or higher"
+        },
+        {
+          "group": "Monitor",
+          "parameter": "Minimum Refresh Rate (in Hz)",
+          "value": "100 to 119, 120 to 143, 144 to 179, 180 to 240 Or higher"
+        },
+        {
+          "group": "Input Devices",
+          "parameter": "Mouse Connectivity",
+          "value": "Wireless Or higher"
+        },
+        {
+          "group": "Input Devices",
+          "parameter": "Keyboard Connectivity",
+          "value": "Wireless Or higher"
+        },
+        {
+          "group": "Power Supply & OS",
+          "parameter": "Power Supply Configuration",
+          "value": "Single Fixed Power Supply, Dual Power Supplies, Dual Redundant Power Supplies Or higher"
+        },
+        {
+          "group": "Power Supply & OS",
+          "parameter": "Factory Preloaded Operating System",
+          "value": "Windows 11 Professional"
+        },
+        {
+          "group": "Compliance",
+          "parameter": "On Site Warranty (in Year)",
+          "value": "3, 5 Or higher"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 8,
+      "text": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 2. Warranty Warranty period of the supplied products shall be 3 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Buyer Added Bid Specific ATC"
+    },
+    {
+      "page": 9,
+      "text": "Buyer Added text based ATC clauses CASE FILE REFERENCE NO. :- DPS/CPU/04/A3/5201 THE SUPPLIER SHALL BE LIABLE TO FOLLOW THE SECURITY FORMALITIES OF THE DEPARTMENT. THE DRIV ER OF THE VEHICLE & THE PERSON ACCOMPANYING SHOULD HAVE VALID ID PROOF/PAN CARD WITHOUT WHICH THEY CANNOT ENTER PURCHASER’S PREMISES. ELECTRONIC EQUIPMENTS LIKE MOBILE PHONES, CAMERAS, PEN DRIVES, SIM CARDS, MUSIC PLAYERS ETC ARE NOT ALLOWED. IF GPRS SYSTEM IS INSTALL ED IN THE VEHICLE THE DECLARATION IN THIS REGARD TO BE SEND TO CONSINEEE EACH TIME AND THE SAME SHALL BE DEACTIVATED BEFORE ENTERING PURCHASER’S PREMISES. MATERIAL, WHEN DELIVERED, WILL BE RECEIVED BETWEEN 1100 HRS AND 1245 HRS AND AGAIN FROM 1 400 HRS TO 1700 HRS ON MONDAY TO FRIDAY. IT WOULD BE THE RESPONSIBILITY OF THE CONTRACTOR TO ARRANGE POLICE VERIFICATION CERTIFICAT E FOR HIS WORKMEN/TECHNICIANS/ENGINEERS TO ENABLE CARRYING OUT INSTALLATION/ERECTION COM MISSIONING OF THE INSTRUMENT/EQUIPMENT/PLANT INSIDE THE PURCHASER’S PREMISES. THE PACKAGES AGAINST THE CONSIGNMENTS BEING SUPPLIED SHOULD INVARIABLY CONTAIN GEM CONT RACT NUMBER ALONGWITH OTHER RELEVANT DETAILS. THE PERSON/TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIABLY C ALL ON/REPORT TO THE STORE KEEPER INCHARGE. VECHICLES WITH GPS FACILITY WILL NOT BE ALLOWE D ENTRY INSIDE PURCHASER’S PREMISES. IN VIEW OF THE ABOVE, THE CONSIGNMENTS SHOULD BE DISPA TCHED ONLY THROUGH VEHICLES WITHOUT GPS SYSTEM. EMD: Bidders must submit the EMD with Account Payee Demand Draft in favour of PAY & ACCOUNTS OFFICER, D PS payable at MUMBAI - 94. Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 working days of Bid End date / Bid Opening date. The sa me should be delivered to APO, Despatch, V S Bhavan, Anushkatinagar, Mumbai -94. The envelop should b e superscribed with ------------------. Supplier registered with NSIC under Single Point Registration Scheme and uploading valid NSCI Certificate are exempted from furnishing Bid Security i.e. EMD PBG: Successful Bidder can submit the Performance Security in the form of Account Payee Demand Draft also (b esides PBG which is allowed as per GeM GTC). DD should be made in favour of PAY & ACCOUNTS OFFICER, DPS payable at MUMBAI - 94. After award of contract, Successful Bidder can upload scanned copy of the D D in place of PBG and has to ensure delivery of hardcopy to the original DD to the Buyer within 15 days of award of contract. Bidders can also make the payment of EMD/PSDBG electronically using Credit Card, Debit Card, Netbankin g, IMPS, UPI/BHIM through Non-Tax Receipt Portal (NTRP) known as “Bharatkosh” Bidders must select \"DPS EMD\" under Purpose from the drop down list while making payment through NTR P Details of the same is attached under Buyer Uploaded ATC Document NOTE TO BIDDER:- In the event of order, the contractor should supply the material within the original delivery period mention ed in the contract. If not, the hindrance register should be submitted which is mandatory document for co nsideration of granting DP extension (if required). The contractor is required to maintain hindrance register for reporting hindrance, if any, while executing th e work, as per Annexure-X. The contractor shall get record of hindrances in the hindrance register(s) appr oved/ endorsed by the purchaser. Such hindrance in the work endorsed by the purchaser will only be take n into consideration for granting delivery date re-fixation. IN THE EVENT OF AN ORDER, MATERIAL SHOULD BE DELIVERED TO ASSISTANT STORES OFFICER, MATERI AL RECEIVING CELL, BARC NORTH GATE, TROMBAY, MUMBAI – 400 085. SMALL PACKAGES WILL BE RECEIV ED AT THE “RECEIPT SHED” ADJACENT TO THE NORTH GATE, BARC, TROMBAY BETWEEN 1000 HOURS TO"
+    },
+    {
+      "page": 10,
+      "text": "1530 HOURS ON ALL WORKING DAYS WHILE HEAVY AND BULKY MATERIAL WILL HAVE TO BE DELIVERED T O THE CENTRAL STORES UNIT INSIDE BARC, TROMBAY. IN ORDER TO DETERMINE WHICH MATERIAL SHOUL D BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, THE PERSON / TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIAIBLY REPORT TO THE STOREKEEPER INCHARGE , RECEIPT SHED, ADJACENT TO NORTH GATE, BARC, TROMBAY FOR APPROPRIATE DECISION. ALL THE DOCUMENTS UPLOADED SHOULD BE ON THE BIDDER'S LETTERHEAD. DOCUMENTS CLEARLY SPE CIFYING THE ACCEPTANCE OF ALL THE TECHNICAL SPECIFICATIONS, ADDITIONAL SPECIFICATION PARAMET ERS AND TERMS & CONDITIONS SHOULD BE UPLOADED ADDITIONAL SPECIFICATION PARAMETER: BIDDER MUST UPLOAD AN UNDERTAKING STATING THE ACCEPTANCE OF ALL THE ADDITIONAL SPECIFICATI ON PARAMETERS OR TECHNICAL COMPLIANCE SHEET MENTIONING THE ACCEPTANCE OF ALL PARAMETER S INCLUDING ADDITIONAL SPECIFICATION PARAMETERS WITHOUT WHICH OFFERS WILL BE NOT BE CONSI DERED . 4. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8295978",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 14-12-2026 10:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 15-12-2026 10:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 90 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :hod_dps_gem@dpsdae.gov.in Buyer Email id: poa3@dpsdae.gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 6",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Fixed Computer Workstation (V2) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 2,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 2,
+      "quote": "() /Duration of ePBG required (Months).: 40",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Processor Number: Intel Core Ultra 7 265, Intel Core Ultra 5 245K, Intel Core Ultra 7 265K, Intel Core Ultra 5 250K Plus, Intel Core Ultra 9 285, Intel Core Ultra 7 270K Plus, Intel Core Ultra 9 285K Or higher | Hardware-Based Out-of-Band Management: Supported Or higher | TPM Implementation: Discrete (Hardware Based) TPM 2.0 | Number of Factory-Fitted Discrete GPUs: 1 x Discrete GPU, 2 x Identical Discrete GPUs, 3 x Identical Discrete GPUs, 4 x Identical Discrete GPUs Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "GPU Model: NVIDIA RTX A1000 8GB, NVIDIA RTX 2000 Ada Generation 16GB, NVIDIA RTX PRO 2000 Blackwell 16GB, NVIDIA RTX 4000 SFF Ada Generation 20GB, NVIDIA RTX 4000 Ada Generation 20GB, NVIDIA RTX PRO 4000 Blackwell SFF Edition 24GB, NVIDIA RTX 4500 Ada Generation 24GB, NVIDIA RTX PRO 4000 Blackwell Workstation Edition 24GB, NVIDIA RTX 5000 Ada Generation 32GB, NVIDIA RTX 6000 Ada Generation 48GB, NVIDIA RTX PRO 4500 Blackwell Workstation Edition 32GB, NVIDIA RTX PRO 5000 Blackwell 48GB, NVIDIA RTX PRO 5000 Blackwell 72GB, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition 96GB, NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB Or higher | System Memory (RAM) Type: DDR5 Or higher | ECC Memory Support: Non-ECC Memory, ECC Memory Or higher | Installed System Memory (RAM) (in GB): 16, 32, 64, 96, 128, 192, 256, 384, 512, 768, 1024, 1536, 2048 Or higher | Maximum System Memory Supported (in GB): 256, 512, 1024, 2048 Or higher | Total DIMM Slots: 4, 8, 16 Or higher | DIMM Slots Populated: 1 | Primary NVMe SSD Capacity (in GB): 1024, 2048, 4096, 8192 Or higher | Primary NVMe SSD Interface: PCIe 4.0 x4 NVMe, PCIe 5.0 x4 NVMe Or higher | Total Number of M dot 2 Storage Slots: 3.0 Or higher | Additional Storage Type: No Additional Storage | Additional Storage Capacity (in GB): 0.0 Or higher | RAID Controller Type: No RAID Controller | RAID Levels Supported: No RAID | Total PCIe x16 Physical Slots: 1.0 Or higher | Highest PCIe Generation Supported by x16 Slot: PCIe 5.0 Or higher | Wired Ethernet Capability: 1 x 1 GbE | Wireless LAN Standard: Wi-Fi 7 / IEEE 802.11be Or higher | Bluetooth Version: Bluetooth 5.4 Or higher | Number of USB Type A Version 2 Point 0 Ports: 3 Or higher | Number of USB Type A Version 3 Point 2 Gen 1 Ports: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 6,
+      "quote": "Number of USB Type A 3 Point 2 Gen 2 Ports: 6 Or higher | Number of Type C 3 Point 2 Gen 1 Ports: 0, 1, 2, 3 Or higher | Number of Type C 3 Point 2 Gen 2 Ports: 0, 1, 2, 3 Or higher | Number of Type C 3 x Gen 2x2 Ports: 2 Or higher | Number of Type C Thunderbolt Ports: No Thunderbolt Port | Other I/O Ports: DisplayPort, Mini DisplayPort, 3.5 mm Audio Combo | Availability of Monitor: Yes | Panel Type: In Plane Switching (IPS) | Minimum Screen Size (in CMs): 68.1 to 73, 73.1 to 78, 78.1 to 83, 83.1 to 88, 88.1 to 93, 93.1 to 98, 98.1 to 108, 108.1 to 113, 113.1 to 118, 118.1 to 123, 123.1 to 128, 128.1 to 133 Or higher | Maximum Resolution (Horizontal x Vertical Pixels): 1920 × 1080 | Maximum Brightness (in Nits): 200 to 250, 251 to 300, 301 to 350, 351 to 400, 401 to 500, 501 to 600 Or higher | Minimum Refresh Rate (in Hz): 100 to 119, 120 to 143, 144 to 179, 180 to 240 Or higher | Mouse Connectivity: Wireless Or higher | Keyboard Connectivity: Wireless Or higher | Power Supply Configuration: Single Fixed Power Supply, Dual Power Supplies, Dual Redundant Power Supplies Or higher | Factory Preloaded Operating System: Windows 11 Professional | On Site Warranty (in Year): 3, 5 Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "consignees",
+      "page": 7,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Dattatray Ashok Vispute | 400085,Material Receipt Cell (MRC), North Gate, Central Stores Unit, BARC, TROMBAY, MUMBAI | 6 | 45",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 2. Warranty Warranty period of the supplied products shall be 3 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 3. Buyer Added Bid Specific ATC",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "Buyer Added text based ATC clauses CASE FILE REFERENCE NO. :- DPS/CPU/04/A3/5201 THE SUPPLIER SHALL BE LIABLE TO FOLLOW THE SECURITY FORMALITIES OF THE DEPARTMENT. THE DRIV ER OF THE VEHICLE & THE PERSON ACCOMPANYING SHOULD HAVE VALID ID PROOF/PAN CARD WITHOUT WHICH THEY CANNOT ENTER PURCHASER’S PREMISES. ELECTRONIC EQUIPMENTS LIKE MOBILE PHONES, CAMERAS, PEN DRIVES, SIM CARDS, MUSIC PLAYERS ETC ARE NOT ALLOWED. IF GPRS SYSTEM IS INSTALL ED IN THE VEHICLE THE DECLARATION IN THIS REGARD TO BE SEND TO CONSINEEE EACH TIME AND THE SAME SHALL BE DEACTIVATED BEFORE ENTERING PURCHASER’S PREMISES. MATERIAL, WHEN DELIVERED, WILL BE RECEIVED BETWEEN 1100 HRS AND 1245 HRS AND AGAIN FROM 1 400 HRS TO 1700 HRS ON MONDAY TO FRIDAY. IT WOULD BE THE RESPONSIBILITY OF THE CONTRACTOR TO ARRANGE POLICE VERIFICATION CERTIFICAT E FOR HIS WORKMEN/TECHNICIANS/ENGINEERS TO ENABLE CARRYING OUT INSTALLATION/ERECTION COM MISSIONING OF THE INSTRUMENT/EQUIPMENT/PLANT INSIDE THE PURCHASER’S PREMISES. THE PACKAGES AGAINST THE CONSIGNMENTS BEING SUPPLIED SHOULD INVARIABLY CONTAIN GEM CONT RACT NUMBER ALONGWITH OTHER RELEVANT DETAILS. THE PERSON/TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIABLY C ALL ON/REPORT TO THE STORE KEEPER INCHARGE. VECHICLES WITH GPS FACILITY WILL NOT BE ALLOWE D ENTRY INSIDE PURCHASER’S PREMISES. IN VIEW OF THE ABOVE, THE CONSIGNMENTS SHOULD BE DISPA TCHED ONLY THROUGH VEHICLES WITHOUT GPS SYSTEM. EMD: Bidders must submit the EMD with Account Payee Demand Draft in favour of PAY & ACCOUNTS OFFICER, D PS payable at MUMBAI - 94. Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 working days of Bid End date / Bid Opening date. The sa me should be delivered to APO, Despatch, V S Bhavan, Anushkatinagar, Mumbai -94. The envelop should b e superscribed with ------------------. Supplier registered with NSIC under Single Point Registration Scheme and uploading valid NSCI Certificate are exempted from furnishing Bid Security i.e. EMD PBG: Successful Bidder can submit the Performance Security in the form of Account Payee Demand Draft also (b esides PBG which is allowed as per GeM GTC). DD should be made in favour of PAY & ACCOUNTS OFFICER, DPS payable at MUMBAI - 94. After award of contract, Successful Bidder can upload scanned copy of the D D in place of PBG and has to ensure delivery of hardcopy to the original DD to the Buyer within 15 days of award of contract. Bidders can also make the payment of EMD/PSDBG electronically using Credit Card, Debit Card, Netbankin g, IMPS, UPI/BHIM through Non-Tax Receipt Portal (NTRP) known as “Bharatkosh” Bidders must select \"DPS EMD\" under Purpose from the drop down list while making payment through NTR P Details of the same is attached under Buyer Uploaded ATC Document NOTE TO BIDDER:- In the event of order, the contractor should supply the material within the original delivery period mention ed in the contract. If not, the hindrance register should be submitted which is mandatory document for co nsideration of granting DP extension (if required). The contractor is required to maintain hindrance register for reporting hindrance, if any, while executing th e work, as per Annexure-X. The contractor shall get record of hindrances in the hindrance register(s) appr oved/ endorsed by the purchaser. Such hindrance in the work endorsed by the purchaser will only be take n into consideration for granting delivery date re-fixation. IN THE EVENT OF AN ORDER, MATERIAL SHOULD BE DELIVERED TO ASSISTANT STORES OFFICER, MATERI AL RECEIVING CELL, BARC NORTH GATE, TROMBAY, MUMBAI – 400 085. SMALL PACKAGES WILL BE RECEIV ED AT THE “RECEIPT SHED” ADJACENT TO THE NORTH GATE, BARC, TROMBAY BETWEEN 1000 HOURS TO",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 10,
+      "quote": "1530 HOURS ON ALL WORKING DAYS WHILE HEAVY AND BULKY MATERIAL WILL HAVE TO BE DELIVERED T O THE CENTRAL STORES UNIT INSIDE BARC, TROMBAY. IN ORDER TO DETERMINE WHICH MATERIAL SHOUL D BE DELIVERED TO THE CENTRAL STORES UNIT INSIDE BARC, THE PERSON / TRANSPORT CONTRACTOR WHO WILL BE DELIVERING THE MATERIAL SHOULD INVARIAIBLY REPORT TO THE STOREKEEPER INCHARGE , RECEIPT SHED, ADJACENT TO NORTH GATE, BARC, TROMBAY FOR APPROPRIATE DECISION. ALL THE DOCUMENTS UPLOADED SHOULD BE ON THE BIDDER'S LETTERHEAD. DOCUMENTS CLEARLY SPE CIFYING THE ACCEPTANCE OF ALL THE TECHNICAL SPECIFICATIONS, ADDITIONAL SPECIFICATION PARAMET ERS AND TERMS & CONDITIONS SHOULD BE UPLOADED ADDITIONAL SPECIFICATION PARAMETER: BIDDER MUST UPLOAD AN UNDERTAKING STATING THE ACCEPTANCE OF ALL THE ADDITIONAL SPECIFICATI ON PARAMETERS OR TECHNICAL COMPLIANCE SHEET MENTIONING THE ACCEPTANCE OF ALL PARAMETER S INCLUDING ADDITIONAL SPECIFICATION PARAMETERS WITHOUT WHICH OFFERS WILL BE NOT BE CONSI DERED . 4. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10191178"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

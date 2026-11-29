@@ -4,9 +4,9 @@
   "status": "succeeded",
   "source_total": 44159,
   "note": "Imported actual source observations; cloud traversal starts from page1 for conservative coverage.",
-  "last_run_at": "2026-11-29T02:43:14.718521+00:00",
+  "last_run_at": "2026-11-29T06:42:25.413578+00:00",
   "error": null,
-  "source_checked_at": "2026-11-29T02:53:15.264593+00:00",
+  "source_checked_at": "2026-11-29T06:52:42.187780+00:00",
   "source_health": {
     "status": "reachable",
     "stage": "http",
@@ -25,13 +25,13 @@
   "last_success_at": "2026-11-29T02:55:17.777588+00:00",
   "newest_refresh_watermark": "2026-11-15T09:57:42.107791+00:00",
   "newest_refresh_last_complete_at": "2026-11-22T21:22:29.344830+00:00",
-  "mode": "collection",
-  "last_run_kind": "collection",
-  "last_documents_success_at": "2026-11-28T21:57:45.392372+00:00",
+  "mode": "documents",
+  "last_run_kind": "documents",
+  "last_documents_success_at": "2026-11-29T06:52:42.187757+00:00",
   "document_batch": {
-    "attempted": 156,
-    "downloaded": 156,
-    "failed": 0,
-    "source_failures": 0
+    "attempted": 240,
+    "downloaded": 234,
+    "failed": 6,
+    "source_failures": 6
   }
 }

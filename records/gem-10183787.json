@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8289494",
   "title": "Servers (V2)",
   "description": "Servers (V2)",
-  "organisation": "Department of Atomic Energy",
-  "ministry": "Department of Atomic Energy",
-  "department": "Department of Atomic Energy",
+  "organisation": "Directorate Of Purchase And Stores",
+  "ministry": "Department Of Atomic Energy",
+  "department": "Department Of Atomic Energy",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Servers (V2)",
   "quantity": 3,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 150000,
   "published_at": "2026-11-27T16:00:37+05:30",
   "closing_at": "2026-12-18T15:00:00+05:30",
   "status": "active",
@@ -27,6 +27,26 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/MYNlENT59VzRrDzv_A9p2eqrU16rrq5Txho_yRUztxs",
+      "page": 5
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8289494/CLM0010/ANNEXURE_a25368c3-8da6-47f1-958d1794995024673_indarpatel@rrcat.gov.in.pdf",
+      "page": 13
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261127",
+      "page": 14
     }
   ],
   "tags": [
@@ -34,5 +54,602 @@
   ],
   "source_fetched_at": "2026-11-28T22:21:41.168Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-19T15:00:00+05:30",
+  "office": "Directorate Of Purchase And Stores",
+  "buyer_email": "apofive@rrcat.gov.in",
+  "emd_required": true,
+  "emd_exemption": "The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 41,
+  "offer_validity": "120 (Days)",
+  "source_document_fetched_at": "2026-11-29T07:50:12.674660+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "773ed3ad6ef5c12f148fd920f559fa52b75e0c70d8cff4aed84c9fd78934e3f4",
+  "document_pages": 14,
+  "eligibility": [
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)",
+    "EMD exemption: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 10,
+      "consignee": "Jayachandran M I",
+      "address": "452013,Indore Regional Purchase & Stores Unit (DPS/DAE) Raja Ramana Centre for Advanced Technology P.O. CAT, Indore 452013",
+      "quantity": 3,
+      "quantity_label": "Quantity",
+      "delivery_days": 30
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": "Chassis",
+          "parameter": "Description of Stores",
+          "value": "Server with standard 1 year warranty"
+        },
+        {
+          "group": "Chassis",
+          "parameter": "Form Factor",
+          "value": "Rack"
+        },
+        {
+          "group": "Chassis",
+          "parameter": "Size (RU)",
+          "value": "2"
+        },
+        {
+          "group": "Processor and Motherboard",
+          "parameter": "Number of Sockets Available on the Server",
+          "value": "2, 4 Or higher"
+        },
+        {
+          "group": "Processor and Motherboard",
+          "parameter": "Number of Sockets Populated with Processors on the Server",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Processor Number",
+          "value": "AMD EPYC 9115, AMD EPYC 9135, AMD EPYC 9175F, AMD EPYC 8124P, AMD EPYC 8124PN, AMD EPYC 9124, AMD EPYC 9174F, AMD EPYC 9184X, AMD EPYC 7F52, AMD EPYC 7401P, AMD EPYC 7401, AMD EPYC 7451, AMD EPYC 7352, AMD EPYC 7402P, AMD EPYC 7402, AMD EPYC 7F72, AMD EPYC 74F3, AMD EPYC 7473X, AMD EPYC 7443P, AMD EPYC 7443, AMD EPYC 7413, AMD EPYC 8224P, AMD EPYC 8224PN, AMD EPYC 9224, AMD EPYC 9254, AMD EPYC 9274F, AMD EPYC 9255, AMD EPYC 9275F, AMD EPYC 7453, AMD EPYC 7551P, AMD EPYC 7551, AMD EPYC 7501, AMD EPYC 7601, AMD EPYC 7452, AMD EPYC 7502P, AMD EPYC 7532, AMD EPYC 7502, AMD EPYC 7542, AMD EPYC 75F3, AMD EPYC 7573X, AMD EPYC 7543P, AMD EPYC 7543, AMD EPYC 7513, AMD EPYC 8324P, AMD EPYC 8324PN, AMD EPYC 9354P, AMD EPYC 9334, AMD EPYC 9354, AMD EPYC 9374F, AMD EPYC 9384X, AMD EPYC 9335, AMD EPYC 9355P, AMD EPYC 9355, AMD EPYC 9375F, AMD EPYC 9365, AMD EPYC 7552, AMD EPYC 7642, AMD EPYC 7643P, AMD EPYC 7643, AMD EPYC 8434P, AMD EPYC 8434PN, AMD EPYC 9454P, AMD EPYC 9454, AMD EPYC 9474F, AMD EPYC 9455P, AMD EPYC 9455, AMD EPYC 9475F, AMD EPYC 7663, AMD EPYC 7663P, AMD EPYC 7702P, AMD EPYC 7662, AMD EPYC 7702, AMD EPYC 7742, AMD EPYC 7H12, AMD EPYC 7773X, AMD EPYC 7763, AMD EPYC 7713P, AMD EPYC 7713, AMD EPYC 8534P, AMD EPYC 8534PN, AMD EPYC 9554P, AMD EPYC 9534, AMD EPYC 9554, AMD EPYC 9535, AMD EPYC 9555P, AMD EPYC 9555, AMD EPYC 9575F, AMD EPYC 9565, AMD EPYC 9634, AMD EPYC 9654P, AMD EPYC 9654, AMD EPYC 9684X, AMD EPYC 9655P, AMD EPYC 9645, AMD EPYC 9655, AMD EPYC 9734, AMD EPYC 9754S, AMD EPYC 9754, AMD EPYC 9745, AMD EPYC 9755, AMD EPYC 9825, AMD EPYC 9845, AMD EPYC 9965, Intel Xeon CPU Max 9462, Intel Xeon 6730P, Intel Xeon Platinum 8562Y+, Intel Xeon Platinum 8462Y+, Intel Xeon CPU Max 9460, Intel Xeon Gold 6458Q, Intel Xeon Gold 6558Q, Intel Xeon Platinum 8460Y+, Intel Xeon Platinum 8380H, Intel Xeon CPU Max 9468, Intel Xeon Gold 6226R, Intel Xeon Platinum 8460H, Intel Xeon CPU Max 9470, Intel Xeon CPU Max 9480, Intel Xeon Platinum 8458P, Intel Xeon Gold 6230R, Intel Xeon Platinum 8468V, Intel Xeon Platinum 8470N, Intel Xeon Platinum 8468H, Intel Xeon Platinum 8468, Intel Xeon Platinum 8470, Intel Xeon 6740P, Intel Xeon Platinum 8568Y+, Intel Xeon 6741P, Intel Xeon Platinum 8570, Intel Xeon Platinum 8470Q, Intel Xeon 6746E, Intel Xeon Platinum 8592V, Intel Xeon Platinum 8480+, Intel Xeon 6740E, Intel Xeon Platinum 8490H, Intel Xeon 6747P, Intel Xeon Platinum 8580, Intel Xeon 6756E, Intel Xeon Platinum 8593Q, Intel Xeon Platinum 8592+, Intel Xeon 6766E, Intel Xeon 6760P, Intel Xeon 6761P, Intel Xeon 6767P, Intel Xeon 6780E, Intel Xeon 6781P, Intel Xeon 6787P, Intel Xeon 6530P, Intel Xeon 6520P, Intel Xeon 6724P, Intel Xeon 6725P, Intel Xeon 6728P, Intel Xeon 6736P, Intel Xeon 6737P, Intel Xeon 6738P, Intel Xeon 6748P, Intel Xeon 6788P Or higher"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Expansion Slots (PCIe x1)",
+          "value": "0, 1, 2 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Expansion Slots (PCIe x4)",
+          "value": "0, 1, 2 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Expansion Slots (PCIe x8)",
+          "value": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Expansion Slots (PCIe x16)",
+          "value": "2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 Or higher"
+        },
+        {
+          "group": "Graphic Processing Unit (GPU)",
+          "parameter": "Graphic Card Availability",
+          "value": "No, Yes Or higher"
+        },
+        {
+          "group": "Graphic Processing Unit (GPU)",
+          "parameter": "Maximum Number of Slots available for Graphics Card(s)",
+          "value": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher"
+        },
+        {
+          "group": "Graphic Processing Unit (GPU)",
+          "parameter": "Maximum Number of Slots Populated with Graphic Card(s) Unit",
+          "value": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher"
+        },
+        {
+          "group": "Graphic Processing Unit (GPU)",
+          "parameter": "Graphics Processing Unit (GPU) Number",
+          "value": "Not Applicable Or higher"
+        },
+        {
+          "group": "Memory",
+          "parameter": "Type of RAM",
+          "value": "DDR5 with ECC Or higher"
+        },
+        {
+          "group": "Memory",
+          "parameter": "Total Number of DIMM Slots available",
+          "value": "32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64 Or higher"
+        },
+        {
+          "group": "Memory",
+          "parameter": "Number of DIMM Slots populated with RAM",
+          "value": "4"
+        },
+        {
+          "group": "Memory",
+          "parameter": "Total Memory (RAM) Size Installed (in GB)",
+          "value": "128, 256, 512, 1024, 2048, 4096 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Type of Interface for SSD",
+          "value": "M.2/NVMe-SSD"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Type of SSD",
+          "value": "Read Intensive for M.2/NVMe Interface (DWPD- 1)"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "SSD Hot Swappable",
+          "value": "Yes for M.2/NVMe SSD Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Total Number of Slots available for SATA SSD Storage",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Number of Slot Populated with SATA SSD",
+          "value": "0.0"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Capacity offered per SATA SSD (in GB)",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Total Number of Slots Available for SAS SSD",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Number of Slots Populated with SAS SSD",
+          "value": "0.0"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Capacity Offered per SAS SSD (in GB)",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Total Number of Slots available for NVMe SSD",
+          "value": "2.0 Or higher"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Number of Slots Populated with NVMe SSD",
+          "value": "2.0"
+        },
+        {
+          "group": "SSD Storage",
+          "parameter": "Capacity Offered per NVMe SSD (in GB)",
+          "value": "960.0 Or higher"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "parameters": [
+        {
+          "group": "HDD Storage",
+          "parameter": "Type of Interface for Hard Disk Drive (HDD)",
+          "value": "NL SAS-HDD"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "HDD Speed (in RPM)",
+          "value": "7200 for NL SAS-HDD Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Total Number of Slots Available for SATA HDD",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Number of Slots populated with SATA HDD",
+          "value": "0.0"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Capacity Offered per SATA HDD (in GB)",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Total Number of Slots Available for SAS-HDD",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Number of Slots Populated with SAS-HDD",
+          "value": "0.0"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Capacity Offered per SAS-HDD (in GB)",
+          "value": "0.0 Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Total number of slots available for NL SAS-HDD",
+          "value": "8.0 Or higher"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Number of Slots populated with NL SAS-HDD",
+          "value": "6.0"
+        },
+        {
+          "group": "HDD Storage",
+          "parameter": "Capacity Offered per NL SAS- HDD",
+          "value": "4000.0 Or higher"
+        },
+        {
+          "group": "RAID",
+          "parameter": "RAID level",
+          "value": "RAID 0, RAID 1, RAID 5, RAID 6"
+        },
+        {
+          "group": "RAID",
+          "parameter": "Number of RAID Controller Cards",
+          "value": "1.0"
+        },
+        {
+          "group": "RAID",
+          "parameter": "Number of RAID Controller Ports",
+          "value": "8.0"
+        },
+        {
+          "group": "RAID",
+          "parameter": "Speed of RAID Controller Ports (in GBPS)",
+          "value": "12.0"
+        },
+        {
+          "group": "RAID",
+          "parameter": "RAID Controller Cache (in GB)",
+          "value": "8.0"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Network Card Supported",
+          "value": "1G, 10G, 25G"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Number of Networking Interface Cards (LAN)",
+          "value": "1"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Total Number of Ports in Server",
+          "value": "4 x 1G, 2 x 10G with SFP+, 2 x 10G RJ 45"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Fibre Channel (FC) Host Bus Adapter (HBA) Speed (in GBPS)",
+          "value": "Not Applicable, 16, 32, 64 Or higher"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Total Number of Infiniband Ports required in Server",
+          "value": "Not Applicable"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Networking Interface Card Features",
+          "value": "Asset Feature Tracking, Security Management, Remote Wake up"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "Video Controller (Support VGA or above resolution)",
+          "value": "Yes Or higher"
+        },
+        {
+          "group": "Ports & Interfaces",
+          "parameter": "DVD ROM (Internal/External)",
+          "value": "No, Yes Or higher"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "USB Ports (version 2 Point 0)",
+          "value": "2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "USB Ports (version 3 Point 0)",
+          "value": "2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Total Number of Spare Bays Available for Future Upgradation (Internal)",
+          "value": "2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 Or higher"
+        },
+        {
+          "group": null,
+          "parameter": "Total Number of Spare Bays Available for Future Upgradation (Hot Pluggable)",
+          "value": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 Or higher"
+        },
+        {
+          "group": "Software",
+          "parameter": "Certifications Compliance (Operating System)",
+          "value": "Windows"
+        },
+        {
+          "group": "Software",
+          "parameter": "Certification Compliance (Virtualization/Cloud Platform)",
+          "value": "VM ware, Hyper-V, Oracle Virtualization"
+        },
+        {
+          "group": "Features",
+          "parameter": "Management Features-1",
+          "value": "Remoter Power On / Shutdown of Server, Remote Management of Server over LAN & WAN with SSL Encryption through Gigabit Management Port, Virtual Media Support with All Required Licenses, Remote KVM, Server Health Logging, Out of Band Management"
+        },
+        {
+          "group": "Features",
+          "parameter": "Security Features-1",
+          "value": "Secure Boot (Firmware and BIOS Level Security), Provision to Lock the System on Breach, Hardware root of trust/Dual Root of Trust, Policy Based Security, Intrusion detection, Malicious Code Free design (to be certified by OEM)"
+        },
+        {
+          "group": "Features",
+          "parameter": "Security Features-2",
+          "value": "Provision for Cryptographic firmware Updates, Capability to stop execution of Application/Hypervisor/Operating System on predefined security breach, Secure / Automatic BIOS recovery, Network Card Secure Firmware Boot, In case of any security breach system should provide the lock down feature"
+        },
+        {
+          "group": "Features",
+          "parameter": "Server Scalability to be Achieved within the Box and Without Adding Nodes",
+          "value": "Yes Or higher"
+        },
+        {
+          "group": "Power",
+          "parameter": "Redundant Power Supply",
+          "value": "Yes Or higher"
+        },
+        {
+          "group": "Power",
+          "parameter": "Hot Swappable (Redundant Power Supply)",
+          "value": "Yes Or higher"
+        },
+        {
+          "group": "Power",
+          "parameter": "Redundant Fan",
+          "value": "Yes Or higher"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 10,
+      "text": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Warranty Warranty period of the supplied products shall be 3 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of"
+    },
+    {
+      "page": 11,
+      "text": "delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 4. Forms of EMD and PBG Bidders can also submit the EMD with Account Payee Demand Draft in favour of PAY AND ACCOUNTS OFFICER, RRCAT payable at INDORE-452013 . Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date / Bid Opening date. 5. Forms of EMD and PBG Successful Bidder can submit the Performance Security in the form of Account Payee Demand Draft also (besides PBG which is allowed as per GeM GTC). DD should be made in favour of PAY AND ACCOUNTS OFFICER, RRCAT payable at INDORE-452013 . After award of contract, Successful Bidder can upload scanned copy of the DD in place of PBG and has to ensure delivery of hard copy to the original DD to the Buyer within 15 days of award of contract. 6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Additional Technical Specification Parameter: 1) Benchmark Performance Requirements: (SPEC int_rate_base: 241 or higher, SPEC fp_rate: 354 or h igher, SPEC int_speed_base: 14.5 or higher, SPEC fp_speed: 207 or higher, SPEC fp_base: 138 or higher) 2) Storage: Minimum six (6) x 300 GB (or higher capacity) hot-plug enterprise-grade SAS hard disk drive s operating at 10,000 RPM or higher. (Inclusion of the NVMe-SSD parameters and values under SSD Storag e may be omitted). 3) Host Bus Adapter (HBA): Dual-port 32Gb Fibre Channel (FC) Host Bus Adapter o r higher/newer generation. Other ATC Clauses: 1) All items, terms & conditions, specifications are as per Bid document/attached annexure. 2) Packing/Delivery Note: In case of an order, all the packages invariably will have details (Super scribe d ) like Ge M Contract No., Consignee Name, Consignor name, Phone No., etc to avoid refusal of the consig nment at the time of delivery. 3) OTP based delivery is not acceptable at receipt section. 4) Invoice Note: In the event of award of Contractor supplier should upload physically signed Invoice Cop y on Gem Portal well before expiry of contractual delivery period for Payment purpose and Hard Copy of th e Invoices should b e forwarded to Pay and Accounts Officer, RRCAT, PO CAT, Indore, MP-452013 on priorit y. 5) Performance Security Bank Guarantee: Supplier has to ensure delivery of hard copy of the original BG/DD to the Buyer within 15 days of award of contract. 6) Note - If any bidder opts for submission of demand draft in place of Bank Guarantee then it should be I n favour of Pay & Accounts Officer, RRCAT\" payable at Indore. Demand Draft shall be sent to \"Assistant Purc hase Officer, Indore Regional Purchase Unit, RRCAT, Indore-452013 (M.P.) in a sealed envelope super scrib ing boldly Contract Number, so as to reach before the stipulated time."
+    },
+    {
+      "page": 12,
+      "text": "7) GST registration certificate consisting of A & B forms shall be furnished along with your offer. 8) End Use Certificate : No End Use Certificate will be issued against offers received through GeM. 9) EMD NOTES: a) Earnest Money Deposit (EMD) in the form of Demand Draft drawn in favour of \"Pay & Accounts Officer, RRCAT\" payable at Indore and a copy thereof must be uploaded along with quotation and has to ensure de livery of hardcopy t o the Buyer within 5 working days of Bid End date/Bid Opening date. Demand Draft sh all be sent to \"Assistant Purchase Officer-V, Indore Regional Purchase Unit, RRCAT, Indore - 452013 (M.P.) i n a sealed envelope super scribing boldly Bid Number and Due date preferably by Speed Post or drop in IR PU Tender Box kept at Guard House, RRCAT, Indore. b) In addition to EMD/Bid Security exemption applicable as per GeM GTC, the following categories of Bidde rs also be exempted from furnishing EMD/Bid Security: i) DPS registered valid Bidders : Such Bidders shall have to upload scanned copy of relevant registration d ocument in support of EMD/Bid Security exemption claim while bidding. ii) Bidders registered with NSIC under Single Point Registration scheme and uploading valid NSIC certificat e while bid ding. c) Note: EMD shall be accepted only in the form of Demand Draft or Banker’s Cheque or Bank Guarantee. d ) Bidders are requested to upload valid EMD documents at designated place on GeM Portal such as scann ed copy o f Demand Draft/Banker’s Cheque /Bank Guarantee Insurance Surety Bond/ MSME Certificate etc. failing which the bid will be treated as incomplete & liable for rejection without making any reference to th e seller. 10) Bidders while participating in a bid should submit price element(s) in Financial bid only. Ac cordingly, al l bidders are advised not to mention any price element(s) in the technical bid, els e the offer shall be rejected as non responsive. 11) Drivers should carry Original Transport Driving License and Vehicles should posses all the Required Valid Original Road documents such as Registration Certificate Insurance, Fitness an d etc., otherwise the vehicles will not be per mitted in RRCAT for Delivery. 12) Procuring Entity’s right without assigning any reason to: a) Reject any or all of the Bids or b) Cancel the tender process, or c) Abandon the procurement of the goods, or d) Issue another tender for identical or similar goods. 13) Self-Certification under preference to MAKE IN INDIA Order Certificate: As per 'Make In India' policy, all bidders must furnish MII document as per format enclosed herewith. (WITH PROPER DATE, GEM BID NUMBER, ITEM DETAILS, BIDDER REF., COMPLETE MII VALUE ADDITION ADDRESS IN DETAIL ETC.). Please also note that the following conditions while submission of the aforesaid Certificate w.r.t. Certificati on under preference to Make in India (Annexure-XI) to avoid any rejection at a later stage : a) If OEM has participated, the OEM firm shall submit MII local content certificate (as per the format attach ed below in buyer added bid specific ATC document) in their letterhead. 14) IMP. NOTE FOR Bidder Qualification Criteria & Bid Evaluation Criteria: Details of Bidder Qualification Criteria & Bid Evaluation Criteria are provided in the attached technical spec ifications of the bid document and shall be complied with by the bidder while submitting the offer. 15) Supply shall be made in Single lot. 16) LIABILITY UNDER WORKMEN COMPENSATION ACT: The contractor shall at all time indemnify the Purchaser against any claim which may be made under the"
+    },
+    {
+      "page": 13,
+      "text": "Workmen Compensation Act, 1923 or any statutory modifications thereof or otherwise for or in respect of a ny damage or compensation payable in consequence of any accident, death or injury sustained by any wo rker or person in the employment of the contractor. PG-V/73435 . 7. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8289494",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 18-12-2026 15:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 19-12-2026 15:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 120 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Atomic Energy",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Directorate Of Purchase And Stores",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :hod_dps_gem@dpsdae.gov.in Buyer Email id: apofive@rrcat.gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 3",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Servers (V2) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Amount: 150000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Amount: 150000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 2,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 2,
+      "quote": "() /Duration of ePBG required (Months).: 41",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "emd_exemption",
+      "page": 2,
+      "quote": "EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Description of Stores: Server with standard 1 year warranty | Form Factor: Rack | Size (RU): 2 | Number of Sockets Available on the Server: 2, 4 Or higher | Number of Sockets Populated with Processors on the Server: 2",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 6,
+      "quote": "Processor Number: AMD EPYC 9115, AMD EPYC 9135, AMD EPYC 9175F, AMD EPYC 8124P, AMD EPYC 8124PN, AMD EPYC 9124, AMD EPYC 9174F, AMD EPYC 9184X, AMD EPYC 7F52, AMD EPYC 7401P, AMD EPYC 7401, AMD EPYC 7451, AMD EPYC 7352, AMD EPYC 7402P, AMD EPYC 7402, AMD EPYC 7F72, AMD EPYC 74F3, AMD EPYC 7473X, AMD EPYC 7443P, AMD EPYC 7443, AMD EPYC 7413, AMD EPYC 8224P, AMD EPYC 8224PN, AMD EPYC 9224, AMD EPYC 9254, AMD EPYC 9274F, AMD EPYC 9255, AMD EPYC 9275F, AMD EPYC 7453, AMD EPYC 7551P, AMD EPYC 7551, AMD EPYC 7501, AMD EPYC 7601, AMD EPYC 7452, AMD EPYC 7502P, AMD EPYC 7532, AMD EPYC 7502, AMD EPYC 7542, AMD EPYC 75F3, AMD EPYC 7573X, AMD EPYC 7543P, AMD EPYC 7543, AMD EPYC 7513, AMD EPYC 8324P, AMD EPYC 8324PN, AMD EPYC 9354P, AMD EPYC 9334, AMD EPYC 9354, AMD EPYC 9374F, AMD EPYC 9384X, AMD EPYC 9335, AMD EPYC 9355P, AMD EPYC 9355, AMD EPYC 9375F, AMD EPYC 9365, AMD EPYC 7552, AMD EPYC 7642, AMD EPYC 7643P, AMD EPYC 7643, AMD EPYC 8434P, AMD EPYC 8434PN, AMD EPYC 9454P, AMD EPYC 9454, AMD EPYC 9474F, AMD EPYC 9455P, AMD EPYC 9455, AMD EPYC 9475F, AMD EPYC 7663, AMD EPYC 7663P, AMD EPYC 7702P, AMD EPYC 7662, AMD EPYC 7702, AMD EPYC 7742, AMD EPYC 7H12, AMD EPYC 7773X, AMD EPYC 7763, AMD EPYC 7713P, AMD EPYC 7713, AMD EPYC 8534P, AMD EPYC 8534PN, AMD EPYC 9554P, AMD EPYC 9534, AMD EPYC 9554, AMD EPYC 9535, AMD EPYC 9555P, AMD EPYC 9555, AMD EPYC 9575F, AMD EPYC 9565, AMD EPYC 9634, AMD EPYC 9654P, AMD EPYC 9654, AMD EPYC 9684X, AMD EPYC 9655P, AMD EPYC 9645, AMD EPYC 9655, AMD EPYC 9734, AMD EPYC 9754S, AMD EPYC 9754, AMD EPYC 9745, AMD EPYC 9755, AMD EPYC 9825, AMD EPYC 9845, AMD EPYC 9965, Intel Xeon CPU Max 9462, Intel Xeon 6730P, Intel Xeon Platinum 8562Y+, Intel Xeon Platinum 8462Y+, Intel Xeon CPU Max 9460, Intel Xeon Gold 6458Q, Intel Xeon Gold 6558Q, Intel Xeon Platinum 8460Y+, Intel Xeon Platinum 8380H, Intel Xeon CPU Max 9468, Intel Xeon Gold 6226R, Intel Xeon Platinum 8460H, Intel Xeon CPU Max 9470, Intel Xeon CPU Max 9480, Intel Xeon Platinum 8458P, Intel Xeon Gold 6230R, Intel Xeon Platinum 8468V, Intel Xeon Platinum 8470N, Intel Xeon Platinum 8468H, Intel Xeon Platinum 8468, Intel Xeon Platinum 8470, Intel Xeon 6740P, Intel Xeon Platinum 8568Y+, Intel Xeon 6741P, Intel Xeon Platinum 8570, Intel Xeon Platinum 8470Q, Intel Xeon 6746E, Intel Xeon Platinum 8592V, Intel Xeon Platinum 8480+, Intel Xeon 6740E, Intel Xeon Platinum 8490H, Intel Xeon 6747P, Intel Xeon Platinum 8580, Intel Xeon 6756E, Intel Xeon Platinum 8593Q, Intel Xeon Platinum 8592+, Intel Xeon 6766E, Intel Xeon 6760P, Intel Xeon 6761P, Intel Xeon 6767P, Intel Xeon 6780E, Intel Xeon 6781P, Intel Xeon 6787P, Intel Xeon 6530P, Intel Xeon 6520P, Intel Xeon 6724P, Intel Xeon 6725P, Intel Xeon 6728P, Intel Xeon 6736P, Intel Xeon 6737P, Intel Xeon 6738P, Intel Xeon 6748P, Intel Xeon 6788P Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 7,
+      "quote": "Expansion Slots (PCIe x1): 0, 1, 2 Or higher | Expansion Slots (PCIe x4): 0, 1, 2 Or higher | Expansion Slots (PCIe x8): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 Or higher | Expansion Slots (PCIe x16): 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 Or higher | Graphic Card Availability: No, Yes Or higher | Maximum Number of Slots available for Graphics Card(s): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher | Maximum Number of Slots Populated with Graphic Card(s) Unit: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher | Graphics Processing Unit (GPU) Number: Not Applicable Or higher | Type of RAM: DDR5 with ECC Or higher | Total Number of DIMM Slots available: 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64 Or higher | Number of DIMM Slots populated with RAM: 4 | Total Memory (RAM) Size Installed (in GB): 128, 256, 512, 1024, 2048, 4096 Or higher | Type of Interface for SSD: M.2/NVMe-SSD | Type of SSD: Read Intensive for M.2/NVMe Interface (DWPD- 1) | SSD Hot Swappable: Yes for M.2/NVMe SSD Or higher | Total Number of Slots available for SATA SSD Storage: 0.0 Or higher | Number of Slot Populated with SATA SSD: 0.0 | Capacity offered per SATA SSD (in GB): 0.0 Or higher | Total Number of Slots Available for SAS SSD: 0.0 Or higher | Number of Slots Populated with SAS SSD: 0.0 | Capacity Offered per SAS SSD (in GB): 0.0 Or higher | Total Number of Slots available for NVMe SSD: 2.0 Or higher | Number of Slots Populated with NVMe SSD: 2.0 | Capacity Offered per NVMe SSD (in GB): 960.0 Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 8,
+      "quote": "Type of Interface for Hard Disk Drive (HDD): NL SAS-HDD | HDD Speed (in RPM): 7200 for NL SAS-HDD Or higher | Total Number of Slots Available for SATA HDD: 0.0 Or higher | Number of Slots populated with SATA HDD: 0.0 | Capacity Offered per SATA HDD (in GB): 0.0 Or higher | Total Number of Slots Available for SAS-HDD: 0.0 Or higher | Number of Slots Populated with SAS-HDD: 0.0 | Capacity Offered per SAS-HDD (in GB): 0.0 Or higher | Total number of slots available for NL SAS-HDD: 8.0 Or higher | Number of Slots populated with NL SAS-HDD: 6.0 | Capacity Offered per NL SAS- HDD: 4000.0 Or higher | RAID level: RAID 0, RAID 1, RAID 5, RAID 6 | Number of RAID Controller Cards: 1.0 | Number of RAID Controller Ports: 8.0 | Speed of RAID Controller Ports (in GBPS): 12.0 | RAID Controller Cache (in GB): 8.0 | Network Card Supported: 1G, 10G, 25G | Number of Networking Interface Cards (LAN): 1 | Total Number of Ports in Server: 4 x 1G, 2 x 10G with SFP+, 2 x 10G RJ 45 | Fibre Channel (FC) Host Bus Adapter (HBA) Speed (in GBPS): Not Applicable, 16, 32, 64 Or higher | Total Number of Infiniband Ports required in Server: Not Applicable | Networking Interface Card Features: Asset Feature Tracking, Security Management, Remote Wake up | Video Controller (Support VGA or above resolution): Yes Or higher | DVD ROM (Internal/External): No, Yes Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 9,
+      "quote": "USB Ports (version 2 Point 0): 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher | USB Ports (version 3 Point 0): 2, 3, 4, 5, 6, 7, 8, 9, 10 Or higher | Total Number of Spare Bays Available for Future Upgradation (Internal): 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 Or higher | Total Number of Spare Bays Available for Future Upgradation (Hot Pluggable): 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 Or higher | Certifications Compliance (Operating System): Windows | Certification Compliance (Virtualization/Cloud Platform): VM ware, Hyper-V, Oracle Virtualization | Management Features-1: Remoter Power On / Shutdown of Server, Remote Management of Server over LAN & WAN with SSL Encryption through Gigabit Management Port, Virtual Media Support with All Required Licenses, Remote KVM, Server Health Logging, Out of Band Management | Security Features-1: Secure Boot (Firmware and BIOS Level Security), Provision to Lock the System on Breach, Hardware root of trust/Dual Root of Trust, Policy Based Security, Intrusion detection, Malicious Code Free design (to be certified by OEM) | Security Features-2: Provision for Cryptographic firmware Updates, Capability to stop execution of Application/Hypervisor/Operating System on predefined security breach, Secure / Automatic BIOS recovery, Network Card Secure Firmware Boot, In case of any security breach system should provide the lock down feature | Server Scalability to be Achieved within the Box and Without Adding Nodes: Yes Or higher | Redundant Power Supply: Yes Or higher | Hot Swappable (Redundant Power Supply): Yes Or higher | Redundant Fan: Yes Or higher",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "consignees",
+      "page": 10,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Jayachandran M I | 452013,Indore Regional Purchase & Stores Unit (DPS/DAE) Raja Ramana Centre for Advanced Technology P.O. CAT, Indore 452013 | 3 | 30",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 10,
+      "quote": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Warranty Warranty period of the supplied products shall be 3 years from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 11,
+      "quote": "delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 4. Forms of EMD and PBG Bidders can also submit the EMD with Account Payee Demand Draft in favour of PAY AND ACCOUNTS OFFICER, RRCAT payable at INDORE-452013 . Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date / Bid Opening date. 5. Forms of EMD and PBG Successful Bidder can submit the Performance Security in the form of Account Payee Demand Draft also (besides PBG which is allowed as per GeM GTC). DD should be made in favour of PAY AND ACCOUNTS OFFICER, RRCAT payable at INDORE-452013 . After award of contract, Successful Bidder can upload scanned copy of the DD in place of PBG and has to ensure delivery of hard copy to the original DD to the Buyer within 15 days of award of contract. 6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Additional Technical Specification Parameter: 1) Benchmark Performance Requirements: (SPEC int_rate_base: 241 or higher, SPEC fp_rate: 354 or h igher, SPEC int_speed_base: 14.5 or higher, SPEC fp_speed: 207 or higher, SPEC fp_base: 138 or higher) 2) Storage: Minimum six (6) x 300 GB (or higher capacity) hot-plug enterprise-grade SAS hard disk drive s operating at 10,000 RPM or higher. (Inclusion of the NVMe-SSD parameters and values under SSD Storag e may be omitted). 3) Host Bus Adapter (HBA): Dual-port 32Gb Fibre Channel (FC) Host Bus Adapter o r higher/newer generation. Other ATC Clauses: 1) All items, terms & conditions, specifications are as per Bid document/attached annexure. 2) Packing/Delivery Note: In case of an order, all the packages invariably will have details (Super scribe d ) like Ge M Contract No., Consignee Name, Consignor name, Phone No., etc to avoid refusal of the consig nment at the time of delivery. 3) OTP based delivery is not acceptable at receipt section. 4) Invoice Note: In the event of award of Contractor supplier should upload physically signed Invoice Cop y on Gem Portal well before expiry of contractual delivery period for Payment purpose and Hard Copy of th e Invoices should b e forwarded to Pay and Accounts Officer, RRCAT, PO CAT, Indore, MP-452013 on priorit y. 5) Performance Security Bank Guarantee: Supplier has to ensure delivery of hard copy of the original BG/DD to the Buyer within 15 days of award of contract. 6) Note - If any bidder opts for submission of demand draft in place of Bank Guarantee then it should be I n favour of Pay & Accounts Officer, RRCAT\" payable at Indore. Demand Draft shall be sent to \"Assistant Purc hase Officer, Indore Regional Purchase Unit, RRCAT, Indore-452013 (M.P.) in a sealed envelope super scrib ing boldly Contract Number, so as to reach before the stipulated time.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 12,
+      "quote": "7) GST registration certificate consisting of A & B forms shall be furnished along with your offer. 8) End Use Certificate : No End Use Certificate will be issued against offers received through GeM. 9) EMD NOTES: a) Earnest Money Deposit (EMD) in the form of Demand Draft drawn in favour of \"Pay & Accounts Officer, RRCAT\" payable at Indore and a copy thereof must be uploaded along with quotation and has to ensure de livery of hardcopy t o the Buyer within 5 working days of Bid End date/Bid Opening date. Demand Draft sh all be sent to \"Assistant Purchase Officer-V, Indore Regional Purchase Unit, RRCAT, Indore - 452013 (M.P.) i n a sealed envelope super scribing boldly Bid Number and Due date preferably by Speed Post or drop in IR PU Tender Box kept at Guard House, RRCAT, Indore. b) In addition to EMD/Bid Security exemption applicable as per GeM GTC, the following categories of Bidde rs also be exempted from furnishing EMD/Bid Security: i) DPS registered valid Bidders : Such Bidders shall have to upload scanned copy of relevant registration d ocument in support of EMD/Bid Security exemption claim while bidding. ii) Bidders registered with NSIC under Single Point Registration scheme and uploading valid NSIC certificat e while bid ding. c) Note: EMD shall be accepted only in the form of Demand Draft or Banker’s Cheque or Bank Guarantee. d ) Bidders are requested to upload valid EMD documents at designated place on GeM Portal such as scann ed copy o f Demand Draft/Banker’s Cheque /Bank Guarantee Insurance Surety Bond/ MSME Certificate etc. failing which the bid will be treated as incomplete & liable for rejection without making any reference to th e seller. 10) Bidders while participating in a bid should submit price element(s) in Financial bid only. Ac cordingly, al l bidders are advised not to mention any price element(s) in the technical bid, els e the offer shall be rejected as non responsive. 11) Drivers should carry Original Transport Driving License and Vehicles should posses all the Required Valid Original Road documents such as Registration Certificate Insurance, Fitness an d etc., otherwise the vehicles will not be per mitted in RRCAT for Delivery. 12) Procuring Entity’s right without assigning any reason to: a) Reject any or all of the Bids or b) Cancel the tender process, or c) Abandon the procurement of the goods, or d) Issue another tender for identical or similar goods. 13) Self-Certification under preference to MAKE IN INDIA Order Certificate: As per 'Make In India' policy, all bidders must furnish MII document as per format enclosed herewith. (WITH PROPER DATE, GEM BID NUMBER, ITEM DETAILS, BIDDER REF., COMPLETE MII VALUE ADDITION ADDRESS IN DETAIL ETC.). Please also note that the following conditions while submission of the aforesaid Certificate w.r.t. Certificati on under preference to Make in India (Annexure-XI) to avoid any rejection at a later stage : a) If OEM has participated, the OEM firm shall submit MII local content certificate (as per the format attach ed below in buyer added bid specific ATC document) in their letterhead. 14) IMP. NOTE FOR Bidder Qualification Criteria & Bid Evaluation Criteria: Details of Bidder Qualification Criteria & Bid Evaluation Criteria are provided in the attached technical spec ifications of the bid document and shall be complied with by the bidder while submitting the offer. 15) Supply shall be made in Single lot. 16) LIABILITY UNDER WORKMEN COMPENSATION ACT: The contractor shall at all time indemnify the Purchaser against any claim which may be made under the",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 13,
+      "quote": "Workmen Compensation Act, 1923 or any statutory modifications thereof or otherwise for or in respect of a ny damage or compensation payable in consequence of any accident, death or injury sustained by any wo rker or person in the employment of the contractor. PG-V/73435 . 7. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10183787"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

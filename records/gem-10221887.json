@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8322365",
   "title": "Register (V2)",
   "description": "Register (V2)",
-  "organisation": "Railways Public Sector Undertakings",
-  "ministry": "Ministry of Railways",
+  "organisation": "Container Corporation Of India Limited",
+  "ministry": "Ministry Of Railways",
   "department": "Railways Public Sector Undertakings",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "Register (V2)",
   "quantity": 50,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-27T11:08:04+05:30",
   "closing_at": "2026-11-30T12:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 3
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/-GzKlR7qo5_-Wtq5HwmWP9QzMRgjGbUyXQIBELtbe6g",
+      "page": 3
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261127",
+      "page": 6
     }
   ],
   "tags": [
@@ -34,5 +49,239 @@
   ],
   "source_fetched_at": "2026-11-29T02:52:21.492Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-01T12:00:00+05:30",
+  "office": "Corporate Office",
+  "buyer_email": "buycon244.ccil.dl@gembuyer.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "tender_type": "Single Packet Bid",
+  "offer_validity": "30 (Days)",
+  "source_document_fetched_at": "2026-11-29T08:26:06.668688+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "5a7480928f92a0bc15527c46b06f438558fb07b25768845b9433dc4eb6c9ee2f",
+  "document_pages": 6,
+  "eligibility": [
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 4,
+      "consignee": "Seema Kumari",
+      "address": "110020,Container Corporation of India Limited (GSTIN - 07AAACC1205A1ZP) NSIC, MDBP Building, 3rd Floor, Okhla Industrial Estate, Opposite to NSIC Okhla Metro Station, New Delhi",
+      "quantity": 50,
+      "quantity_label": "Quantity",
+      "delivery_days": 15
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 3,
+      "parameters": [
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Product Type",
+          "value": "Register"
+        },
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Register type",
+          "value": "Dispatch register"
+        },
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Inner paper specification confirming as per Is 1848 (Part 1)",
+          "value": "Account Book paper, Azure Laid paper, Bond paper, Cream laid and cream wove/printing white/printing coloured/printing offset paper, Printing maplitho paper"
+        },
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Paper colour",
+          "value": "White, Green/Light Green"
+        },
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Number of pages (Excluding Cover)",
+          "value": "201-250"
+        },
+        {
+          "group": "GENERAL REQUIREMENT",
+          "parameter": "Binding of Register",
+          "value": "Hardcover Binding"
+        },
+        {
+          "group": "GRAMMAGE AND DIMENSION",
+          "parameter": "Grammage (substance) of Paper (in GSM)",
+          "value": "60, 90"
+        },
+        {
+          "group": "GRAMMAGE AND DIMENSION",
+          "parameter": "Minimum Length of Register (in mm)",
+          "value": "148.0, 210.0 (millimeter)"
+        },
+        {
+          "group": "GRAMMAGE AND DIMENSION",
+          "parameter": "Minimum Width of Register (in mm)",
+          "value": "176.0, 297.0 (millimeter)"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Grammage (substance) of cover board (in GSM)",
+          "value": "110, 275"
+        },
+        {
+          "group": "PRINTING",
+          "parameter": "Printing language",
+          "value": "English, Hindi"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 4,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to"
+    },
+    {
+      "page": 5,
+      "text": "increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8322365",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 30-11-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 01-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 30 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Railways Public Sector Undertakings",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Container Corporation Of India Limited",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Corporate Office",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :hod1.ccil.dl@gembuyer.in Buyer Email id: buycon244.ccil.dl@gembuyer.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 50",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Register (V2) (Q4)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "tender_type",
+      "page": 1,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 3,
+      "quote": "Product Type: Register | Register type: Dispatch register | Inner paper specification confirming as per Is 1848 (Part 1): Account Book paper, Azure Laid paper, Bond paper, Cream laid and cream wove/printing white/printing coloured/printing offset paper, Printing maplitho paper | Paper colour: White, Green/Light Green | Number of pages (Excluding Cover): 201-250 | Binding of Register: Hardcover Binding | Grammage (substance) of Paper (in GSM): 60, 90 | Minimum Length of Register (in mm): 148.0, 210.0 (millimeter) | Minimum Width of Register (in mm): 176.0, 297.0 (millimeter)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Grammage (substance) of cover board (in GSM): 110, 275 | Printing language: English, Hindi",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "consignees",
+      "page": 4,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Seema Kumari | 110020,Container Corporation of India Limited (GSTIN - 07AAACC1205A1ZP) NSIC, MDBP Building, 3rd Floor, Okhla Industrial Estate, Opposite to NSIC Okhla Metro Station, New Delhi | 50 | 15",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 4,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10221887"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

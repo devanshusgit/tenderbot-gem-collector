@@ -4,9 +4,9 @@
   "status": "failed",
   "source_total": 44614,
   "note": "Imported actual source observations; cloud traversal starts from page1 for conservative coverage.",
-  "last_run_at": "2026-11-29T20:19:42.627910+00:00",
+  "last_run_at": "2026-11-29T20:33:29.724858+00:00",
   "error": "PortalError",
-  "source_checked_at": "2026-11-29T20:26:56.100783+00:00",
+  "source_checked_at": "2026-11-29T20:41:43.117374+00:00",
   "source_health": {
     "status": "unavailable",
     "stage": "http",
@@ -29,10 +29,10 @@
   "last_run_kind": "documents",
   "last_documents_success_at": "2026-11-29T08:51:56.985934+00:00",
   "document_batch": {
-    "attempted": 208,
-    "downloaded": 179,
-    "failed": 29,
-    "source_failures": 29
+    "attempted": 272,
+    "downloaded": 253,
+    "failed": 19,
+    "source_failures": 19
   },
   "error_message": "The document source remains unavailable after bounded transport attempts; retry the batch later."
 }

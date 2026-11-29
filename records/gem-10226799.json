@@ -5,9 +5,9 @@
   "tender_id": "GEM/2026/R/778498",
   "title": "FF8201040015,FF8301160659,FF8301160799,FF8301160187,FF8301160802,FF8301160462,FF8301160810,FF830116",
   "description": "FF8201040015,FF8301160659,FF8301160799,FF8301160187,FF8301160802,FF8301160462,FF8301160810,FF8301160365,FF8301160527,FF8301160241,FF8301160276,FF8301160284,FF8301160306,FF8301160438,FF8301160411,FF8301160497,FF8301160500,FF8301160519,FF8301160012,FF8301160020,FF8301160373,FF8301160063,FF8301160071,FF8301160080,FF8301160330,FF8301160349,FF8301160039,FF8301160047,FF8301160055,FF8301160381,FF8301160390,FF8301160322,FF8301160314,FF8301160179,FF8301160160,FF8301160454,FF8301160829,FF8122511015,FF8122511040,FF8301160470",
-  "organisation": "Department of Heavy Industry",
-  "ministry": "Ministry of Heavy Industries and Public Enterprises",
-  "department": "Department of Heavy Industry",
+  "organisation": "Bharat Heavy Electricals Limited (bhel)",
+  "ministry": "Ministry Of Heavy Industries And Public Enterprises",
+  "department": "Department Of Heavy Industry",
   "portal_name": "GeM",
   "state": [],
   "city": [],
@@ -25,8 +25,18 @@
   "listing_url": "https://bidplus.gem.gov.in/all-bids",
   "documents": [
     {
-      "name": "Original GeM bid document",
+      "name": "Original GeM reverse auction document",
       "url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "name": "GEM/2026/B/8148661",
+      "url": "https://bidplus.gem.gov.in/showbidDocument/10021482",
+      "page": 1
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261128",
+      "page": 2
     }
   ],
   "tags": [
@@ -34,5 +44,105 @@
   ],
   "source_fetched_at": "2026-11-29T11:12:29.141Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "office": "10110009-heep, Haridwar",
+  "ra_start_at": "2026-11-29T09:00:00+05:30",
+  "auto_extension": "If any seller submits the offer price during last 15 minutes of RA end time, then RA will be automatically extended for next 15 minutes from the last participation time. There is no limit on such RA extension cycle.",
+  "mse_exemption": "MSE Exemption for Years of Experience and Turnover: No",
+  "startup_exemption": "Startup Exemption for Years of Experience and Turnover: No",
+  "originating_bid_reference": "GEM/2026/B/8148661",
+  "source_document_fetched_at": "2026-11-29T20:34:09.766793+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "ec78211639d05e5be6a7cafdf0dd31a6c6314db45d3f10f51736b24892f86db2",
+  "document_pages": 2,
+  "eligibility": [
+    "MSE Exemption for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Exemption for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [],
+  "technical_specifications": [],
+  "buyer_added_terms": [],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "RA Number: GEM/2026/R/778498",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "originating_bid_reference",
+      "page": 1,
+      "quote": "Please refer to Bid document of GEM/2026/B/8148661",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "ra_start_at",
+      "page": 1,
+      "quote": "RA Start Date/Time: 29-11-2026 09:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "RA End Date/Time: 30-11-2026 15:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Heavy Industries And Public Enterprises",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Heavy Industry",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Bharat Heavy Electricals Limited (bhel)",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: 10110009-heep, Haridwar",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 4356",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: FF8201040015 , FF8301160659 , FF8301160799 , FF8301160187 , FF8301160802 , FF8301160462 , FF8301160810 , FF8301160365 , FF8301160527 , FF8301160241 , FF8301160276 , FF8301160284 , FF8301160306 , FF8301160438 , FF8301160411 , FF8301160497 , FF8301160500 , FF8301160519 , FF8301160012 , FF8301160020 , FF8301160373 , FF8301160063 , FF8301160071 , FF8301160080 , FF8301160330 , FF8301160349 , FF8301160039 , FF8301160047 , FF8301160055 , FF8301160381 , FF8301160390 , FF8301160322 , FF8301160314 , FF8301160179 , FF8301160160 , FF8301160454 , FF8301160829 , FF8122511015 , FF8122511040 , FF8301160470",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "auto_extension",
+      "page": 1,
+      "quote": "Auto Extension: If any seller submits the offer price during last 15 minutes of RA end time, then RA will be automatically extended for next 15 minutes from the last participation time. There is no limit on such RA extension cycle.",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "mse_exemption",
+      "page": 1,
+      "quote": "MSE Exemption for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    },
+    {
+      "field": "startup_exemption",
+      "page": 1,
+      "quote": "Startup Exemption for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10226799"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded GeM reverse auction PDF. Check the linked originating bid document for technical specifications, terms and other details, and confirm any corrigenda."
 }

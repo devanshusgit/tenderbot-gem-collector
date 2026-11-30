@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8224243",
   "title": "Process Calibrator",
   "description": "Process Calibrator",
-  "organisation": "NA",
-  "ministry": "Ministry of Power",
-  "department": "NA",
+  "organisation": "Nhpc Limited",
+  "ministry": "Ministry Of Power",
+  "department": "Na",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Process Calibrator",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T12:56:09+05:30",
   "closing_at": "2026-12-17T17:00:00+05:30",
   "status": "active",
@@ -27,6 +27,26 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/ULl1IMLEX0T7NpwRy_uu4yu8uQECZA-_TEACOZxLEIk",
+      "page": 4
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Oct/GEM_2026_B_8224243/CLM0010/ATCdoc_42171a9b-d7ab-4318-86a71793431790238_BKSHYAM.pdf",
+      "page": 8
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 9
     }
   ],
   "tags": [
@@ -34,5 +54,359 @@
   ],
   "source_fetched_at": "2026-11-28T22:09:20.819Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-18T17:00:00+05:30",
+  "office": "Nhpc Limited Kishanganga Power Station Bandipora",
+  "buyer_email": "bk_shyam@nhpc.nic.in",
+  "emd_required": false,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 17,
+  "offer_validity": "120 (Days)",
+  "estimated_bid_value": 194500,
+  "source_document_fetched_at": "2026-11-30T08:51:47.041311+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "36c456f20016726c076cf8d89383bfc81c56196b78f14f78f0c1a80410e2b7ca",
+  "document_pages": 10,
+  "eligibility": [
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)",
+    "Past performance: 50 % (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 6,
+      "consignee": "Sanjay Kumar",
+      "address": "193502,STORE DIVISION NHPC LIMITED (Kishanganga Power Station)",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 60
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Generic",
+          "parameter": "Connections",
+          "value": "Banana plugs"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Power",
+          "value": "Battery Operated, 230 V or 110 V (Optional), Mains with battery charging"
+        },
+        {
+          "group": null,
+          "parameter": "Type",
+          "value": "Portable"
+        },
+        {
+          "group": null,
+          "parameter": "Battery life",
+          "value": "20 hours typical battery life"
+        },
+        {
+          "group": null,
+          "parameter": "Battery Type",
+          "value": "PP3 size, 9 V battery, 4 AA batteries 1.5 V or rechargeable Ni-Mh batteries"
+        },
+        {
+          "group": null,
+          "parameter": "Display",
+          "value": "4.5 digit LCD display"
+        },
+        {
+          "group": "Voltage Source",
+          "parameter": "Accuracy for Voltage Source",
+          "value": "0.02 % of FS @ 0 to 22 V"
+        },
+        {
+          "group": "Voltage Source",
+          "parameter": "Resolution for Voltage Source",
+          "value": "100 micro Volt @ 0 to 200 mV, 1 mV @ 0 to 2 V , 10 mV @ 0 to 20 V, 10 micro Volt, 100 micro Volt above 0.2 V @ 0 to 220 mV, 100 micro Volt, 1 mV above 2 V @ 0 to 2.2 V, 1 mV, 10m V above 20 V @ 0 to 22 V"
+        },
+        {
+          "group": "Voltage Source",
+          "parameter": "Range for Voltage Source",
+          "value": "0 to 200 mV, 0 to 2 V, 0 to 20 V, 0 to 220 mV, 0 to 2.2 V, 0 to 22 V"
+        },
+        {
+          "group": "Voltage Source",
+          "parameter": "Output Current(mA)",
+          "value": "20, 25"
+        },
+        {
+          "group": "Voltage measure",
+          "parameter": "Voltage Measure Range",
+          "value": "0 to 200 mV, 0 to 2 V, 0 to 20 V, 0 to 220 mV, 0 to 2.2 V, 0 to 22 V"
+        },
+        {
+          "group": "Voltage measure",
+          "parameter": "Accuracy for Voltage measure",
+          "value": "0.02 % of FS +/- 1 digit @ 0 to 22 V"
+        },
+        {
+          "group": "Voltage measure",
+          "parameter": "Resolution for Voltage measure",
+          "value": "100 micro Volt @ 0 to 200 mV, 1 mV @ 0 to 2 V , 10 mV @ 0 to 20 V, 10 micro Volt, 100 micro Volt above 0.2 V @ 0 to 220 mV, 100 micro Volt, 1 mV above 2 V @ 0 to 2.2 V, 1 mV, 10m V above 20 V @ 0 to 22 V"
+        },
+        {
+          "group": "Current Source",
+          "parameter": "Range for Current Source",
+          "value": "0 to 200 micro Amps, 0 to 2 mA, 0 to 20 mA, 0 to 220 micro Amps, 0 to 2.2 mA, 0 to 22 mA"
+        },
+        {
+          "group": "Current Source",
+          "parameter": "Output Voltage (Max) Volt",
+          "value": "24"
+        },
+        {
+          "group": "Current Source",
+          "parameter": "Resolution for Current Source",
+          "value": "100 nA @ 0 to 200 micro Amps, 1 micro Amps @ 0 to 2mA, 10 micro Amps @ 0 to 20mA, 10 nA, 0.1 micro Amps above 200 mA @ 0 to 220 micro Amps, 0.1 micro Amps, 1 micro Amps above 2 mA @ 0 to 2.2mA, 1 micro Amps, 10 micro Amps above 20 mA @ 0 to 22mA"
+        },
+        {
+          "group": "Current Source",
+          "parameter": "Accuracy for Current Source",
+          "value": "0.02 % of FS @ 0 to 22mA"
+        },
+        {
+          "group": "Current Measure",
+          "parameter": "Resolution for Current Measure",
+          "value": "100 nA @ 0 to 200 micro Amps, 1 micro Amps @ 0 to 2mA, 10 micro Amps @ 0 to 20mA, 10 nA, 0.1 micro Amps above 200 mA @ 0 to 220 micro Amps, 0.1 micro Amps, 1 micro Amps above 2 mA @ 0 to 2.2mA, 1 micro Amps, 10 micro Amps above 20 mA @ 0 to 22mA"
+        },
+        {
+          "group": "Current Measure",
+          "parameter": "Range for Current Measure",
+          "value": "0 to 200 micro Amps, 0 to 2 mA, 0 to 20 mA, 0 to 220 micro Amps, 0 to 2.2 mA, 0 to 22 mA"
+        },
+        {
+          "group": "Current Measure",
+          "parameter": "Accuracy for Current Measure",
+          "value": "0.02 % of FS +/- 1 digit @ 0 to 22mA"
+        },
+        {
+          "group": "Warranty",
+          "parameter": "Warranty (Years)",
+          "value": "1.0 (year)"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "parameters": [
+        {
+          "group": "Bill of material",
+          "parameter": "Accessories",
+          "value": "Main instrument, Battery, carrying case, calibration certificate, user manual, test leads"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 6,
+      "text": "1. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card. b. Copy of GSTIN. c. Copy of Cancelled Cheque. d. Copy of EFT Mandate duly certified by Bank. 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Following ‘Qualifying Criteria’ provided hereunder shall supersede elsewhere pr ovided in the bid document, for evaluation purpose. 1. Experience Criteria and Past Performance: The Bidder or its OEM {them selves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products i.e. Supply of 01 No. Milliamp Process Cl amp Meter to any Central / State Govt Organization / PSU / Public Listed Comp any in at least one of the last 03 (three) Financial years or current financial year up to the last day of the month previous to one in which the bids are invited. Co pies of relevant contracts and Completion Certificate is to be submitted along with bid."
+    },
+    {
+      "page": 7,
+      "text": "In case, Bidder or its OEM {themselves or through re-seller(s)} have supplied sa me or similar Category Products to non-Government entity, the bidder shall req uire to submit relevant contracts / experience certificate issued by the non-Gov ernment entity along with notarized copy of Taxable invoice/ TDS certificate (if a pplicable) for corresponding value of contracts issued by the non-Government e ntity. 2. OEM Authorisation: The bidder shall submit OEM Authorisation of Electrica l Measuring Instrument. Wherever Authorised Distributors/ service providers are submitting the bid, Authorisation Form /Certificate with OEM/ Original Servic e Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid. In case of OEM Authorization Certificate, the bidders shall submit a valid Genera l Authorized Service Provider Certificate (without reference to specific tender) d uly signed by the authorized person and be properly stamped by the OEM. Tend er specific Authorization in favour of particular dealer/ bidder will not be entertai ned. 3. In the tender either the manufacturer or its authorised dealer can be consider ed as valid bidders. In case where the manufacturer has submitted the bid, the bids of its authorised dealer will not be considered. 4. Minimum Average Annual Turnover of the bidder (For 3 Years): The average a nnual financial Turnover of “the bidder” during the last three years, ending on 3 1st March 2026 should be Rs. 1 Lakh as per the Annual Report (Audited Balance Sheet and Profit & Loss account) of the relevant period, duly authenticated by a Chartered Accountant / Cost Accountant in India. 5. Exemption in Experience/ Past Performance criteria and Turnover criteria not given to MSEs and Start-up bidders. 6. Special Conditions of Contract (SCC) attached in the Buyer Added Bid Specific ATC shall prevail over the GeM GTCs provided in bid document. 7. Duly filled and signed Technical Specification, attached in Buyer Added Bid S pecific ATC tab is to be submitted by bidder. 8. NHPC will not be responsible for any increase in tax rate and any new tax ann ounced by the Government in delayed period of the contract where default is o n the part of the Contractor."
+    },
+    {
+      "page": 8,
+      "text": "9. PERFORMANCE SECURITY: Amount @ 5% of Contract Price should be sub mitted in the form of demand draft or to be paid online in favour of “Collection Account NHPC Limited Kishanganga HE Project”, Payable at “State Bank of India , BANDIPORA”, “Account No.-30965097784”, “IFSC Code: SBIN0001362”. In case, performance security submitted in the form of Bank Guarantee, the det ails shall be as under: Name of beneficiary: NHPC Limited, NHPC Office Complex, Sector-33, Faridabad , Haryana-121003. IFSC Code: SBIN0017313, swift code SBININBB824 (NHPC A/ C No.10813608692) Address of the Bank: Branch CAG-II, State Bank of India, Ne w Delhi. (Format as provided in ATC TAB). Note: - i) It may also be ensured that the Bank Guarantee should be issued utilizing the Credit Limit of the concerned supplier/Contractor. 10. During Financial evaluation, MSE purchase preference shall be extended to only those bidders who have also claimed to be an MSE on GeM portal along wit h submission of valid Udyam Registration Certificate with their bid. . 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8224243",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 17-12-2026 17:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 18-12-2026 17:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 120 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Power",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Na",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Nhpc Limited",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Nhpc Limited Kishanganga Power Station Bandipora",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :buycon96.nl.jk@gembuyer.in Buyer Email id: bk_shyam@nhpc.nic.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Process Calibrator (Q3)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 50 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "estimated_bid_value",
+      "page": 2,
+      "quote": "Estimated Bid Value: 194500",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 2,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 2,
+      "quote": "() /Duration of ePBG required (Months).: 17",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Connections: Banana plugs",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Power: Battery Operated, 230 V or 110 V (Optional), Mains with battery charging | Type: Portable | Battery life: 20 hours typical battery life | Battery Type: PP3 size, 9 V battery, 4 AA batteries 1.5 V or rechargeable Ni-Mh batteries | Display: 4.5 digit LCD display | Accuracy for Voltage Source: 0.02 % of FS @ 0 to 22 V | Resolution for Voltage Source: 100 micro Volt @ 0 to 200 mV, 1 mV @ 0 to 2 V , 10 mV @ 0 to 20 V, 10 micro Volt, 100 micro Volt above 0.2 V @ 0 to 220 mV, 100 micro Volt, 1 mV above 2 V @ 0 to 2.2 V, 1 mV, 10m V above 20 V @ 0 to 22 V | Range for Voltage Source: 0 to 200 mV, 0 to 2 V, 0 to 20 V, 0 to 220 mV, 0 to 2.2 V, 0 to 22 V | Output Current(mA): 20, 25 | Voltage Measure Range: 0 to 200 mV, 0 to 2 V, 0 to 20 V, 0 to 220 mV, 0 to 2.2 V, 0 to 22 V | Accuracy for Voltage measure: 0.02 % of FS +/- 1 digit @ 0 to 22 V | Resolution for Voltage measure: 100 micro Volt @ 0 to 200 mV, 1 mV @ 0 to 2 V , 10 mV @ 0 to 20 V, 10 micro Volt, 100 micro Volt above 0.2 V @ 0 to 220 mV, 100 micro Volt, 1 mV above 2 V @ 0 to 2.2 V, 1 mV, 10m V above 20 V @ 0 to 22 V | Range for Current Source: 0 to 200 micro Amps, 0 to 2 mA, 0 to 20 mA, 0 to 220 micro Amps, 0 to 2.2 mA, 0 to 22 mA | Output Voltage (Max) Volt: 24 | Resolution for Current Source: 100 nA @ 0 to 200 micro Amps, 1 micro Amps @ 0 to 2mA, 10 micro Amps @ 0 to 20mA, 10 nA, 0.1 micro Amps above 200 mA @ 0 to 220 micro Amps, 0.1 micro Amps, 1 micro Amps above 2 mA @ 0 to 2.2mA, 1 micro Amps, 10 micro Amps above 20 mA @ 0 to 22mA | Accuracy for Current Source: 0.02 % of FS @ 0 to 22mA | Resolution for Current Measure: 100 nA @ 0 to 200 micro Amps, 1 micro Amps @ 0 to 2mA, 10 micro Amps @ 0 to 20mA, 10 nA, 0.1 micro Amps above 200 mA @ 0 to 220 micro Amps, 0.1 micro Amps, 1 micro Amps above 2 mA @ 0 to 2.2mA, 1 micro Amps, 10 micro Amps above 20 mA @ 0 to 22mA | Range for Current Measure: 0 to 200 micro Amps, 0 to 2 mA, 0 to 20 mA, 0 to 220 micro Amps, 0 to 2.2 mA, 0 to 22 mA | Accuracy for Current Measure: 0.02 % of FS +/- 1 digit @ 0 to 22mA | Warranty (Years): 1.0 (year)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 6,
+      "quote": "Accessories: Main instrument, Battery, carrying case, calibration certificate, user manual, test leads",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "consignees",
+      "page": 6,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Sanjay Kumar | 193502,STORE DIVISION NHPC LIMITED (Kishanganga Power Station) | 1 | 60",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "1. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card. b. Copy of GSTIN. c. Copy of Cancelled Cheque. d. Copy of EFT Mandate duly certified by Bank. 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Following ‘Qualifying Criteria’ provided hereunder shall supersede elsewhere pr ovided in the bid document, for evaluation purpose. 1. Experience Criteria and Past Performance: The Bidder or its OEM {them selves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products i.e. Supply of 01 No. Milliamp Process Cl amp Meter to any Central / State Govt Organization / PSU / Public Listed Comp any in at least one of the last 03 (three) Financial years or current financial year up to the last day of the month previous to one in which the bids are invited. Co pies of relevant contracts and Completion Certificate is to be submitted along with bid.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 7,
+      "quote": "In case, Bidder or its OEM {themselves or through re-seller(s)} have supplied sa me or similar Category Products to non-Government entity, the bidder shall req uire to submit relevant contracts / experience certificate issued by the non-Gov ernment entity along with notarized copy of Taxable invoice/ TDS certificate (if a pplicable) for corresponding value of contracts issued by the non-Government e ntity. 2. OEM Authorisation: The bidder shall submit OEM Authorisation of Electrica l Measuring Instrument. Wherever Authorised Distributors/ service providers are submitting the bid, Authorisation Form /Certificate with OEM/ Original Servic e Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid. In case of OEM Authorization Certificate, the bidders shall submit a valid Genera l Authorized Service Provider Certificate (without reference to specific tender) d uly signed by the authorized person and be properly stamped by the OEM. Tend er specific Authorization in favour of particular dealer/ bidder will not be entertai ned. 3. In the tender either the manufacturer or its authorised dealer can be consider ed as valid bidders. In case where the manufacturer has submitted the bid, the bids of its authorised dealer will not be considered. 4. Minimum Average Annual Turnover of the bidder (For 3 Years): The average a nnual financial Turnover of “the bidder” during the last three years, ending on 3 1st March 2026 should be Rs. 1 Lakh as per the Annual Report (Audited Balance Sheet and Profit & Loss account) of the relevant period, duly authenticated by a Chartered Accountant / Cost Accountant in India. 5. Exemption in Experience/ Past Performance criteria and Turnover criteria not given to MSEs and Start-up bidders. 6. Special Conditions of Contract (SCC) attached in the Buyer Added Bid Specific ATC shall prevail over the GeM GTCs provided in bid document. 7. Duly filled and signed Technical Specification, attached in Buyer Added Bid S pecific ATC tab is to be submitted by bidder. 8. NHPC will not be responsible for any increase in tax rate and any new tax ann ounced by the Government in delayed period of the contract where default is o n the part of the Contractor.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "9. PERFORMANCE SECURITY: Amount @ 5% of Contract Price should be sub mitted in the form of demand draft or to be paid online in favour of “Collection Account NHPC Limited Kishanganga HE Project”, Payable at “State Bank of India , BANDIPORA”, “Account No.-30965097784”, “IFSC Code: SBIN0001362”. In case, performance security submitted in the form of Bank Guarantee, the det ails shall be as under: Name of beneficiary: NHPC Limited, NHPC Office Complex, Sector-33, Faridabad , Haryana-121003. IFSC Code: SBIN0017313, swift code SBININBB824 (NHPC A/ C No.10813608692) Address of the Bank: Branch CAG-II, State Bank of India, Ne w Delhi. (Format as provided in ATC TAB). Note: - i) It may also be ensured that the Bank Guarantee should be issued utilizing the Credit Limit of the concerned supplier/Contractor. 10. During Financial evaluation, MSE purchase preference shall be extended to only those bidders who have also claimed to be an MSE on GeM portal along wit h submission of valid Udyam Registration Certificate with their bid. . 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10108456"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

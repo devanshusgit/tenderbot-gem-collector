@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8317495",
   "title": "Diesel Power Generator (V2)",
   "description": "Diesel Power Generator (V2)",
-  "organisation": "Department of Commerce",
-  "ministry": "Ministry of Commerce and Industry",
-  "department": "Department of Commerce",
+  "organisation": "Rubber Board",
+  "ministry": "Ministry Of Commerce And Industry",
+  "department": "Department Of Commerce",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Diesel Power Generator (V2)",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-26T13:40:45+05:30",
   "closing_at": "2026-12-21T12:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/eB67iyrh2Qr9EbNjSM7gCqaM59RpVt3J0mUg5bSptUo",
+      "page": 5
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 12
     }
   ],
   "tags": [
@@ -34,5 +49,329 @@
   ],
   "source_fetched_at": "2026-11-28T22:24:02.653Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-22T12:00:00+05:30",
+  "office": "Head Office",
+  "buyer_email": "ee00.rbd@nic.in",
+  "emd_required": false,
+  "bidder_turnover_lakhs": 12.5,
+  "oem_turnover_lakhs": 100,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "offer_validity": "30 (Days)",
+  "source_document_fetched_at": "2026-11-30T08:44:40.407059+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "8b3844ca036437c0ac4d2f912c659907644411e6dcaca2d33ebef5e935b1561d",
+  "document_pages": 12,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 12.5 Lakh (s) (GeM PDF, p. 1)",
+    "OEM average turnover (last 3 years): 100 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: GeM verified turnover (GeM PDF, p. 1)",
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "Past performance: 50 % (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 6,
+      "consignee": "Bijumon N",
+      "address": "686009,Rubber Research Institute of India, E&P Division, Rubber Board PO",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 15
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": "Installation Configuration",
+          "parameter": "Installation Type",
+          "value": "Skid Mounted"
+        },
+        {
+          "group": "Performance Parameters",
+          "parameter": "Nominal Rated Capacity (in KVA)",
+          "value": "58.5"
+        },
+        {
+          "group": "Performance Parameters",
+          "parameter": "Number of Phases",
+          "value": "Three Phase"
+        },
+        {
+          "group": "Engine",
+          "parameter": "Type of Engine Cooling",
+          "value": "Liquid Cooled"
+        },
+        {
+          "group": "Engine",
+          "parameter": "Type of Fuel System",
+          "value": "Direct Injection Fuel System, CRDi (common rail direct injection) Fuel System"
+        },
+        {
+          "group": "Engine",
+          "parameter": "Provision of Cold Start",
+          "value": "Yes (upto -20°C)"
+        },
+        {
+          "group": "Alternator",
+          "parameter": "Alternator Voltage Rating (in volts)",
+          "value": "415.0 (Volt)"
+        },
+        {
+          "group": "Alternator",
+          "parameter": "Voltage Regulation Grade",
+          "value": "VG 3 Or higher"
+        },
+        {
+          "group": "Alternator",
+          "parameter": "Availability of Salient Features of Alternator",
+          "value": "No"
+        },
+        {
+          "group": "Alternator",
+          "parameter": "Salient Features of Alternator [Hint: Products matching all selected values will be displayed; For example, if both 'space heater' and 'Bearing Temperature Detectors (BTD)' are selected, product that include both options will be shown]",
+          "value": "NA"
+        },
+        {
+          "group": "Governing Class",
+          "parameter": "Type of Governor",
+          "value": "Electronic Or higher"
+        },
+        {
+          "group": "Control Panel",
+          "parameter": "Type of Control Panel",
+          "value": "Manual Control Panel, AMF (Automatic Mains Failure) Control Panel Or higher"
+        },
+        {
+          "group": "Control Panel",
+          "parameter": "Control Panel Location",
+          "value": "Inside the Canopy"
+        },
+        {
+          "group": "Control Panel",
+          "parameter": "IP (Ingress Protection) Rating of Control Panel",
+          "value": "IP54, IP55 Or higher"
+        },
+        {
+          "group": "Acoustic Enclosure",
+          "parameter": "Noise Level at 1 Meter (in dB)",
+          "value": "? 75 dB (A)"
+        },
+        {
+          "group": "Trailer",
+          "parameter": "Availability of Trailer",
+          "value": "NA (without trailer)"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 7,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Experience Criteria: The Bidder or its OEM {themselves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products to any Central / State Govt Organization / PSU for 3 years before the bid opening date. Copies of relevant contracts to be submitted along with bid in support of having supplied some quantity during each of the year. In case of bunch bids, the primary product having highest value should meet this criterion. 3. Generic End User Certificate: Wherever Bidders are insisting for End User Certificate from the Buyer, same shall be provided in Buyer’s standard format only. 4. OEM IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a registered office in India to provide after sales service support in India. The certificate to this effect should be submitted. 5. Rate Contract Performance Security: Against all Purchase Orders placed by any buyer against the Rate Contract Catalogue, the seller would be required to furnish a performance security of 3 % of total contract value of the relevant Purchase Order as per GeM GTC. 6. Rate Contract The Purchase orders placed through the rate of this bid shall be placed by . The order shall be placed by buyer separately based on the requirement. 7. Rate Contract Tax and Duties Toll Tax/ Entry Tax/ Octroi Duty & Local Taxes. No separate payment would be made by the Buyer for Toll Taxes, Entry Taxes, Octroi duty and local Taxes, if any. The Seller should cater for these Taxes/ duties as part of Basic Rate quoted in the Bid. 8. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and"
+    },
+    {
+      "page": 8,
+      "text": "Commissioning of Goods 9. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 10. Certificates ISO 9001: The bidder or the OEM of the offered products must have ISO 9001 certification. 11. Certificates Material Test Certificate Should Be Sent Along with The Supply. The Material Will Be Checked by Buyer’s Lab & the Results of the Lab will be the Sole Criteria for Acceptance of the Item. 12. Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document. 13. Certificates To be eligible for award of contract, Bidder / OEM must possess following Certificates / Test Reports on the date of bid opening (to be uploaded with bid): Date of Opening the Bid . 14. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. PAN-India Compliance: All bidders participating in this bid shall mandatorily comply with the PAN-Indi a terms and conditions stipulated in the bid. 2. Scope of Work: The scope of work shall include, but shall not be limited to, installation and commissio ning of the DG Set, exhaust pipe extension, provision for preventing rainwater ingress through the exhaust pipe, dismantling and removal of the existing DG Set, acoustic arrangements, and ensuring proper ventilation. All the above activities shall be carried out by the successful bidder as part of the work, withou t any additional cost to the Buyer. 3. EMD Submission: Documents evidencing payment of the Earnest Money Deposit (EMD) or eligibility fo r exemption, as applicable, shall mandatorily be submitted along with the Technical Bid. 4. Local Authorized Service Facility: The bidder must have a Company-authorized Service Centre funct ioning on a 24 x 365 basis (24 hours a day, 365 days a year) within Kottayam Town Kerala. The bidder sha ll mandatorily submit the complete address, contact telephone number and GST Registration Number of th e authorized Service Centre along with the Technical Bid. Failure to furnish these details shall result in disq ualification of the bid. 5. Right to Accept or Reject: The Rubber Board reserves the right to accept or reject this bid, either wh olly or partially, without assigning any reason whatsoever. 6. Jurisdiction: Any dispute arising out of or in connection with this bid shall be subject to the exclusive ju"
+    },
+    {
+      "page": 9,
+      "text": "risdiction of the competent courts at Kottayam and Ernakulam, Kerala. timate-Supply and installation of new 58.5 KVA DG set at Wood Lab Sl No Description QTY UNIT Rate Amount 1 Removal of old DG SET including cables Earthing and MCCB control panel etc. 1 job 2 WALL BREAKING WORK To take out old DG set ,the walls should be broken as per site condition and need to be plastered again for smooth finish 1 Job 3 NEW DG SET EXUAST PIPE WORK Supply & Fixing of 58.5 KVA DG exhaust pipe line painted with 2 coats of heat resistant Al paint and wrapp ed with rope for the piping with necessary supports 6 Mtr 4 Fixing of new UG Cable for the connection of new DG Set 1 Job 5 Floor digging and plastering for accommodating new UG cable for the DG Set 4 Mtr 6 PIPE EARTHING Earthing with G.I. pipe 4.5 meter long,40mm dia including accessories and providing masonary enclosure with C.I. cover plate having locking arrangement and watering pipe etc.with charcoal/coke and salt as requ ired. Distance between wall to earth pit and pit to pit minimum 3 meter"
+    },
+    {
+      "page": 10,
+      "text": "4 Nos Total GST@18% Grand Total Actual Delivery and Installation Location Deputy Director (Engineering) / OIC National Wood Testing Laboratory, Rubber Board Manganam Kottayam Kerala . 15. Turnover Bidder Turn Over Criteria: The minimum average annual financial turnover of the bidder during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the bidder is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 16. Turnover OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. In case of bunch bids, the OEM of CATEGORY RELATED TO primary product having highest bid value should meet this criterion. 17. Service & Support Availability of Service Centres: Bidder/OEM must have a Functional Service Centre in the State of each Consignee's Location in case of carry-in warranty. (Not applicable in case of goods having on-site warranty). If service center is not already there at the time of bidding, successful bidder / OEM shall have to establish one within 30 days of award of contract. Payment shall be released only after submission of documentary evidence of having Functional Service Centre. 18. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 19. Service & Support Escalation Matrix For Service Support : Bidder/OEM must provide Escalation Matrix of Telephone Numbers for Service Support. 20. Warranty Timely Servicing / rectification of defects during warranty period: After having been notified of the defects"
+    },
+    {
+      "page": 11,
+      "text": "/ service requirement during warranty period, Seller has to complete the required Service / Rectification within 3 days time limit. If the Seller fails to complete service / rectification with defined time limit, a penalty of 0.5% of Unit Price of the product shall be charged as penalty for each week of delay from the seller. Seller can deposit the penalty with the Buyer directly else the Buyer shall have a right to recover all such penalty amount from the Performance Security (PBG).Cumulative Penalty cannot exceed more than 10% of the total contract value after which the Buyer shall have the right to get the service / rectification done from alternate sources at the risk and cost of the Seller besides forfeiture of PBG. Seller shall be liable to re-imberse the cost of such service / rectification to the Buyer. 21. Generic While generating invoice in GeM portal, the seller must upload scanned copy of GST invoice and the screenshot of GST portal confirming payment of GST."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8317495",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 21-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 22-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 30 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Commerce And Industry",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Commerce",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Rubber Board",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Head Office",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :edp-rubberboard@nic.in Buyer Email id: ee00.rbd@nic.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Diesel Power Generator (V2) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 12.5 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "oem_turnover_lakhs",
+      "page": 1,
+      "quote": "(( 33 ))/OEM Average Turnover (Last 3 Years): 100 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: GeM verified turnover",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 50 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Installation Type: Skid Mounted | Nominal Rated Capacity (in KVA): 58.5 | Number of Phases: Three Phase | Type of Engine Cooling: Liquid Cooled | Type of Fuel System: Direct Injection Fuel System, CRDi (common rail direct injection) Fuel System | Provision of Cold Start: Yes (upto -20°C) | Alternator Voltage Rating (in volts): 415.0 (Volt) | Voltage Regulation Grade: VG 3 Or higher | Availability of Salient Features of Alternator: No | Salient Features of Alternator [Hint: Products matching all selected values will be displayed; For example, if both 'space heater' and 'Bearing Temperature Detectors (BTD)' are selected, product that include both options will be shown]: NA | Type of Governor: Electronic Or higher | Type of Control Panel: Manual Control Panel, AMF (Automatic Mains Failure) Control Panel Or higher | Control Panel Location: Inside the Canopy | IP (Ingress Protection) Rating of Control Panel: IP54, IP55 Or higher | Noise Level at 1 Meter (in dB): ? 75 dB (A) | Availability of Trailer: NA (without trailer)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "consignees",
+      "page": 6,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Bijumon N | 686009,Rubber Research Institute of India, E&P Division, Rubber Board PO | 1 | 15",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 7,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Experience Criteria: The Bidder or its OEM {themselves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products to any Central / State Govt Organization / PSU for 3 years before the bid opening date. Copies of relevant contracts to be submitted along with bid in support of having supplied some quantity during each of the year. In case of bunch bids, the primary product having highest value should meet this criterion. 3. Generic End User Certificate: Wherever Bidders are insisting for End User Certificate from the Buyer, same shall be provided in Buyer’s standard format only. 4. OEM IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a registered office in India to provide after sales service support in India. The certificate to this effect should be submitted. 5. Rate Contract Performance Security: Against all Purchase Orders placed by any buyer against the Rate Contract Catalogue, the seller would be required to furnish a performance security of 3 % of total contract value of the relevant Purchase Order as per GeM GTC. 6. Rate Contract The Purchase orders placed through the rate of this bid shall be placed by . The order shall be placed by buyer separately based on the requirement. 7. Rate Contract Tax and Duties Toll Tax/ Entry Tax/ Octroi Duty & Local Taxes. No separate payment would be made by the Buyer for Toll Taxes, Entry Taxes, Octroi duty and local Taxes, if any. The Seller should cater for these Taxes/ duties as part of Basic Rate quoted in the Bid. 8. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "Commissioning of Goods 9. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 10. Certificates ISO 9001: The bidder or the OEM of the offered products must have ISO 9001 certification. 11. Certificates Material Test Certificate Should Be Sent Along with The Supply. The Material Will Be Checked by Buyer’s Lab & the Results of the Lab will be the Sole Criteria for Acceptance of the Item. 12. Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document. 13. Certificates To be eligible for award of contract, Bidder / OEM must possess following Certificates / Test Reports on the date of bid opening (to be uploaded with bid): Date of Opening the Bid . 14. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. PAN-India Compliance: All bidders participating in this bid shall mandatorily comply with the PAN-Indi a terms and conditions stipulated in the bid. 2. Scope of Work: The scope of work shall include, but shall not be limited to, installation and commissio ning of the DG Set, exhaust pipe extension, provision for preventing rainwater ingress through the exhaust pipe, dismantling and removal of the existing DG Set, acoustic arrangements, and ensuring proper ventilation. All the above activities shall be carried out by the successful bidder as part of the work, withou t any additional cost to the Buyer. 3. EMD Submission: Documents evidencing payment of the Earnest Money Deposit (EMD) or eligibility fo r exemption, as applicable, shall mandatorily be submitted along with the Technical Bid. 4. Local Authorized Service Facility: The bidder must have a Company-authorized Service Centre funct ioning on a 24 x 365 basis (24 hours a day, 365 days a year) within Kottayam Town Kerala. The bidder sha ll mandatorily submit the complete address, contact telephone number and GST Registration Number of th e authorized Service Centre along with the Technical Bid. Failure to furnish these details shall result in disq ualification of the bid. 5. Right to Accept or Reject: The Rubber Board reserves the right to accept or reject this bid, either wh olly or partially, without assigning any reason whatsoever. 6. Jurisdiction: Any dispute arising out of or in connection with this bid shall be subject to the exclusive ju",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "risdiction of the competent courts at Kottayam and Ernakulam, Kerala. timate-Supply and installation of new 58.5 KVA DG set at Wood Lab Sl No Description QTY UNIT Rate Amount 1 Removal of old DG SET including cables Earthing and MCCB control panel etc. 1 job 2 WALL BREAKING WORK To take out old DG set ,the walls should be broken as per site condition and need to be plastered again for smooth finish 1 Job 3 NEW DG SET EXUAST PIPE WORK Supply & Fixing of 58.5 KVA DG exhaust pipe line painted with 2 coats of heat resistant Al paint and wrapp ed with rope for the piping with necessary supports 6 Mtr 4 Fixing of new UG Cable for the connection of new DG Set 1 Job 5 Floor digging and plastering for accommodating new UG cable for the DG Set 4 Mtr 6 PIPE EARTHING Earthing with G.I. pipe 4.5 meter long,40mm dia including accessories and providing masonary enclosure with C.I. cover plate having locking arrangement and watering pipe etc.with charcoal/coke and salt as requ ired. Distance between wall to earth pit and pit to pit minimum 3 meter",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 10,
+      "quote": "4 Nos Total GST@18% Grand Total Actual Delivery and Installation Location Deputy Director (Engineering) / OIC National Wood Testing Laboratory, Rubber Board Manganam Kottayam Kerala . 15. Turnover Bidder Turn Over Criteria: The minimum average annual financial turnover of the bidder during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the bidder is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 16. Turnover OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. In case of bunch bids, the OEM of CATEGORY RELATED TO primary product having highest bid value should meet this criterion. 17. Service & Support Availability of Service Centres: Bidder/OEM must have a Functional Service Centre in the State of each Consignee's Location in case of carry-in warranty. (Not applicable in case of goods having on-site warranty). If service center is not already there at the time of bidding, successful bidder / OEM shall have to establish one within 30 days of award of contract. Payment shall be released only after submission of documentary evidence of having Functional Service Centre. 18. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 19. Service & Support Escalation Matrix For Service Support : Bidder/OEM must provide Escalation Matrix of Telephone Numbers for Service Support. 20. Warranty Timely Servicing / rectification of defects during warranty period: After having been notified of the defects",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 11,
+      "quote": "/ service requirement during warranty period, Seller has to complete the required Service / Rectification within 3 days time limit. If the Seller fails to complete service / rectification with defined time limit, a penalty of 0.5% of Unit Price of the product shall be charged as penalty for each week of delay from the seller. Seller can deposit the penalty with the Buyer directly else the Buyer shall have a right to recover all such penalty amount from the Performance Security (PBG).Cumulative Penalty cannot exceed more than 10% of the total contract value after which the Buyer shall have the right to get the service / rectification done from alternate sources at the risk and cost of the Seller besides forfeiture of PBG. Seller shall be liable to re-imberse the cost of such service / rectification to the Buyer. 21. Generic While generating invoice in GeM portal, the seller must upload scanned copy of GST invoice and the screenshot of GST portal confirming payment of GST.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10216306"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

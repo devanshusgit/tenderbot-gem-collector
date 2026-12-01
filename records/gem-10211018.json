@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8312967",
   "title": "Off - Grid Solar Photovoltaic (PV) Power Plant (V2)",
   "description": "Off - Grid Solar Photovoltaic (PV) Power Plant (V2)",
-  "organisation": "Social Welfare (Sanik Kalyan) Department Uttar Pradesh",
-  "ministry": "",
-  "department": "Social Welfare (Sanik Kalyan) Department Uttar Pradesh",
+  "organisation": "N/a",
+  "ministry": "Uttar Pradesh",
+  "department": "Social Welfare (sanik Kalyan) Department Uttar Pradesh",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Off - Grid Solar Photovoltaic (PV) Power Plant (V2)",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-25T12:19:38+05:30",
   "closing_at": "2026-12-07T12:00:00+05:30",
   "status": "active",
@@ -27,6 +27,16 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/MmDU1LGXsceJ5EZdNR63OrvQNygpN_bKU5bYvijUc-0",
+      "page": 3
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261125",
+      "page": 8
     }
   ],
   "tags": [
@@ -34,5 +44,254 @@
   ],
   "source_fetched_at": "2026-11-27T15:47:14.486Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-08T12:00:00+05:30",
+  "office": "Lucknow Hqs",
+  "buyer_email": "agmagra@upsainiknigam.com",
+  "emd_required": false,
+  "bidder_turnover_lakhs": 1,
+  "oem_turnover_lakhs": 1,
+  "experience_years": 1,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "offer_validity": "30 (Days)",
+  "source_document_fetched_at": "2026-12-01T02:06:27.813062+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "0c2a5c30ec4307b67426fe12f891db58b8583d79c37fa891bd65ed1ded55f41d",
+  "document_pages": 8,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 1 Lakh (s) (GeM PDF, p. 1)",
+    "OEM average turnover (last 3 years): 1 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 1 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "Past performance: 20 % (GeM PDF, p. 2)"
+  ],
+  "consignees": [
+    {
+      "page": 4,
+      "consignee": "Arvinder Singh",
+      "address": "282001,UPPSKNL, Nihal Complex, 2nd Floor, Awas Vikas, Sector-5, Sikandra Bodla Road, AGRA-282007",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 15
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Generic",
+          "parameter": "Capacity of power plant (kVA)",
+          "value": "1, 1.5, 2, 2.5, 3.5, 4, 5, 6, 7.5, 10, 12, 15, 18, 20, 25, 30, 50, 60, 80, 100"
+        },
+        {
+          "group": "PV Module",
+          "parameter": "Type of Solar Module",
+          "value": "Crystalline Silicon Terrestrial Photovoltaic (PV) modules conforming to IS 14286 IS/IEC 61730 -1 IS/IEC 61730 -2, Thin-Film Terrestrial Photovoltaic (PV) Modules conforming to IS 16077 IS/IEC 61730 -1 IS/IEC 61730 -2"
+        },
+        {
+          "group": "PV Module",
+          "parameter": "Rated power of PV module (in Wp) - Minimum",
+          "value": "1000, 1500, 2000, 2500, 3500, 4000, 5000, 6000, 7500, 10000, 12000, 15000, 18000, 20000, 25000, 30000, 50000, 60000, 80000, 100000"
+        },
+        {
+          "group": "Power Conditioning Unit (PCU)/ Solar Inverter",
+          "parameter": "Rated Power (in kVA) (Hint: Inverter Rating)",
+          "value": "1, 1.5, 2, 2.5, 3.5, 4, 5, 6, 7.5, 10, 12, 15, 18, 20, 25, 30, 50, 60, 80, 100"
+        },
+        {
+          "group": "Power Conditioning Unit (PCU)/ Solar Inverter",
+          "parameter": "Charger technology",
+          "value": "PWM, MPPT"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 4,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic For hazardous chemical/item, all precautionary measure as per regulation from the point of transportation/ handling/ storage/ safety/ health/ environment to be undertaken/ specified before dispatch. During dispatch, proper symbol for the hazard/ MSDS/ Batch No./ date of manufacturing/ Gross Weight/ Net Weight/ shelf Life etc are to be written/ printed/ pasted on the body of the packing."
+    },
+    {
+      "page": 5,
+      "text": "3. Generic Installation, Commissioning, Testing, Configuration, Training (if any - which ever is applicable as per scope of supply) is to be carried out by OEM / OEM Certified resource or OEM authorised Reseller. 4. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing Commissioning of Goods and Training of operators and providing Statutory Clearances required (if any) 5. Purchase Preference (Centre) Purchase Preference linked with Local Content (PP-LC) Policy: The bid clause regarding “Preference to Make In India products” stands modified in this bid and shall be governed by the PPLC Policy No. FP-20013/2/2017-FP-PNG dated 17.11.2020 issued by MoP&NG as amended up to date. Accordingly, bidders with Local Content less than or equal to 20% will be treated as “Non Local Supplier”. The prescribed LC shall be applicable on the date of Bid opening. Sanctions on the bidders for false / wrong declaration or not fulfilling the Local Content requirement shall be as per the PPLC policy. Further following additional provisions are added in the certification and verification of local content provision of the Preference to Make in India clause: i. In case of foreign bidder, certificate from the statutory auditor or cost auditor of their own office or subsidiary in India giving the percentage of local content is also acceptable. In case office or subsidiary in India does not exist or Indian office/subsidiary is not required to appoint statutory auditor or cost auditor, certificate from practicing cost accountant or practicing chartered accountant giving the percentage of local content is also acceptable. ii. Along with Each Invoice: The local content certificate (issued by statutory auditor on behalf of procuring company) shall be submitted along with each invoice raised. However, the % of local content may vary with each invoice while maintaining the overall % of local content for the total work/purchase of the pro-rata local content requirement. In case, it is not satisfied cumulatively in the invoices raised up to that stage, the supplier shall indicate how the local content requirement would be met in the subsequent stages. iii. The bidder shall submit an undertaking from the authorized signatory of bidder having the Power of Attorney along with the bid stating the bidder meets the mandatory minimum LC requirement and such undertaking shall become a part of the contract. 6. Service & Support Availability of Service Centres: Bidder/OEM must have a Functional Service Centre in the State of each Consignee's Location in case of carry-in warranty. (Not applicable in case of goods having on-site warranty). If service center is not already there at the time of bidding, successful bidder / OEM shall have to establish one within 30 days of award of contract. Payment shall be released only after submission of documentary evidence of having Functional Service Centre. 7. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 8. Service & Support Escalation Matrix For Service Support : Bidder/OEM must provide Escalation Matrix of Telephone Numbers for Service Support. 9. Inspection Nominated Inspection Agency: On behalf of the Buyer organization, any one of the following Inspection Agency would be conducting inspection of stores before acceptance: Pre-dispatch Inspection at Seller Premises (applicable only if pre-dispatch inspection clause has been selected in ATC): PRE INSPECTION REQUIRED TO CARRY OUT"
+    },
+    {
+      "page": 6,
+      "text": "Post Receipt Inspection at consignee site before acceptance of stores: POST RECEIPT INSPECTION REQUIRED TO CARRY OUT 10. Inspection Pre-dispatch inspection at Seller premises (Fee/Charges to be borne by the BUYER): Before dispatch, the goods will be inspected by Buyer / Consignee or their Authorized Representative or by Nominated External Inspection Agency (independently or jointly with Buyer or Consignee as decided by the Buyer) at Seller premises (or at designated place for inspection as declared / communicated by the seller) for their compliance to the contract specifications. Fee/Charges taken by the External inspection Agency and any external laboratories testing charges shall be borne by the Buyer. For in-house testing, the Sellers will provide necessary facilities free of cost. Seller shall notify the Buyer through e-mail about readiness of goods for pre-dispatch inspection and Buyer will notify the Seller about the Authorized Representative/ Nominated External Inspection Agency and the date for testing. The goods would be dispatched to consignee only after clearance in pre-dispatch inspection. Consignee's right of rejection as per GTC in respect of the goods finally received at his location shall in no way be limited or waived by reason of the goods having previously been inspected, tested and passed by Buyer/ Consignee or its Nominated External Inspection Agency prior to the goods' shipment. While bidding, the sellers should take into account 7 days for inspection from the date of email offering the goods for inspection. Any delay in inspection beyond 7 days shall be on the part of the buyer and shall be regularised without Liquidated Damages. When there is requirement of submission the advance sample, the seller shall inform the buyer promptly through emails about the date of submission of sample to the buyer nominated Inspection agency. 11. Inspection Testing of Sample: The testing of advance sample and bulk sample during PDI will be carried at the designated AHSP labs.When testing facilities are not available, the facilities of Govt labs/NABL/Accredited labs will be utilized. The testing charges outside the designated AHSP labs to be borne by seller's. 12. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 13. Certificates Material Test Certificate Should Be Sent Along with The Supply. The Material Will Be Checked by Buyer’s Lab & the Results of the Lab will be the Sole Criteria for Acceptance of the Item. 14. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses UPLOAD GST, PAN CARD, NON BLACKLISTED BY ANY DEPARTMENT/INSTITUTE/ORGANISATION, NON BANK RUPT, EXPERIENCE CRETERIA, 3 YEARS WARRANTY CERTIFICATE MUST BE UPLOADED ON LETTER HEAD. ."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8312967",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 07-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 08-12-2026 12:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 30 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Uttar Pradesh",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Social Welfare (sanik Kalyan) Department Uttar Pradesh",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: N/a",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Lucknow Hqs",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :hod1.psknl.lko@gembuyer.in Buyer Email id: agmagra@upsainiknigam.com",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Off - Grid Solar Photovoltaic (PV) Power Plant (V2) (Q3)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 1 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "oem_turnover_lakhs",
+      "page": 1,
+      "quote": "(( 33 ))/OEM Average Turnover (Last 3 Years): 1 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 1 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 20 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Capacity of power plant (kVA): 1, 1.5, 2, 2.5, 3.5, 4, 5, 6, 7.5, 10, 12, 15, 18, 20, 25, 30, 50, 60, 80, 100 | Type of Solar Module: Crystalline Silicon Terrestrial Photovoltaic (PV) modules conforming to IS 14286 IS/IEC 61730 -1 IS/IEC 61730 -2, Thin-Film Terrestrial Photovoltaic (PV) Modules conforming to IS 16077 IS/IEC 61730 -1 IS/IEC 61730 -2 | Rated power of PV module (in Wp) - Minimum: 1000, 1500, 2000, 2500, 3500, 4000, 5000, 6000, 7500, 10000, 12000, 15000, 18000, 20000, 25000, 30000, 50000, 60000, 80000, 100000 | Rated Power (in kVA) (Hint: Inverter Rating): 1, 1.5, 2, 2.5, 3.5, 4, 5, 6, 7.5, 10, 12, 15, 18, 20, 25, 30, 50, 60, 80, 100 | Charger technology: PWM, MPPT",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "consignees",
+      "page": 4,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Arvinder Singh | 282001,UPPSKNL, Nihal Complex, 2nd Floor, Awas Vikas, Sector-5, Sikandra Bodla Road, AGRA-282007 | 1 | 15",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 4,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic For hazardous chemical/item, all precautionary measure as per regulation from the point of transportation/ handling/ storage/ safety/ health/ environment to be undertaken/ specified before dispatch. During dispatch, proper symbol for the hazard/ MSDS/ Batch No./ date of manufacturing/ Gross Weight/ Net Weight/ shelf Life etc are to be written/ printed/ pasted on the body of the packing.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "3. Generic Installation, Commissioning, Testing, Configuration, Training (if any - which ever is applicable as per scope of supply) is to be carried out by OEM / OEM Certified resource or OEM authorised Reseller. 4. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing Commissioning of Goods and Training of operators and providing Statutory Clearances required (if any) 5. Purchase Preference (Centre) Purchase Preference linked with Local Content (PP-LC) Policy: The bid clause regarding “Preference to Make In India products” stands modified in this bid and shall be governed by the PPLC Policy No. FP-20013/2/2017-FP-PNG dated 17.11.2020 issued by MoP&NG as amended up to date. Accordingly, bidders with Local Content less than or equal to 20% will be treated as “Non Local Supplier”. The prescribed LC shall be applicable on the date of Bid opening. Sanctions on the bidders for false / wrong declaration or not fulfilling the Local Content requirement shall be as per the PPLC policy. Further following additional provisions are added in the certification and verification of local content provision of the Preference to Make in India clause: i. In case of foreign bidder, certificate from the statutory auditor or cost auditor of their own office or subsidiary in India giving the percentage of local content is also acceptable. In case office or subsidiary in India does not exist or Indian office/subsidiary is not required to appoint statutory auditor or cost auditor, certificate from practicing cost accountant or practicing chartered accountant giving the percentage of local content is also acceptable. ii. Along with Each Invoice: The local content certificate (issued by statutory auditor on behalf of procuring company) shall be submitted along with each invoice raised. However, the % of local content may vary with each invoice while maintaining the overall % of local content for the total work/purchase of the pro-rata local content requirement. In case, it is not satisfied cumulatively in the invoices raised up to that stage, the supplier shall indicate how the local content requirement would be met in the subsequent stages. iii. The bidder shall submit an undertaking from the authorized signatory of bidder having the Power of Attorney along with the bid stating the bidder meets the mandatory minimum LC requirement and such undertaking shall become a part of the contract. 6. Service & Support Availability of Service Centres: Bidder/OEM must have a Functional Service Centre in the State of each Consignee's Location in case of carry-in warranty. (Not applicable in case of goods having on-site warranty). If service center is not already there at the time of bidding, successful bidder / OEM shall have to establish one within 30 days of award of contract. Payment shall be released only after submission of documentary evidence of having Functional Service Centre. 7. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 8. Service & Support Escalation Matrix For Service Support : Bidder/OEM must provide Escalation Matrix of Telephone Numbers for Service Support. 9. Inspection Nominated Inspection Agency: On behalf of the Buyer organization, any one of the following Inspection Agency would be conducting inspection of stores before acceptance: Pre-dispatch Inspection at Seller Premises (applicable only if pre-dispatch inspection clause has been selected in ATC): PRE INSPECTION REQUIRED TO CARRY OUT",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "Post Receipt Inspection at consignee site before acceptance of stores: POST RECEIPT INSPECTION REQUIRED TO CARRY OUT 10. Inspection Pre-dispatch inspection at Seller premises (Fee/Charges to be borne by the BUYER): Before dispatch, the goods will be inspected by Buyer / Consignee or their Authorized Representative or by Nominated External Inspection Agency (independently or jointly with Buyer or Consignee as decided by the Buyer) at Seller premises (or at designated place for inspection as declared / communicated by the seller) for their compliance to the contract specifications. Fee/Charges taken by the External inspection Agency and any external laboratories testing charges shall be borne by the Buyer. For in-house testing, the Sellers will provide necessary facilities free of cost. Seller shall notify the Buyer through e-mail about readiness of goods for pre-dispatch inspection and Buyer will notify the Seller about the Authorized Representative/ Nominated External Inspection Agency and the date for testing. The goods would be dispatched to consignee only after clearance in pre-dispatch inspection. Consignee's right of rejection as per GTC in respect of the goods finally received at his location shall in no way be limited or waived by reason of the goods having previously been inspected, tested and passed by Buyer/ Consignee or its Nominated External Inspection Agency prior to the goods' shipment. While bidding, the sellers should take into account 7 days for inspection from the date of email offering the goods for inspection. Any delay in inspection beyond 7 days shall be on the part of the buyer and shall be regularised without Liquidated Damages. When there is requirement of submission the advance sample, the seller shall inform the buyer promptly through emails about the date of submission of sample to the buyer nominated Inspection agency. 11. Inspection Testing of Sample: The testing of advance sample and bulk sample during PDI will be carried at the designated AHSP labs.When testing facilities are not available, the facilities of Govt labs/NABL/Accredited labs will be utilized. The testing charges outside the designated AHSP labs to be borne by seller's. 12. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 13. Certificates Material Test Certificate Should Be Sent Along with The Supply. The Material Will Be Checked by Buyer’s Lab & the Results of the Lab will be the Sole Criteria for Acceptance of the Item. 14. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses UPLOAD GST, PAN CARD, NON BLACKLISTED BY ANY DEPARTMENT/INSTITUTE/ORGANISATION, NON BANK RUPT, EXPERIENCE CRETERIA, 3 YEARS WARRANTY CERTIFICATE MUST BE UPLOADED ON LETTER HEAD. .",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10211018"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

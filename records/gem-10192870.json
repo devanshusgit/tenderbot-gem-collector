@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8297378",
   "title": "DOL starter",
   "description": "DOL starter",
-  "organisation": "Indian Railways",
-  "ministry": "Ministry of Railways",
+  "organisation": "South Central Railway",
+  "ministry": "Ministry Of Railways",
   "department": "Indian Railways",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "DOL starter",
   "quantity": 35,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-24T15:40:46+05:30",
   "closing_at": "2026-12-07T16:00:00+05:30",
   "status": "active",
@@ -27,6 +27,26 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 3
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/mqCDQ_R_E_OdLR6SQt0dWqepREDvAIWqv7oTj7qRg7o",
+      "page": 3
+    },
+    {
+      "name": "Buyer additional terms and conditions",
+      "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8297378/CLM0010/FUNDS_cec204e3-d430-4998-85621795153740969_ammlgd.pdf",
+      "page": 5
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261124",
+      "page": 6
     }
   ],
   "tags": [
@@ -34,5 +54,248 @@
   ],
   "source_fetched_at": "2026-11-27T16:02:43.102Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-08T16:00:00+05:30",
+  "office": "Principal Chief Material Manager Secunderabad",
+  "buyer_email": "k.rameshbabu73@gov.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "tender_type": "Single Packet Bid",
+  "offer_validity": "90 (Days)",
+  "source_document_fetched_at": "2026-12-01T03:39:57.049760+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "5691c488b22c96325fa0587c0b210518fb98d1997b7ebc037b94969cfadb0e6c",
+  "document_pages": 6,
+  "eligibility": [
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 4,
+      "consignee": "Kota Ramesh Babu",
+      "address": "500017,GSTIN Number: 36AAAGM0289C1ZK, Office of the Dy.Chief Materials Manager, Mechanical and Electrical Depot, Besides Carriage Workshop Lallaguda, South Central Railways, Secunderabad. Email id: dycmmlgd.scr@gmail.com, Ph No.9701370777.",
+      "quantity": 35,
+      "quantity_label": "Quantity",
+      "delivery_days": 30
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 3,
+      "parameters": [
+        {
+          "group": "Material",
+          "parameter": "Enclosure Material",
+          "value": "Cast Iron"
+        },
+        {
+          "group": "Material",
+          "parameter": "Finish",
+          "value": "Epoxy coated RAL 7032"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Suitable for",
+          "value": "Gas group IIA, Gas group IIB, Gas group IIC"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Current , Amp",
+          "value": "22"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Cable Terminal Capacity",
+          "value": "2x 1-6sqmm for solid cable"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Cover fixing",
+          "value": "Stainless steel socket cap head screws"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Enclosure cover",
+          "value": "Hinged"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Oprating Voltage",
+          "value": "240/415 V,50/60Hz"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Power",
+          "value": "5592.74903686703 (horsepower)"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Degree of protection",
+          "value": "IP54"
+        },
+        {
+          "group": "Technical parameters",
+          "parameter": "Installation Zone",
+          "value": "Zone 1"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Number of cable entries",
+          "value": "1 x M20 in face A"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Confirmity to Standard",
+          "value": "EN60529"
+        },
+        {
+          "group": "Test Report/Certification",
+          "parameter": "Availability Of Test Report From Central Govt/Nabl/Ilac Accredited Lab To Prove Conformity To Specification",
+          "value": "No"
+        },
+        {
+          "group": "Test Report/Certification",
+          "parameter": "Manufacturer should have ISO certification for quality standards",
+          "value": "No"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 4,
+      "text": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses ITEM DESCRIPTION: Cast Iron Epoxy coated RAL 7032 finished DOL starter, Power 7.5 horse power working on 415V,50HzSpecificationCable Terminal Capacity: 2x 1-6sqmm for flexible cable with ferrule Conformity to Standard: IEC / EN 60947-3 & EN60529Technical paramete rs Suitable for : Gas group IIA,Gas group IIB,Gas groupIIC Current , Amp: 6A - 16A. Makes: Siemens/L & T/BCH / Crompton or equivalent. BID ELIGIBITY CRITERIA CONDITIONS: 1. Must be an OEM/OEM Authorized dealer, duly enclosing OEM / OEM Authorized dealershi p certificate. NOTE: 1. OEM/Authorized dealers should Quote details of Make/Model/Specs of the item an d submit the Authorization certificate. 2. Only Latest Manufactured products will be accepted. Test Reports to be Furnished to the Consignee. SPECIAL CONDITIONS: 1. S V Clause applicable."
+    },
+    {
+      "page": 5,
+      "text": "2. Inspection, Testing and Acceptance: Inspection by consignee after the receipt of material. 3. Payment Terms: 100% on the receipt of material and technically accepted by consignee. 4. Delivery: Must be delivered free of cost at consignee location, within 30 days from the release of Contr act. 5.All parameters as per the enclosed Product Id and item description enclosed in buy er added ATC must be cover. 6.If any condition mentioned in GeM which is contradicting with the condition mentioned in ATC, then cond ition mentioned in ATC will prevail. . 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8297378",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 07-12-2026 16:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 08-12-2026 16:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 90 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Indian Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: South Central Railway",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Principal Chief Material Manager Secunderabad",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :dycmmic@scr.railnet.gov.in Buyer Email id: k.rameshbabu73@gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 35",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: DOL starter (Q3)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "tender_type",
+      "page": 1,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 3,
+      "quote": "Enclosure Material: Cast Iron | Finish: Epoxy coated RAL 7032 | Suitable for: Gas group IIA, Gas group IIB, Gas group IIC | Current , Amp: 22 | Cable Terminal Capacity: 2x 1-6sqmm for solid cable | Cover fixing: Stainless steel socket cap head screws | Enclosure cover: Hinged | Oprating Voltage: 240/415 V,50/60Hz | Power: 5592.74903686703 (horsepower) | Degree of protection: IP54 | Installation Zone: Zone 1 | Number of cable entries: 1 x M20 in face A | Confirmity to Standard: EN60529 | Availability Of Test Report From Central Govt/Nabl/Ilac Accredited Lab To Prove Conformity To Specification: No | Manufacturer should have ISO certification for quality standards: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "consignees",
+      "page": 4,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Kota Ramesh Babu | 500017,GSTIN Number: 36AAAGM0289C1ZK, Office of the Dy.Chief Materials Manager, Mechanical and Electrical Depot, Besides Carriage Workshop Lallaguda, South Central Railways, Secunderabad. Email id: dycmmlgd.scr@gmail.com, Ph No.9701370777. | 35 | 30",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 4,
+      "quote": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses ITEM DESCRIPTION: Cast Iron Epoxy coated RAL 7032 finished DOL starter, Power 7.5 horse power working on 415V,50HzSpecificationCable Terminal Capacity: 2x 1-6sqmm for flexible cable with ferrule Conformity to Standard: IEC / EN 60947-3 & EN60529Technical paramete rs Suitable for : Gas group IIA,Gas group IIB,Gas groupIIC Current , Amp: 6A - 16A. Makes: Siemens/L & T/BCH / Crompton or equivalent. BID ELIGIBITY CRITERIA CONDITIONS: 1. Must be an OEM/OEM Authorized dealer, duly enclosing OEM / OEM Authorized dealershi p certificate. NOTE: 1. OEM/Authorized dealers should Quote details of Make/Model/Specs of the item an d submit the Authorization certificate. 2. Only Latest Manufactured products will be accepted. Test Reports to be Furnished to the Consignee. SPECIAL CONDITIONS: 1. S V Clause applicable.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "2. Inspection, Testing and Acceptance: Inspection by consignee after the receipt of material. 3. Payment Terms: 100% on the receipt of material and technically accepted by consignee. 4. Delivery: Must be delivered free of cost at consignee location, within 30 days from the release of Contr act. 5.All parameters as per the enclosed Product Id and item description enclosed in buy er added ATC must be cover. 6.If any condition mentioned in GeM which is contradicting with the condition mentioned in ATC, then cond ition mentioned in ATC will prevail. . 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10192870"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

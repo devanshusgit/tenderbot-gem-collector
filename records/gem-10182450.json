@@ -5,16 +5,16 @@
   "tender_id": "GEM/2026/B/8288327",
   "title": "Hematology Analyzer (Fully-Automated)",
   "description": "Hematology Analyzer (Fully-Automated)",
-  "organisation": "Department of Health and Family Welfare",
-  "ministry": "Ministry of Health and Family Welfare",
-  "department": "Department of Health and Family Welfare",
+  "organisation": "Central Government Health Scheme (cghs)",
+  "ministry": "Ministry Of Health And Family Welfare",
+  "department": "Department Of Health And Family Welfare",
   "portal_name": "GeM",
   "state": [],
   "city": [],
   "product_category": "Hematology Analyzer (Fully-Automated)",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 27000,
   "published_at": "2026-11-20T13:10:24+05:30",
   "closing_at": "2026-12-09T14:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/0A4-p2-Kh83m-OdbgwJm0aS7xjesq43NdOmY1l-usRU",
+      "page": 5
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261120",
+      "page": 13
     }
   ],
   "tags": [
@@ -34,5 +49,378 @@
   ],
   "source_fetched_at": "2026-11-29T19:19:59.073Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-10T14:00:00+05:30",
+  "office": "Allahabad",
+  "buyer_email": "kamal.singh1167@cghs.nic.in",
+  "emd_required": true,
+  "emd_exemption": "The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+  "bidder_turnover_lakhs": 6,
+  "oem_turnover_lakhs": 6,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "offer_validity": "90 (Days)",
+  "source_document_fetched_at": "2026-12-02T04:30:29.536417+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "4142bcc11eb4e727bb5c09aee3c649c24d93d96433ff4f6a751402634f1402c2",
+  "document_pages": 14,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 6 Lakh (s) (GeM PDF, p. 1)",
+    "OEM average turnover (last 3 years): 6 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "Past performance: 50 % (GeM PDF, p. 2)",
+    "EMD exemption: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (GeM PDF, p. 3)"
+  ],
+  "consignees": [
+    {
+      "page": 7,
+      "consignee": "Kamala Saran Singh",
+      "address": "211001,O/o The Additional Director, CGHS, 2nd Floor, Sangam place, Civil Lines, Prayagraj.",
+      "quantity": 1,
+      "quantity_label": "Quantity",
+      "delivery_days": 15
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Type",
+          "value": "5-Part"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "WBC Differential (Reportable)",
+          "value": "5-Part (Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils)"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Core CBC Parameters (Reportable)",
+          "value": "WBC, RBC, HGB, HCT, MCV, MCH, MCHC, RDW-SD, RDW-CV, PLT, MPV Or higher"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Reticulocyte Count",
+          "value": "No"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "NRBC (Nucleated Red Blood Cells)",
+          "value": "Yes"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Immature Platelet Fraction (IPF)",
+          "value": "No"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Body Fluid (Reportable)",
+          "value": "No"
+        },
+        {
+          "group": "ANALYSIS PARAMETERS",
+          "parameter": "Minimum Throughput (Samples/hour)",
+          "value": "70.0 Or higher"
+        },
+        {
+          "group": "SAMPLE",
+          "parameter": "Modes available for sample running",
+          "value": "Open Tube, Closed Tube, Capillary/Pre-diluted"
+        },
+        {
+          "group": "SAMPLE",
+          "parameter": "Sample Loading Mode",
+          "value": "Auto Sampler"
+        },
+        {
+          "group": "SAMPLE",
+          "parameter": "Minimum Autosampler Capacity",
+          "value": "60.0 Or higher"
+        },
+        {
+          "group": "SAMPLE",
+          "parameter": "STAT Capability",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "parameters": [
+        {
+          "group": null,
+          "parameter": "Cap-Piercing Function",
+          "value": "Yes"
+        },
+        {
+          "group": "REAGENT",
+          "parameter": "On board reagent facility and automatic reagent inventory management",
+          "value": "Yes"
+        },
+        {
+          "group": "CALIBRATION & QUALITY CONTRAOL",
+          "parameter": "Calibration Type",
+          "value": "Automatic and Manual Both Or higher"
+        },
+        {
+          "group": "CALIBRATION & QUALITY CONTRAOL",
+          "parameter": "Quality Control Type",
+          "value": "Automatic and Manual Both Or higher"
+        },
+        {
+          "group": "CALIBRATION & QUALITY CONTRAOL",
+          "parameter": "QC Levels (Minimum)",
+          "value": "3 Levels Or higher"
+        },
+        {
+          "group": "CALIBRATION & QUALITY CONTRAOL",
+          "parameter": "QC Trend Analysis",
+          "value": "Levey-Jennings Charts / Westgard Rules"
+        },
+        {
+          "group": "DISPLAY & INTERFACE",
+          "parameter": "Inbuilt Screen Size",
+          "value": "NA"
+        },
+        {
+          "group": "DISPLAY & INTERFACE",
+          "parameter": "Printer Type",
+          "value": "External Printer Compatible"
+        },
+        {
+          "group": "DISPLAY & INTERFACE",
+          "parameter": "Connectivity",
+          "value": "USB, LAN, LIS/HIS Integration"
+        },
+        {
+          "group": "DISPLAY & INTERFACE",
+          "parameter": "Data Storage Capacity (Number of results storable)",
+          "value": "? 50000 Or higher"
+        },
+        {
+          "group": "DISPLAY & INTERFACE",
+          "parameter": "Barcode Reader",
+          "value": "Yes"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Availability of valid medical device license (CDSCO License) for the product issued from the competent authority defined under Drugs and Cosmetic Act 1940 and Rules as amended till date",
+          "value": "Yes"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 8,
+      "text": "1. Authorised Service Centre within the state of Odisha, along with a dedicated contact person with telephone number for technical solution in a fast track basis at this institution as and when required basis. 2. Experience Certificate for the supply of the same to any Govt/ PSU/ any renowned private organisation"
+    },
+    {
+      "page": 9,
+      "text": "along with Supply/ Purchase Order. 3. If the agency is registered under MSME or NSIC, then EMD exemption certificate needs to be enclosed. 4. Make in india specific authorisation certificate needs to be enclosed. 5. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Specifications of Hematology Analyzer (Fully-Automated) 1. The instrument should be fully automated flow cytometry based 5-part different ial hematology analyzer reporting of large immature cells and atypical lymphoc ytes offering automatic start-up, shutdown and sample-analysis. 2. The instrument should have random access discrete analysis modes for CBC , CBC+DIFFERENTIAL 3. The instrument should have minimum 36 PARAMETERS reported: WBC, RBC, HGB, HCT, MCV, MCH, MCHC,RDW-SD, RDW-CV , PLT, NEUT %, LYM PH %, MONO%, EOS %, BASO %, NEUT #, LYMPH #, MONO #, EOS #, BASO # , PDW-SD,PDW-CV , MPV, PCT, P-LCR, P-LCC,LIC#,%,ATL#,%, NLR,MENTZER IN DEX AND RDWI, NRBC%, NRBC#, CWC. THREE HISTOGRAMS – WBC, RBC, PLT and ONE 3D SCATTERGRAM & Three 2 D Scattergram 4. The instrument should have throughput minimum 80 samples per hour in both the discrete analysis modes. 5. The instrument should have the following analysis modes , Manual – open , Cap illary mode , predilute mode and Sampler mode. 6. The instrument should have impedance method for RBC / PLT channel. 7. The instrument should use Cyanide free reagents for the hemoglobin measure ment 8. The instrument should be equipped with semiconductor laser based flow cytom etry for Differential channel."
+    },
+    {
+      "page": 10,
+      "text": "9. Instrument should have options for auto sampler & integrated barcode reader. 10. Sample volume should not exceed 20 µl 11. Analyser must have facility for real time reagent monitoring. 12. The instrument should have provision to flag malaria cases of p.vivax species. 13. Analyser must be able to report NLR –Prognostic marker for monitoring disease progression in Cancer, cardiovascular disorders, sepsis etc 14. Analyser must have facility to auto dispense predefined volume of diluent for pr edilute mode 15. It must have provision to incorporate morphological findings and other test resu lts like ESR, CRP etc in the instrument report printout. 16. Instrument should have facility to differentiate between Iron deficiency anaemi a and Beta Thalasemia. 17. The instrument should have COMPREHENSIVE INFORMATION PROCESSING SYST EM with: User-friendly software. 100000 sample data with histogram and scatter grams storage. 500 QC files each with 300 points for QC can be stored. Lab mean generation 18. The instrument should have minimum maintenance with Semiconductor laser h as lower power consumption, higher stability, and longer life thus cutting down on maintenance cost. 19. It should have high linearity of minimum 3 lacs for WBC’s, over 25 lacs for Platelets"
+    },
+    {
+      "page": 11,
+      "text": "20. The company supplying the instrument should have a good track record and ex cellent service and distributor network all over India. 21. Analyser must be European CE approved * * * * * * * * * * * * ."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8288327",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 09-12-2026 14:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 10-12-2026 14:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 90 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Health And Family Welfare",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Health And Family Welfare",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Central Government Health Scheme (cghs)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Allahabad",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :drglb.al@cghs.nic.in Buyer Email id: kamal.singh1167@cghs.nic.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Hematology Analyzer (Fully-Automated) (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 6 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "oem_turnover_lakhs",
+      "page": 1,
+      "quote": "(( 33 ))/OEM Average Turnover (Last 3 Years): 6 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Past Performance,Bidder Turnover,Certificate (Requested in ATC),OEM Authorization Certificate,OEM Annual Turnover,Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "eligibility",
+      "page": 2,
+      "quote": "Past Performance: 50 %",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "emd_fee",
+      "page": 3,
+      "quote": "EMD Amount: 27000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "emd_required",
+      "page": 3,
+      "quote": "EMD Amount: 27000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "emd_exemption",
+      "page": 3,
+      "quote": "EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Type: 5-Part | WBC Differential (Reportable): 5-Part (Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils) | Core CBC Parameters (Reportable): WBC, RBC, HGB, HCT, MCV, MCH, MCHC, RDW-SD, RDW-CV, PLT, MPV Or higher | Reticulocyte Count: No | NRBC (Nucleated Red Blood Cells): Yes | Immature Platelet Fraction (IPF): No | Body Fluid (Reportable): No | Minimum Throughput (Samples/hour): 70.0 Or higher | Modes available for sample running: Open Tube, Closed Tube, Capillary/Pre-diluted | Sample Loading Mode: Auto Sampler | Minimum Autosampler Capacity: 60.0 Or higher | STAT Capability: Yes",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 6,
+      "quote": "Cap-Piercing Function: Yes | On board reagent facility and automatic reagent inventory management: Yes | Calibration Type: Automatic and Manual Both Or higher | Quality Control Type: Automatic and Manual Both Or higher | QC Levels (Minimum): 3 Levels Or higher | QC Trend Analysis: Levey-Jennings Charts / Westgard Rules | Inbuilt Screen Size: NA | Printer Type: External Printer Compatible | Connectivity: USB, LAN, LIS/HIS Integration | Data Storage Capacity (Number of results storable): ? 50000 Or higher | Barcode Reader: Yes | Availability of valid medical device license (CDSCO License) for the product issued from the competent authority defined under Drugs and Cosmetic Act 1940 and Rules as amended till date: Yes",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "consignees",
+      "page": 7,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Kamala Saran Singh | 211001,O/o The Additional Director, CGHS, 2nd Floor, Sangam place, Civil Lines, Prayagraj. | 1 | 15",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "1. Authorised Service Centre within the state of Odisha, along with a dedicated contact person with telephone number for technical solution in a fast track basis at this institution as and when required basis. 2. Experience Certificate for the supply of the same to any Govt/ PSU/ any renowned private organisation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "along with Supply/ Purchase Order. 3. If the agency is registered under MSME or NSIC, then EMD exemption certificate needs to be enclosed. 4. Make in india specific authorisation certificate needs to be enclosed. 5. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses Specifications of Hematology Analyzer (Fully-Automated) 1. The instrument should be fully automated flow cytometry based 5-part different ial hematology analyzer reporting of large immature cells and atypical lymphoc ytes offering automatic start-up, shutdown and sample-analysis. 2. The instrument should have random access discrete analysis modes for CBC , CBC+DIFFERENTIAL 3. The instrument should have minimum 36 PARAMETERS reported: WBC, RBC, HGB, HCT, MCV, MCH, MCHC,RDW-SD, RDW-CV , PLT, NEUT %, LYM PH %, MONO%, EOS %, BASO %, NEUT #, LYMPH #, MONO #, EOS #, BASO # , PDW-SD,PDW-CV , MPV, PCT, P-LCR, P-LCC,LIC#,%,ATL#,%, NLR,MENTZER IN DEX AND RDWI, NRBC%, NRBC#, CWC. THREE HISTOGRAMS – WBC, RBC, PLT and ONE 3D SCATTERGRAM & Three 2 D Scattergram 4. The instrument should have throughput minimum 80 samples per hour in both the discrete analysis modes. 5. The instrument should have the following analysis modes , Manual – open , Cap illary mode , predilute mode and Sampler mode. 6. The instrument should have impedance method for RBC / PLT channel. 7. The instrument should use Cyanide free reagents for the hemoglobin measure ment 8. The instrument should be equipped with semiconductor laser based flow cytom etry for Differential channel.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 10,
+      "quote": "9. Instrument should have options for auto sampler & integrated barcode reader. 10. Sample volume should not exceed 20 µl 11. Analyser must have facility for real time reagent monitoring. 12. The instrument should have provision to flag malaria cases of p.vivax species. 13. Analyser must be able to report NLR –Prognostic marker for monitoring disease progression in Cancer, cardiovascular disorders, sepsis etc 14. Analyser must have facility to auto dispense predefined volume of diluent for pr edilute mode 15. It must have provision to incorporate morphological findings and other test resu lts like ESR, CRP etc in the instrument report printout. 16. Instrument should have facility to differentiate between Iron deficiency anaemi a and Beta Thalasemia. 17. The instrument should have COMPREHENSIVE INFORMATION PROCESSING SYST EM with: User-friendly software. 100000 sample data with histogram and scatter grams storage. 500 QC files each with 300 points for QC can be stored. Lab mean generation 18. The instrument should have minimum maintenance with Semiconductor laser h as lower power consumption, higher stability, and longer life thus cutting down on maintenance cost. 19. It should have high linearity of minimum 3 lacs for WBC’s, over 25 lacs for Platelets",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 11,
+      "quote": "20. The company supplying the instrument should have a good track record and ex cellent service and distributor network all over India. 21. Analyser must be European CE approved * * * * * * * * * * * * .",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10182450"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8295517",
   "title": "Deep Freezer (V3) ISI Marked to IS 7872",
   "description": "Deep Freezer (V3) ISI Marked to IS 7872",
-  "organisation": "Fisheries Department Andaman & Nicobar",
-  "ministry": "",
+  "organisation": "N/a",
+  "ministry": "Andaman & Nicobar",
   "department": "Fisheries Department Andaman & Nicobar",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "Deep Freezer (V3) ISI Marked to IS 7872",
   "quantity": 12,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 12000,
   "published_at": "2026-11-23T14:12:58+05:30",
   "closing_at": "2026-12-08T11:00:00+05:30",
   "status": "active",
@@ -27,6 +27,16 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/9KBeVluirA_b5IA3AslFIdZqmzgh71DoPQT1395jQqw",
+      "page": 4
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261123",
+      "page": 10
     }
   ],
   "tags": [
@@ -34,5 +44,296 @@
   ],
   "source_fetched_at": "2026-11-27T23:55:18.850Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-09T11:00:00+05:30",
+  "office": "Directorate Of Fisheries",
+  "buyer_email": "jagadeesan.123@and.nic.in",
+  "emd_required": true,
+  "emd_exemption": "The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+  "bidder_turnover_lakhs": 2,
+  "experience_years": 1,
+  "mse_relaxation": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "startup_relaxation": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+  "seller_documents": "Experience Criteria,Bidder Turnover,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Two Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 15,
+  "offer_validity": "180 (Days)",
+  "source_document_fetched_at": "2026-12-02T04:01:04.890421+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "a0071c59a9bc4b1051d604b8917bf8d2b346c6eeacc6e68cb811bfe6fbb30857",
+  "document_pages": 11,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 2 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 1 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Bidder Turnover,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 1)",
+    "EMD exemption: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (GeM PDF, p. 3)"
+  ],
+  "consignees": [
+    {
+      "page": 5,
+      "consignee": "Jagadeesan",
+      "address": "744101,Mohanpura, Aberdeen Bazaar, Opposite Andaman Law College, Port blair.",
+      "quantity": 12,
+      "quantity_label": "Quantity",
+      "delivery_days": 30
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Standards",
+          "parameter": "Conformity of the specifications to IS 7872 : 2020 with latest amendments",
+          "value": "Yes"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Types of Deep Freezer",
+          "value": "Chest Type (Top Acess Type)"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Top Material Type",
+          "value": "Hard Top"
+        },
+        {
+          "group": "Generic",
+          "parameter": "BEE Star Rating*",
+          "value": "5 Star Or higher"
+        },
+        {
+          "group": "Generic",
+          "parameter": "BEE Star Rating and Annual Energy Consumption (Et)*",
+          "value": "As per Gazette Notification S.O. 2521(E) dated 9th, Jun, 2025."
+        },
+        {
+          "group": "Generic",
+          "parameter": "Rated Storage Volume (In Litres)",
+          "value": "> 500 ? 550"
+        },
+        {
+          "group": "Generic",
+          "parameter": "Compressor Type",
+          "value": "Fixed-Speed Compressor"
+        },
+        {
+          "group": "Performance Requirement",
+          "parameter": "Power Supply",
+          "value": "Single-phase (220V ± 10% AC, 50 Hz)"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 5,
+      "text": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. Qualifying Criteria\" for Technical evaluation : Sl. No Documents to be uploaded alon Requirement . gwith the bid 1. EMD ₹ 12,000/- (Rupees Twelve Thousand Only). 2. Past experience 01 Year 3. Firm Registration Copy of valid Firm/Company Registr ation Certificate. 4. GST Registration Valid GST registration Certificate of the bidder firm. 5. PAN PAN of bidder 6. OEM Authorisation If the bidder is not the OEM, authori sation from OEM. 7. BIS licence Valid BIS licence for the offered prod uct. 8. Warranty undertakin Confirmation of warranty offered g"
+    },
+    {
+      "page": 6,
+      "text": "9. Non-blacklisting unde Declaration regarding blacklisting/ d rtaking ebarment during the last three year s preceding the date of opening of t he bid. 10. Delivery Location The Deep Freezers are to be supplie d and delivered at the following loca tions :- a) Campbell Bay – 04 Nos. b) Teressa – 01 No. c) Chowra - 01 No. d) Katchal – 01 No. e) Car Nicobar – 02 No. f) Nancowry – 03 Nos. 2. Other Conditions : A. Quality and conformity of equipment 1.The Deep Freezer offered by the bidder shall be a new, unused and ge nuine product of the original equipment manufacturer (OEM). Refurbi shed, reconditioned or second-hand equipment shall not be accepted. 2. The offered product shall comply with the applicable BEE energy-effic iency requirements. The BEE star rating and annual energy consumpt ion of the offered model shall be clearly indicated. 3.The bidder shall furnish the manufacturer's technical brochure, produ ct datasheet and specifications of the offered model along with the bi d. 4. The bidder shall clearly indicate the make, model, rated storage capa city, compressor details, refrigerant type, power consumption and wa rranty particulars of the equipment offered. B. Warranty and after-sales service 5. The supplied Deep Freezers shall carry a minimum comprehensive w arranty of 01 (One) year from the date of delivery/installation and a cceptance by the consignee, as specified in the contract."
+    },
+    {
+      "page": 7,
+      "text": "6. The warranty shall cover manufacturing defects, compressor failure, refrigeration system defects, electrical components, insulation defect s and other functional defects arising during normal use. 7. The supplier shall provide free repair/replacement of defective parts, including labour and transportation charges, during the warranty peri od. 8. The supplier shall attend to complaints received from the Departmen t or the designated beneficiary within 48 hours of receipt of the comp laint and arrange necessary repairs within a reasonable period, prefer ably 15 working days. 9. In case the equipment cannot be repaired within the stipulated perio d, the supplier shall provide a suitable replacement unit or make alter native arrangements, without additional financial liability to the Department. 10.The warranty shall remain valid notwithstanding the distribution of th e equipment by the Department to individual fishermen/ beneficiaries . The supplier shall provide warranty documentation in the name of t he beneficiary or the Department, as directed by the consignee. C. Transportation and delivery 11.The supplier shall be responsible for safe transportation, handling an d delivery of the Deep Freezers at the designated delivery locations s pecified by the Department. 12.The quoted price shall be inclusive of all costs towards packing, forwa rding, transportation, insurance, loading, unloading and delivery at th e specified destinations. 13.The equipment shall be properly packed to prevent damage during tr ansportation, particularly during sea transportation and inter-island m ovement, wherever applicable. 14.Any equipment received in damaged condition due to improper packi ng, transportation or handling shall be replaced by the supplier at its own cost. 15.The supplier shall complete the supply within the delivery period stip"
+    },
+    {
+      "page": 8,
+      "text": "ulated in the GeM contract. Any request for extension of the delivery period shall be considered strictly in accordance with the applicable GeM terms and conditions. 16. The supplier shall coordinate with the consignee regarding the delivery schedule and ensure that the equipment is delivered only at the locations authorised by the Department. D. Installation and demonstration 17.The supplier shall ensure that the Deep Freezers are delivered in pro per working condition, complete with all standard accessories and use r manuals. 18.Wherever installation and commissioning are required under the cont ract, the supplier shall undertake the same without any additional cos t to the Department. 19.The supplier shall demonstrate the operation, temperature control, m aintenance and safety precautions of the Deep Freezer to the designa ted beneficiaries or departmental representatives. 20.The supplier shall provide an operating manual, warranty card and se rvice contact details along with each unit. E. Inspection and acceptance 21.The consignee or an authorised departmental officer shall have the ri ght to inspect the supplied equipment to verify its quantity, specificat ions, make, model, capacity and physical condition. 22.The equipment shall be accepted only after verification of conformity with the specifications stipulated in the bid and the GeM contract. 23.The Department reserves the right to reject equipment which is foun d defective, damaged, incomplete or not conforming to the prescribe d specifications. 24.Rejected equipment shall be replaced by the supplier at its own cost within the time stipulated by the consignee, without any additional fin ancial liability to the Department. F. Documents to be supplied : 25.The supplier shall furnish the following documents along with the sup ply:-"
+    },
+    {
+      "page": 9,
+      "text": "· Manufacturer's warranty certificate. · Product user manual. · Authorised service centre details and complaint contact number. G. Other conditions 26.The supplier shall ensure that all the Deep Freezers supplied are from the same make and model as offered in the bid. Any change in make or model shall require prior written approval of the competent authori ty, subject to the applicable GeM provisions. 27.The supplier shall not supply any inferior or lower-capacity equipmen t in place of the equipment offered and accepted under the contract. 28.The supplier shall ensure that the equipment is suitable for operation under the normal voltage and climatic conditions prevailing in the An daman and Nicobar Islands. 29.The supplier shall be responsible for providing after-sales service and warranty support at the designated beneficiary locations, including re mote islands, as specified in the bid. ."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8295517",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 08-12-2026 11:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 09-12-2026 11:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 180 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Andaman & Nicobar",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Fisheries Department Andaman & Nicobar",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: N/a",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Directorate Of Fisheries",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :dirfish.and@nic.in Buyer Email id: jagadeesan.123@and.nic.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 12",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Deep Freezer (V3) ISI Marked to IS 7872 (Q2)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 2 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 1 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years Of Experience and Turnover: Yes | Complete",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "seller_documents",
+      "page": 1,
+      "quote": "Document required from seller: Experience Criteria,Bidder Turnover,Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Two Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Amount: 12000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Amount: 12000",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 3,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 3,
+      "quote": "() /Duration of ePBG required (Months).: 15",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "emd_exemption",
+      "page": 3,
+      "quote": "EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Conformity of the specifications to IS 7872 : 2020 with latest amendments: Yes | Types of Deep Freezer: Chest Type (Top Acess Type) | Top Material Type: Hard Top | BEE Star Rating*: 5 Star Or higher | BEE Star Rating and Annual Energy Consumption (Et)*: As per Gazette Notification S.O. 2521(E) dated 9th, Jun, 2025. | Rated Storage Volume (In Litres): > 500 ? 550 | Compressor Type: Fixed-Speed Compressor | Power Supply: Single-phase (220V ± 10% AC, 50 Hz)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Jagadeesan | 744101,Mohanpura, Aberdeen Bazaar, Opposite Andaman Law College, Port blair. | 12 | 30",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. Qualifying Criteria\" for Technical evaluation : Sl. No Documents to be uploaded alon Requirement . gwith the bid 1. EMD ₹ 12,000/- (Rupees Twelve Thousand Only). 2. Past experience 01 Year 3. Firm Registration Copy of valid Firm/Company Registr ation Certificate. 4. GST Registration Valid GST registration Certificate of the bidder firm. 5. PAN PAN of bidder 6. OEM Authorisation If the bidder is not the OEM, authori sation from OEM. 7. BIS licence Valid BIS licence for the offered prod uct. 8. Warranty undertakin Confirmation of warranty offered g",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "9. Non-blacklisting unde Declaration regarding blacklisting/ d rtaking ebarment during the last three year s preceding the date of opening of t he bid. 10. Delivery Location The Deep Freezers are to be supplie d and delivered at the following loca tions :- a) Campbell Bay – 04 Nos. b) Teressa – 01 No. c) Chowra - 01 No. d) Katchal – 01 No. e) Car Nicobar – 02 No. f) Nancowry – 03 Nos. 2. Other Conditions : A. Quality and conformity of equipment 1.The Deep Freezer offered by the bidder shall be a new, unused and ge nuine product of the original equipment manufacturer (OEM). Refurbi shed, reconditioned or second-hand equipment shall not be accepted. 2. The offered product shall comply with the applicable BEE energy-effic iency requirements. The BEE star rating and annual energy consumpt ion of the offered model shall be clearly indicated. 3.The bidder shall furnish the manufacturer's technical brochure, produ ct datasheet and specifications of the offered model along with the bi d. 4. The bidder shall clearly indicate the make, model, rated storage capa city, compressor details, refrigerant type, power consumption and wa rranty particulars of the equipment offered. B. Warranty and after-sales service 5. The supplied Deep Freezers shall carry a minimum comprehensive w arranty of 01 (One) year from the date of delivery/installation and a cceptance by the consignee, as specified in the contract.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 7,
+      "quote": "6. The warranty shall cover manufacturing defects, compressor failure, refrigeration system defects, electrical components, insulation defect s and other functional defects arising during normal use. 7. The supplier shall provide free repair/replacement of defective parts, including labour and transportation charges, during the warranty peri od. 8. The supplier shall attend to complaints received from the Departmen t or the designated beneficiary within 48 hours of receipt of the comp laint and arrange necessary repairs within a reasonable period, prefer ably 15 working days. 9. In case the equipment cannot be repaired within the stipulated perio d, the supplier shall provide a suitable replacement unit or make alter native arrangements, without additional financial liability to the Department. 10.The warranty shall remain valid notwithstanding the distribution of th e equipment by the Department to individual fishermen/ beneficiaries . The supplier shall provide warranty documentation in the name of t he beneficiary or the Department, as directed by the consignee. C. Transportation and delivery 11.The supplier shall be responsible for safe transportation, handling an d delivery of the Deep Freezers at the designated delivery locations s pecified by the Department. 12.The quoted price shall be inclusive of all costs towards packing, forwa rding, transportation, insurance, loading, unloading and delivery at th e specified destinations. 13.The equipment shall be properly packed to prevent damage during tr ansportation, particularly during sea transportation and inter-island m ovement, wherever applicable. 14.Any equipment received in damaged condition due to improper packi ng, transportation or handling shall be replaced by the supplier at its own cost. 15.The supplier shall complete the supply within the delivery period stip",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "ulated in the GeM contract. Any request for extension of the delivery period shall be considered strictly in accordance with the applicable GeM terms and conditions. 16. The supplier shall coordinate with the consignee regarding the delivery schedule and ensure that the equipment is delivered only at the locations authorised by the Department. D. Installation and demonstration 17.The supplier shall ensure that the Deep Freezers are delivered in pro per working condition, complete with all standard accessories and use r manuals. 18.Wherever installation and commissioning are required under the cont ract, the supplier shall undertake the same without any additional cos t to the Department. 19.The supplier shall demonstrate the operation, temperature control, m aintenance and safety precautions of the Deep Freezer to the designa ted beneficiaries or departmental representatives. 20.The supplier shall provide an operating manual, warranty card and se rvice contact details along with each unit. E. Inspection and acceptance 21.The consignee or an authorised departmental officer shall have the ri ght to inspect the supplied equipment to verify its quantity, specificat ions, make, model, capacity and physical condition. 22.The equipment shall be accepted only after verification of conformity with the specifications stipulated in the bid and the GeM contract. 23.The Department reserves the right to reject equipment which is foun d defective, damaged, incomplete or not conforming to the prescribe d specifications. 24.Rejected equipment shall be replaced by the supplier at its own cost within the time stipulated by the consignee, without any additional fin ancial liability to the Department. F. Documents to be supplied : 25.The supplier shall furnish the following documents along with the sup ply:-",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "· Manufacturer's warranty certificate. · Product user manual. · Authorised service centre details and complaint contact number. G. Other conditions 26.The supplier shall ensure that all the Deep Freezers supplied are from the same make and model as offered in the bid. Any change in make or model shall require prior written approval of the competent authori ty, subject to the applicable GeM provisions. 27.The supplier shall not supply any inferior or lower-capacity equipmen t in place of the equipment offered and accepted under the contract. 28.The supplier shall ensure that the equipment is suitable for operation under the normal voltage and climatic conditions prevailing in the An daman and Nicobar Islands. 29.The supplier shall be responsible for providing after-sales service and warranty support at the designated beneficiary locations, including re mote islands, as specified in the bid. .",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10190659"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8309270",
   "title": "Goods Transportation service - Monthly Based Service - Outside state; Machinery & Equipment; Open B",
   "description": "Goods Transportation service - Monthly Based Service - Outside state; Machinery & Equipment; Open Body Taurus",
-  "organisation": "Indian Railways",
-  "ministry": "Ministry of Railways",
+  "organisation": "Northern Railway",
+  "ministry": "Ministry Of Railways",
   "department": "Indian Railways",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "Goods Transportation service - Monthly Based Service - Outside state; Machinery & Equipment; Open B",
   "quantity": 1,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 35330,
   "published_at": "2026-11-23T18:07:06+05:30",
   "closing_at": "2026-12-03T19:00:00+05:30",
   "status": "active",
@@ -27,6 +27,36 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 4
+    },
+    {
+      "name": ":1795436199.pdf",
+      "url": "https://bidplus.gem.gov.in/resources/upload_nas/NovQ426/bidding/biddoc/bid-10206800/1795436199.pdf",
+      "page": 4
+    },
+    {
+      "name": ":1795436204.pdf",
+      "url": "https://bidplus.gem.gov.in/resources/upload_nas/NovQ426/bidding/biddoc/bid-10206800/1795436204.pdf",
+      "page": 4
+    },
+    {
+      "name": ":1795436265.pdf",
+      "url": "https://bidplus.gem.gov.in/resources/upload_nas/NovQ426/bidding/biddoc/bid-10206800/1795436265.pdf",
+      "page": 4
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261123",
+      "page": 10
+    },
+    {
+      "name": "Service Level Agreement",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/bidsla/104178766240000",
+      "page": 10
     }
   ],
   "tags": [
@@ -34,5 +64,337 @@
   ],
   "source_fetched_at": "2026-11-27T15:43:54.886Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-04T19:00:00+05:30",
+  "office": "Northern Railway",
+  "buyer_email": "naveen.nr@gov.in",
+  "emd_required": true,
+  "emd_exemption": "The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+  "bidder_turnover_lakhs": 8,
+  "experience_years": 3,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "seller_documents": "Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+  "tender_type": "Single Packet Bid",
+  "epbg_percentage": 5,
+  "epbg_duration_months": 20,
+  "offer_validity": "60 (Days)",
+  "estimated_bid_value": 1766359.8,
+  "contract_period": "1 Year(s) 6 Month(s)",
+  "source_document_fetched_at": "2026-12-02T03:08:44.588278+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "f755d2f761ca45b46a6d8df56fc97af77ad1c564e2336fcd6e588ea33a7795f1",
+  "document_pages": 11,
+  "eligibility": [
+    "Minimum average annual bidder turnover (3 years): 8 Lakh (s) (GeM PDF, p. 1)",
+    "Past experience required for same/similar service: 3 Year (s) (GeM PDF, p. 1)",
+    "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation (GeM PDF, p. 1)",
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Documents required from seller: Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer (GeM PDF, p. 2)",
+    "EMD exemption: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (GeM PDF, p. 3)"
+  ],
+  "consignees": [
+    {
+      "page": 5,
+      "consignee": "Gulshan Kumar Saili",
+      "address": "160002,OFFICE OF SR. ADEN, NORTHERN RAILWAY, CHANDIGARH-160002",
+      "quantity": 1,
+      "quantity_label": "Number of Vehicles for regular basis",
+      "delivery_days": null,
+      "additional_requirements": "Total No. of Trucks required – On call basis (If not required please input 0) : 0 Estimated Number of Trips during contract Period : 1080 Duration in months (for the trucks required on call basis) : 0 Duration in months (For Regular basis) : 18"
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 4,
+      "parameters": [
+        {
+          "group": "Core",
+          "parameter": "Type of Transport",
+          "value": "Outside state"
+        },
+        {
+          "group": "Core",
+          "parameter": "Nature of Goods",
+          "value": "Machinery & Equipment"
+        },
+        {
+          "group": "Core",
+          "parameter": "Type of Truck",
+          "value": "Open Body Taurus"
+        },
+        {
+          "group": "Core",
+          "parameter": "Size / Weight of vehicle",
+          "value": "16 FT Truck"
+        },
+        {
+          "group": "Core",
+          "parameter": "Usage Variant",
+          "value": "Upto 2500 Kms"
+        },
+        {
+          "group": "Core",
+          "parameter": "Area of Operation",
+          "value": "Hilly + Plain area"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "parameters": [
+        {
+          "group": "Addon(s)",
+          "parameter": "Loading",
+          "value": "NA"
+        },
+        {
+          "group": "Addon(s)",
+          "parameter": "Unloading",
+          "value": "NA"
+        },
+        {
+          "group": "Addon(s)",
+          "parameter": "Tracking System (GPS)",
+          "value": "NA"
+        },
+        {
+          "group": "Addon(s)",
+          "parameter": "Transit Insurance",
+          "value": "NA"
+        },
+        {
+          "group": "Addon(s)",
+          "parameter": "Handling",
+          "value": "NA"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 5,
+      "text": "1. Generic OPTION CLAUSE 25% : The buyer can increase or decrease the contract quantity or contract duration up to 25 percent at the time of issue of the contract. However, once the contract is issued, the contract quantity or contract duration can only be increased up to 25 percent. Bidders are bound to accept the revised quantity or duration. For lumpsum-based service contracts, the buyer may increase the scope of work and contract value up to 25 percent with the consent of the service provider 2. Forms of EMD and PBG Bidders can also submit the EMD with Account Payee Demand Draft in favour of"
+    },
+    {
+      "page": 6,
+      "text": "Sr.DFM/UMB payable at DRM office Northern Railway Ambala cantt. . Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date / Bid Opening date. 3. Forms of EMD and PBG Bidders can also submit the EMD with Fixed Deposit Receipt made out or pledged in the name of A/C Sr.DFM/UMB . The bank should certify on it that the deposit can be withdrawn only on the demand or with the sanction of the pledgee. For release of EMD, the FDR will be released in the favour of the bidder by the Buyer after making endorsement on the back of the FDR duly signed and stamped along with covering letter. Bidder has to upload scanned copy/ proof of the FDR along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date/ Bid Opening date 4. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 5. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. Offered price must include cost of all consumables and machinery etc. and any taxes thereon. Nothing extra will be paid to contractor/seller beyond quoted rates on any account, whatsoever th e case may be. The bidders are advised to quote rate accordingly. 2. Bidders is advised to read attached special conditions carefully before submission of bid. 3. Service Experience Certificate (Similar service Criteria): Any Engineering work or Transportatio n work. (As defined vide G M/Engg. HQ, Northern Railway, Baroda house New Delhi letter No.74-W/ 0/Pt. XXV/Similar nature of works/WA dated 10.11.2021). For compliance of Service Experience Certificate, the bidder shall upload copy of experience certifi cate with details i.e. financial year wise payment received, date of commencement of service cont ract, date of completion, up to date payment receipt, performance of bidder, PAN, GST details etc. The said certificate will be considered valid only in case it is signed by the agreement / contract si gning Authority. The submission of Service Experience Certificate (Similar service Criteria) is a ma ndatory document & accordingly non submission of said certificates will render the offer of bidder liable to be rejected. 4. In case of any loss might be caused in the Railway (buyer) due to lapse on the part of the perso nnel deployed by the agency; such loss shall be compensated by the agency. In case of any deficie ncy/lapses, Railway (buyer) shall be within its right to terminate the contract without assigning an y reason whatsoever. In case of death or mishap leading to any injury or disability occurred during"
+    },
+    {
+      "page": 7,
+      "text": "discharging the duty, the compensation/legal or any other liability will be solely rest with contracto r/seller. The bidder shall take all safety precautions as advised by the Railway (buyer) time to time . 5. Extension in the completion period is allowed in the bid based on the request of the bidder. How ever, the final decision for extension of DOC (Date of Completion) will be taken by Railway (buyer) at its sole discretion based on requirement of work, increase in scope and genuineness of reason g iven by the bidder etc. No claim for grant or denial of extension in DOC will be admissible under an y circumstances. 6. After awarding the bid, the bidder should have to create GeM LOA on “Shramik kalyan portal” & uploaded wages of labour before processing for payment through first on account bill. 7. Geo-graphic Presence:- Haryana, Punjab, Chandigarh, Himachal Pradesh, Delhi, Uttarakhand, Ut tar Pradesh. Documents to be Submitted 1) The offers received without documents regarding fulfillment of mandatory eligibility criteria i.e. Audited balance sheets of relevant periods or turnover certificate duly certified by Chartered Acco untant for financial eligibility, past experience of similar service, affidavits, partnership deed, Nota rized power of attorney, PAN, GST/TIN Firm/Company registration/MOA/MOU/AOA, Board resolution , EMD, relevant document for exemption of EMD, shall be liable to be rejected. 2) The bidder shall submit an affidavit clearly specifying whether the bidder is submitted on his ow n (Proprietary Firm) or on behalf of a Partnership Firm/Company/Registered Society/ Registered Tr ust/ HUF etc. The bidder(s) shall enclose the attested copies of the constitution of their concern, an d copy of PAN Card and GSTIN along with their bid. Bidder Documents in such cases are to be sign ed by such persons as may be legally competent to sign them on behalf of the firm, company, ass ociation, trust or society, as the case may be. If it is NOT mentioned in the bid document that bid is being submitted on behalf of a Sole Proprieto rship firm / Partnership firm/ Registered Company etc., then the bid shall be treated as having bee n submitted by the individual who has signed the bid. 3) Submission of Document Verification Certificate : Please submit a certificate in the prescribed fo rmat (please download the format from the Attached document along with this bid as Annexure -V ) for verification/ confirmation of the documents submitted for compliance of eligibility / qualifying criteria. Non submission of the certificate, or submission of certificate either not properly filled in, or in a format other than the prescribed format shall lead to summary rejection of your offer. In ca se other than proprietor and company, this certificate shall be submitted by each member/partner of the participating Partnership firm, LLP, HUF society etc. 4) The bidder shall be uploaded undertaking of financial Standing in prescribed format as mention"
+    },
+    {
+      "page": 8,
+      "text": "ed in this bid. Non submission of such undertaking, the offer of the bidder shall be summarily rejec ted. 5) No Post document will be considered after submission of bid. Joint Ventures are not allowed to participate in the bid. A firm shall submit only one proposal. If a firm /individual submits or participates in more than one proposal, all such proposal shall be disqualified. \u0000 A notarized copy of partnership deed. Partnership Firm \u0000 A notarized copy of Power of Attorney. \u0000 A copy of notarized affidavit on Stamp Paper declaring that HUF he who is submitting the bid on behalf of HUF and he has the a uthority, power and consent given by other members to act on behalf of HUF. \u0000 The copies of MOA /AOA of the company. Company registered u \u0000 A copy of certificate of Incorporation nder companies Act 2 \u0000 A copy of Authorization/Notarized Power of Attorney issued 013 by the Company (backed by the resolution of Board of Director s) in favour of the individual to sign the bid on behalf of the co mpany and create liability against the company. \u0000 A copy of LLP agreement. LLP (Limited Liability P \u0000 A copy of Certificate of Incorporation. artnership): \u0000 A copy of Notarized Power of Attorney/Authorization issued by the LLP in favour of the individual to sign the bid on behalf o f the LLP and create liability against the LLP. Performance Guarantee a).Performance Bank Guarantee/ Performance Security, in prescribed format, from a scheduled co mmercial bank must be submitted by Seller to the Buyer within 15 days of award of contract. The value of Bank Guarantee/ Performance Security should be 5% of contract value. b. Extension of time for submission of PG beyond 15 days and up to 60 days from the date of issue of LOA may be given by the Authority who is competent to sign the contract agreement. However, a penal interest of 12% per annum shall be charged for the delay beyond 15 days, i.e. from 16th d ay after the date of issue of LOA. Further, if the 60th day happens to be a declared holiday in the c oncerned office of the Railway (buyer), submission of PG can be accepted on the next working day . In all other cases, if the bidder fails to submit the requisite PG even after 60 days from the date o f issue of LOA, the contract is liable to be terminated. c. In case contract is terminated, railway (buyer) shall be entitled to forfeit Earnest Money Deposit and other dues payable against that contract. In case a bidder has not submitted Earnest Money D eposit on the strength of their registration as a Start-up recognized by Department of Industrial Po"
+    },
+    {
+      "page": 9,
+      "text": "licy and Promotion (DIPP) under Ministry of Commerce and Industry, DIPP shall be informed to this effect. d. In continuation to (c) above other firms who are exempted from EMD. In case of their failure to d eposit PBG within stipulated time, the concerned governing body of MSME firms, other firms availi ng exemption from EMD as stipulated under “Earnest Money” Clause shall be informed to this effe ct. e. The failed bidder shall be debarred from participating in re-bidding for that work. . 7. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 8. Payment PAYMENT OF SALARIES AND WAGES: Service Provider is required to pay Salaries / wages of contracted staff deployed at buyer location first i.e. on their own and then claim payment from Buyer alongwith all statutory documents like, PF, ESIC etc. as well as the bank statement of payment done to staff. 9. Forms of EMD and PBG Successful Bidder can submit the Performance Security in the form of Fixed Deposit Receipt also (besides PBG which is allowed as per GeM GTC). FDR should be made out or pledged in the name of Rakesh Kumar A/C (Name of the Seller). The bank should certify on it that the deposit can be withdrawn only on the demand or with the sanction of the pledgee. For release of Security Deposit, the FDR will be released in favour of bidder by the Buyer after making endorsement on the back of the FDR duly signed and stamped along with covering letter. Successful Bidder has to upload scanned copy of the FDR document in place of PBG and has to ensure delivery of hard copy of Original FDR to the Buyer within 15 days of award of contract."
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8309270",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 03-12-2026 19:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 04-12-2026 19:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 60 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Indian Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Northern Railway",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Northern Railway",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :dycmmm@nr.railnet.gov.in Buyer Email id: naveen.nr@gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Goods Transportation service - Monthly Based Service - Outside state; Machinery & Equipment; Open Body Taurus",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "contract_period",
+      "page": 1,
+      "quote": "Contract Period: 1 Year(s) 6 Month(s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "bidder_turnover_lakhs",
+      "page": 1,
+      "quote": "33 /Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years): 8 Lakh (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "experience_years",
+      "page": 1,
+      "quote": "Years of Past Experience Required for same/similar service: 3 Year (s)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "eligibility",
+      "page": 1,
+      "quote": "Turnover eligibility criteria: To be verified by the buyer at the time of technical evaluation",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "seller_documents",
+      "page": 2,
+      "quote": "Document required from seller: Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "tender_type",
+      "page": 2,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "estimated_bid_value",
+      "page": 2,
+      "quote": "(( )) / Estimated Bid Value in INR (Inclusive of all taxes): 1766359.8",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Amount: 35330",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Amount: 35330",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "epbg_percentage",
+      "page": 3,
+      "quote": "(%)/ePBG Percentage(%): 5.00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "epbg_duration_months",
+      "page": 3,
+      "quote": "() /Duration of ePBG required (Months).: 20",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "emd_exemption",
+      "page": 3,
+      "quote": "EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 4,
+      "quote": "Type of Transport: Outside state | Nature of Goods: Machinery & Equipment | Type of Truck: Open Body Taurus | Size / Weight of vehicle: 16 FT Truck | Usage Variant: Upto 2500 Kms | Area of Operation: Hilly + Plain area",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 5,
+      "quote": "Loading: NA | Unloading: NA | Tracking System (GPS): NA | Transit Insurance: NA | Handling: NA",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "consignees",
+      "page": 5,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Number of Vehicles for regular basis | Additional Requirement: 1 | Gulshan Kumar Saili | 160002,OFFICE OF SR. ADEN, NORTHERN RAILWAY, CHANDIGARH-160002 | 1 | Total No. of Trucks required – On call basis (If not required please input 0) : 0 Estimated Number of Trips during contract Period : 1080 Duration in months (for the trucks required on call basis) : 0 Duration in months (For Regular basis) : 18",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 5,
+      "quote": "1. Generic OPTION CLAUSE 25% : The buyer can increase or decrease the contract quantity or contract duration up to 25 percent at the time of issue of the contract. However, once the contract is issued, the contract quantity or contract duration can only be increased up to 25 percent. Bidders are bound to accept the revised quantity or duration. For lumpsum-based service contracts, the buyer may increase the scope of work and contract value up to 25 percent with the consent of the service provider 2. Forms of EMD and PBG Bidders can also submit the EMD with Account Payee Demand Draft in favour of",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 6,
+      "quote": "Sr.DFM/UMB payable at DRM office Northern Railway Ambala cantt. . Bidder has to upload scanned copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date / Bid Opening date. 3. Forms of EMD and PBG Bidders can also submit the EMD with Fixed Deposit Receipt made out or pledged in the name of A/C Sr.DFM/UMB . The bank should certify on it that the deposit can be withdrawn only on the demand or with the sanction of the pledgee. For release of EMD, the FDR will be released in the favour of the bidder by the Buyer after making endorsement on the back of the FDR duly signed and stamped along with covering letter. Bidder has to upload scanned copy/ proof of the FDR along with bid and has to ensure delivery of hardcopy to the Buyer within 5 days of Bid End date/ Bid Opening date 4. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 5. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 6. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. Offered price must include cost of all consumables and machinery etc. and any taxes thereon. Nothing extra will be paid to contractor/seller beyond quoted rates on any account, whatsoever th e case may be. The bidders are advised to quote rate accordingly. 2. Bidders is advised to read attached special conditions carefully before submission of bid. 3. Service Experience Certificate (Similar service Criteria): Any Engineering work or Transportatio n work. (As defined vide G M/Engg. HQ, Northern Railway, Baroda house New Delhi letter No.74-W/ 0/Pt. XXV/Similar nature of works/WA dated 10.11.2021). For compliance of Service Experience Certificate, the bidder shall upload copy of experience certifi cate with details i.e. financial year wise payment received, date of commencement of service cont ract, date of completion, up to date payment receipt, performance of bidder, PAN, GST details etc. The said certificate will be considered valid only in case it is signed by the agreement / contract si gning Authority. The submission of Service Experience Certificate (Similar service Criteria) is a ma ndatory document & accordingly non submission of said certificates will render the offer of bidder liable to be rejected. 4. In case of any loss might be caused in the Railway (buyer) due to lapse on the part of the perso nnel deployed by the agency; such loss shall be compensated by the agency. In case of any deficie ncy/lapses, Railway (buyer) shall be within its right to terminate the contract without assigning an y reason whatsoever. In case of death or mishap leading to any injury or disability occurred during",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 7,
+      "quote": "discharging the duty, the compensation/legal or any other liability will be solely rest with contracto r/seller. The bidder shall take all safety precautions as advised by the Railway (buyer) time to time . 5. Extension in the completion period is allowed in the bid based on the request of the bidder. How ever, the final decision for extension of DOC (Date of Completion) will be taken by Railway (buyer) at its sole discretion based on requirement of work, increase in scope and genuineness of reason g iven by the bidder etc. No claim for grant or denial of extension in DOC will be admissible under an y circumstances. 6. After awarding the bid, the bidder should have to create GeM LOA on “Shramik kalyan portal” & uploaded wages of labour before processing for payment through first on account bill. 7. Geo-graphic Presence:- Haryana, Punjab, Chandigarh, Himachal Pradesh, Delhi, Uttarakhand, Ut tar Pradesh. Documents to be Submitted 1) The offers received without documents regarding fulfillment of mandatory eligibility criteria i.e. Audited balance sheets of relevant periods or turnover certificate duly certified by Chartered Acco untant for financial eligibility, past experience of similar service, affidavits, partnership deed, Nota rized power of attorney, PAN, GST/TIN Firm/Company registration/MOA/MOU/AOA, Board resolution , EMD, relevant document for exemption of EMD, shall be liable to be rejected. 2) The bidder shall submit an affidavit clearly specifying whether the bidder is submitted on his ow n (Proprietary Firm) or on behalf of a Partnership Firm/Company/Registered Society/ Registered Tr ust/ HUF etc. The bidder(s) shall enclose the attested copies of the constitution of their concern, an d copy of PAN Card and GSTIN along with their bid. Bidder Documents in such cases are to be sign ed by such persons as may be legally competent to sign them on behalf of the firm, company, ass ociation, trust or society, as the case may be. If it is NOT mentioned in the bid document that bid is being submitted on behalf of a Sole Proprieto rship firm / Partnership firm/ Registered Company etc., then the bid shall be treated as having bee n submitted by the individual who has signed the bid. 3) Submission of Document Verification Certificate : Please submit a certificate in the prescribed fo rmat (please download the format from the Attached document along with this bid as Annexure -V ) for verification/ confirmation of the documents submitted for compliance of eligibility / qualifying criteria. Non submission of the certificate, or submission of certificate either not properly filled in, or in a format other than the prescribed format shall lead to summary rejection of your offer. In ca se other than proprietor and company, this certificate shall be submitted by each member/partner of the participating Partnership firm, LLP, HUF society etc. 4) The bidder shall be uploaded undertaking of financial Standing in prescribed format as mention",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 8,
+      "quote": "ed in this bid. Non submission of such undertaking, the offer of the bidder shall be summarily rejec ted. 5) No Post document will be considered after submission of bid. Joint Ventures are not allowed to participate in the bid. A firm shall submit only one proposal. If a firm /individual submits or participates in more than one proposal, all such proposal shall be disqualified. \u0000 A notarized copy of partnership deed. Partnership Firm \u0000 A notarized copy of Power of Attorney. \u0000 A copy of notarized affidavit on Stamp Paper declaring that HUF he who is submitting the bid on behalf of HUF and he has the a uthority, power and consent given by other members to act on behalf of HUF. \u0000 The copies of MOA /AOA of the company. Company registered u \u0000 A copy of certificate of Incorporation nder companies Act 2 \u0000 A copy of Authorization/Notarized Power of Attorney issued 013 by the Company (backed by the resolution of Board of Director s) in favour of the individual to sign the bid on behalf of the co mpany and create liability against the company. \u0000 A copy of LLP agreement. LLP (Limited Liability P \u0000 A copy of Certificate of Incorporation. artnership): \u0000 A copy of Notarized Power of Attorney/Authorization issued by the LLP in favour of the individual to sign the bid on behalf o f the LLP and create liability against the LLP. Performance Guarantee a).Performance Bank Guarantee/ Performance Security, in prescribed format, from a scheduled co mmercial bank must be submitted by Seller to the Buyer within 15 days of award of contract. The value of Bank Guarantee/ Performance Security should be 5% of contract value. b. Extension of time for submission of PG beyond 15 days and up to 60 days from the date of issue of LOA may be given by the Authority who is competent to sign the contract agreement. However, a penal interest of 12% per annum shall be charged for the delay beyond 15 days, i.e. from 16th d ay after the date of issue of LOA. Further, if the 60th day happens to be a declared holiday in the c oncerned office of the Railway (buyer), submission of PG can be accepted on the next working day . In all other cases, if the bidder fails to submit the requisite PG even after 60 days from the date o f issue of LOA, the contract is liable to be terminated. c. In case contract is terminated, railway (buyer) shall be entitled to forfeit Earnest Money Deposit and other dues payable against that contract. In case a bidder has not submitted Earnest Money D eposit on the strength of their registration as a Start-up recognized by Department of Industrial Po",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 9,
+      "quote": "licy and Promotion (DIPP) under Ministry of Commerce and Industry, DIPP shall be informed to this effect. d. In continuation to (c) above other firms who are exempted from EMD. In case of their failure to d eposit PBG within stipulated time, the concerned governing body of MSME firms, other firms availi ng exemption from EMD as stipulated under “Earnest Money” Clause shall be informed to this effe ct. e. The failed bidder shall be debarred from participating in re-bidding for that work. . 7. Service & Support Dedicated /toll Free Telephone No. for Service Support : BIDDER/OEM must have Dedicated/toll Free Telephone No. for Service Support. 8. Payment PAYMENT OF SALARIES AND WAGES: Service Provider is required to pay Salaries / wages of contracted staff deployed at buyer location first i.e. on their own and then claim payment from Buyer alongwith all statutory documents like, PF, ESIC etc. as well as the bank statement of payment done to staff. 9. Forms of EMD and PBG Successful Bidder can submit the Performance Security in the form of Fixed Deposit Receipt also (besides PBG which is allowed as per GeM GTC). FDR should be made out or pledged in the name of Rakesh Kumar A/C (Name of the Seller). The bank should certify on it that the deposit can be withdrawn only on the demand or with the sanction of the pledgee. For release of Security Deposit, the FDR will be released in favour of bidder by the Buyer after making endorsement on the back of the FDR duly signed and stamped along with covering letter. Successful Bidder has to upload scanned copy of the FDR document in place of PBG and has to ensure delivery of hard copy of Original FDR to the Buyer within 15 days of award of contract.",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10206800"
+    },
+    {
+      "field": "quantity",
+      "page": null,
+      "quote": "Public GeM listing quantity: 1",
+      "source_url": "https://bidplus.gem.gov.in/all-bids"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

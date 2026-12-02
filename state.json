@@ -1,16 +1,16 @@
 {
   "page": 1257,
   "complete": false,
-  "status": "succeeded",
+  "status": "failed",
   "source_total": 42264,
   "note": "Imported actual source observations; cloud traversal starts from page1 for conservative coverage.",
-  "last_run_at": "2026-12-02T03:01:50.086749+00:00",
-  "error": null,
-  "source_checked_at": "2026-12-02T03:12:09.130840+00:00",
+  "last_run_at": "2026-12-02T03:12:46.066267+00:00",
+  "error": "PortalError",
+  "source_checked_at": "2026-12-02T03:14:28.952208+00:00",
   "source_health": {
-    "status": "reachable",
+    "status": "unavailable",
     "stage": "http",
-    "http_status": 200
+    "http_status": 503
   },
   "source_runtime": "cloudflare-workers",
   "newest_refresh_complete": false,
@@ -29,9 +29,10 @@
   "last_run_kind": "documents",
   "last_documents_success_at": "2026-12-02T03:12:09.130826+00:00",
   "document_batch": {
-    "attempted": 78,
-    "downloaded": 77,
-    "failed": 1,
-    "source_failures": 1
-  }
+    "attempted": 3,
+    "downloaded": 0,
+    "failed": 3,
+    "source_failures": 3
+  },
+  "error_message": "The document source remains unavailable after bounded transport attempts; retry the batch later."
 }

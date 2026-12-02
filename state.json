@@ -1,12 +1,12 @@
 {
   "page": 1257,
   "complete": false,
-  "status": "failed",
+  "status": "succeeded",
   "source_total": 42264,
   "note": "Imported actual source observations; cloud traversal starts from page1 for conservative coverage.",
-  "last_run_at": "2026-12-01T12:36:06.509124+00:00",
-  "error": "PortalError",
-  "source_checked_at": "2026-12-01T12:38:05.461376+00:00",
+  "last_run_at": "2026-12-02T01:49:31.492865+00:00",
+  "error": null,
+  "source_checked_at": "2026-12-02T01:59:50.288692+00:00",
   "source_health": {
     "status": "reachable",
     "stage": "http",
@@ -25,14 +25,13 @@
   "last_success_at": "2026-11-30T01:40:27.098695+00:00",
   "newest_refresh_watermark": "2026-11-15T09:57:42.107791+00:00",
   "newest_refresh_last_complete_at": "2026-11-22T21:22:29.344830+00:00",
-  "mode": "collection",
-  "last_run_kind": "collection",
-  "last_documents_success_at": "2026-12-01T04:27:29.154625+00:00",
+  "mode": "documents",
+  "last_run_kind": "documents",
+  "last_documents_success_at": "2026-12-02T01:59:50.288678+00:00",
   "document_batch": {
-    "attempted": 49,
-    "downloaded": 45,
-    "failed": 4,
-    "source_failures": 4
-  },
-  "error_message": "Cloud source request failed with HTTP 503."
+    "attempted": 78,
+    "downloaded": 76,
+    "failed": 2,
+    "source_failures": 2
+  }
 }

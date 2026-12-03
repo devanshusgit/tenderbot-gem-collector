@@ -5,9 +5,9 @@
   "tender_id": "GEM/2026/R/777286",
   "title": "2112L1B10100681A0,2112L1B10100682A0,2112L1B11000010A0,2112L1B11100010A0,2112L1B10200020A0,2112L1B10",
   "description": "2112L1B10100681A0,2112L1B10100682A0,2112L1B11000010A0,2112L1B11100010A0,2112L1B10200020A0,2112L1B10300020A0,2112L1B10400070A0,2112L1B10400111A0,2112L1B10400112A0,2112L1B10900021A0,2112L1B10900022A0,2112L1B1060002001,2112L1B1060002002,2112L1B1060002003,2112L1B1060002004,2112L1B1060002005,2112L1B01000220A0,2112L1B01000270A0,2112L1B31000091A0,2112L1B31000092A0,2112L1B31000100A0,2112L1B31000111A0,2112L1B31000112A0,2112L1B31000370A0,2112L1B37200040A0,2112L1B50000090A0,2112L1B50000110A0,2112L1B50000120A0,2112L1B32200080A0,2112L1B33300010A0,2112L1B42500050A0,2112L1B02300010A0,2112L1B02400010A0,2112L1B01700010A0,2112L1B32100020A0,2112L1B32200050A0,2112L1B32200060A0,2112L1B32200070A0,2112L1B50000100A0,2112L1B20600011A0,2112L1B20700011A0,2112L1G10100010AA2,2112L1G11000051AA,2112L1G11000052AA,2112L1G11000061AA,2112L1G11000062AA,2112L1G11000030A1,2112L1B20400010A01,2112L1B20400010A02,2112L1B20400021A0,2112L1B20400022A0,2112L1B20400040A01,2112L1B20400040A02,2112L1B01000350A0,2112L1B01000170A0,2112L1B22600030A0,2112L9B0050",
-  "organisation": "Department of Defence Production",
-  "ministry": "Ministry of Defence",
-  "department": "Department of Defence Production",
+  "organisation": "Bharat Earth Movers Limited (beml)",
+  "ministry": "Ministry Of Defence",
+  "department": "Department Of Defence Production",
   "portal_name": "GeM",
   "state": [],
   "city": [],
@@ -25,8 +25,18 @@
   "listing_url": "https://bidplus.gem.gov.in/all-bids",
   "documents": [
     {
-      "name": "Original GeM bid document",
+      "name": "Original GeM reverse auction document",
       "url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "name": "GEM/2026/B/8221630",
+      "url": "https://bidplus.gem.gov.in/showbidDocument/10105396",
+      "page": 2
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261126",
+      "page": 2
     }
   ],
   "tags": [
@@ -34,5 +44,92 @@
   ],
   "source_fetched_at": "2026-11-29T11:08:05.840Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "ra_start_at": "2026-11-27T13:00:00+05:30",
+  "auto_extension": "If any seller submits the offer price during last 30 minutes of RA end time, then RA will be automatically extended for next 30 minutes from the last participation time. There is no limit on such RA extension cycle.",
+  "mse_exemption": "MSE Exemption for Years of Experience and Turnover: No",
+  "startup_exemption": "Startup Exemption for Years of Experience and Turnover: No",
+  "originating_bid_reference": "GEM/2026/B/8221630",
+  "source_document_fetched_at": "2026-12-03T07:26:49.070737+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "76b9adcc0c284f2bbc99229a0a56df5d3db6fee1c7724c0e1c9ff908da9cd180",
+  "document_pages": 2,
+  "eligibility": [
+    "MSE Exemption for Years of Experience and Turnover: No (GeM PDF, p. 2)",
+    "Startup Exemption for Years of Experience and Turnover: No (GeM PDF, p. 2)"
+  ],
+  "consignees": [],
+  "technical_specifications": [],
+  "buyer_added_terms": [],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "RA Number: GEM/2026/R/777286",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "originating_bid_reference",
+      "page": 2,
+      "quote": "Please refer to Bid document of GEM/2026/B/8221630",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "ra_start_at",
+      "page": 1,
+      "quote": "RA Start Date/Time: 27-11-2026 13:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "RA End Date/Time: 30-11-2026 13:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Defence",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Department Of Defence Production",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Bharat Earth Movers Limited (beml)",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 105",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "auto_extension",
+      "page": 2,
+      "quote": "Auto Extension: If any seller submits the offer price during last 30 minutes of RA end time, then RA will be automatically extended for next 30 minutes from the last participation time. There is no limit on such RA extension cycle.",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "mse_exemption",
+      "page": 2,
+      "quote": "MSE Exemption for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    },
+    {
+      "field": "startup_exemption",
+      "page": 2,
+      "quote": "Startup Exemption for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showradocumentPdf/10217388"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded GeM reverse auction PDF. Check the linked originating bid document for technical specifications, terms and other details, and confirm any corrigenda."
 }

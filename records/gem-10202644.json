@@ -5,8 +5,8 @@
   "tender_id": "GEM/2026/B/8305724",
   "title": "Saline Stand (V2)",
   "description": "Saline Stand (V2)",
-  "organisation": "Indian Railways",
-  "ministry": "Ministry of Railways",
+  "organisation": "Diesel Loco Modernisation Works",
+  "ministry": "Ministry Of Railways",
   "department": "Indian Railways",
   "portal_name": "GeM",
   "state": [],
@@ -14,7 +14,7 @@
   "product_category": "Saline Stand (V2)",
   "quantity": 3,
   "tender_value": null,
-  "emd_fee": null,
+  "emd_fee": 0,
   "published_at": "2026-11-24T05:24:25+05:30",
   "closing_at": "2026-11-30T18:00:00+05:30",
   "status": "active",
@@ -27,6 +27,21 @@
     {
       "name": "Original GeM bid document",
       "url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "name": "GeM procurement policy order",
+      "url": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "page": 3
+    },
+    {
+      "name": "* / As per GeM Category Specification",
+      "url": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/P78aMhiDrJFGEV5MDw_SqCCFMhSQZZBmdKbMPIWJ-hw",
+      "page": 3
+    },
+    {
+      "name": "GeM general terms and conditions",
+      "url": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261124",
+      "page": 6
     }
   ],
   "tags": [
@@ -34,5 +49,233 @@
   ],
   "source_fetched_at": "2026-11-29T19:24:36.115Z",
   "demo": false,
-  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda."
+  "detail_notice": "Public GeM listing. Value, EMD and location are not supplied by this listing; consult the original document for full terms and any corrigenda.",
+  "opening_at": "2026-12-01T18:00:00+05:30",
+  "office": "Diesel Loco Modernisation Works, Patiala",
+  "buyer_email": "amm2dmw@dmw.railnet.gov.in",
+  "emd_required": false,
+  "mse_relaxation": "MSE Relaxation for Years of Experience and Turnover: No",
+  "startup_relaxation": "Startup Relaxation for Years of Experience and Turnover: No",
+  "tender_type": "Single Packet Bid",
+  "offer_validity": "90 (Days)",
+  "source_document_fetched_at": "2026-12-03T07:46:51.661292+00:00",
+  "detail_status": "parsed",
+  "detailLoaded": true,
+  "document_parser_version": 2,
+  "document_sha256": "28dfc32a92d3af16e1e815c1beb93670b5d4e2a68889fd0a8a5119aaa74d01a8",
+  "document_pages": 6,
+  "eligibility": [
+    "MSE Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)",
+    "Startup Relaxation for Years of Experience and Turnover: No (GeM PDF, p. 1)"
+  ],
+  "consignees": [
+    {
+      "page": 4,
+      "consignee": "Shardul Kumar Dubey",
+      "address": "147003,DMW, Hospital, Patiala",
+      "quantity": 3,
+      "quantity_label": "Quantity",
+      "delivery_days": 30
+    }
+  ],
+  "technical_specifications": [
+    {
+      "page": 3,
+      "parameters": [
+        {
+          "group": "GENERAL",
+          "parameter": "Product Description",
+          "value": "Saline Stand"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Number of hooks on rod",
+          "value": "2"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Number of castor wheels",
+          "value": "4"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Number of castor brakes",
+          "value": "2"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Type of coating",
+          "value": "Epoxy powder coated"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Material of frame",
+          "value": "Mild steel"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Material of rod",
+          "value": "Stainless steel(SS 304)"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Diameter of rod in mm",
+          "value": "10 mm"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Material of base frame",
+          "value": "Mild steel"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Diameter of castors in mm",
+          "value": "50 mm"
+        },
+        {
+          "group": "PRODUCT INFORMATION",
+          "parameter": "Height adjustment of rod in mm",
+          "value": "1370 - 2340"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Compliance to Medical Device Rules (MDR) 2017 as amended till date",
+          "value": "Yes"
+        },
+        {
+          "group": "CERTIFICATIONS",
+          "parameter": "Availability of valid Medical Device license/Registration for the product issued from the competent authority defined under Drugs and Cosmetic Act 1940 and Rules made there under as amended till date",
+          "value": "Yes"
+        },
+        {
+          "group": "WARRANTY",
+          "parameter": "Warranty in years",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "buyer_added_terms": [
+    {
+      "page": 4,
+      "text": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods"
+    }
+  ],
+  "evidence": [
+    {
+      "field": "tender_id",
+      "page": 1,
+      "quote": "Bid Number: GEM/2026/B/8305724",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "closing_at",
+      "page": 1,
+      "quote": "Bid End Date/Time: 30-11-2026 18:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "opening_at",
+      "page": 1,
+      "quote": "Bid Opening Date/Time: 01-12-2026 18:00:00",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "offer_validity",
+      "page": 1,
+      "quote": "(( ))/Bid Offer Validity (From End Date): 90 (Days)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "ministry",
+      "page": 1,
+      "quote": "Ministry/State Name: Ministry Of Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "department",
+      "page": 1,
+      "quote": "Department Name: Indian Railways",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "organisation",
+      "page": 1,
+      "quote": "Organisation Name: Diesel Loco Modernisation Works",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "office",
+      "page": 1,
+      "quote": "Office Name: Diesel Loco Modernisation Works, Patiala",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "buyer_email",
+      "page": 1,
+      "quote": "Contact details of Grievance redressal: HOD Email id :cmm2@dmw.railnet.gov.in Buyer Email id: amm2dmw@dmw.railnet.gov.in",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "quantity",
+      "page": 1,
+      "quote": "Total Quantity: 3",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "description",
+      "page": 1,
+      "quote": "Item Category: Saline Stand (V2) (Q3)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "mse_relaxation",
+      "page": 1,
+      "quote": "MSE Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "startup_relaxation",
+      "page": 1,
+      "quote": "Startup Relaxation for Years of Experience and Turnover: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "tender_type",
+      "page": 1,
+      "quote": "Type of Bid: Single Packet Bid",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "emd_required",
+      "page": 2,
+      "quote": "EMD Detail / Required: No",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "emd_fee",
+      "page": 2,
+      "quote": "EMD Detail / Required: No (no EMD required)",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "technical_specifications",
+      "page": 3,
+      "quote": "Product Description: Saline Stand | Number of hooks on rod: 2 | Number of castor wheels: 4 | Number of castor brakes: 2 | Type of coating: Epoxy powder coated | Material of frame: Mild steel | Material of rod: Stainless steel(SS 304) | Diameter of rod in mm: 10 mm | Material of base frame: Mild steel | Diameter of castors in mm: 50 mm | Height adjustment of rod in mm: 1370 - 2340 | Compliance to Medical Device Rules (MDR) 2017 as amended till date: Yes | Availability of valid Medical Device license/Registration for the product issued from the competent authority defined under Drugs and Cosmetic Act 1940 and Rules made there under as amended till date: Yes | Warranty in years: 1",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "consignees",
+      "page": 4,
+      "quote": "..../S.N o. | Consignee Reporting/Officer | Address | Quantity | Delivery Days: 1 | Shardul Kumar Dubey | 147003,DMW, Hospital, Patiala | 3 | 30",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    },
+    {
+      "field": "buyer_added_terms",
+      "page": 4,
+      "quote": "1. Scope of Supply Scope of supply (Bid price to include all cost components) : Only supply of Goods",
+      "source_url": "https://bidplus.gem.gov.in/showbidDocument/10202644"
+    }
+  ],
+  "detail_warning": "These fields were extracted from the recorded original GeM PDF. Check the current notice, linked specifications, ATC and corrigenda before bidding."
 }

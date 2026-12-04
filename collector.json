@@ -1,16 +1,15 @@
 {
   "page": 1257,
   "complete": false,
-  "status": "failed",
+  "status": "blocked",
   "source_total": 42264,
   "note": "Imported actual source observations; cloud traversal starts from page1 for conservative coverage.",
-  "last_run_at": "2026-12-03T14:05:42.850527+00:00",
-  "error": "PortalError",
-  "source_checked_at": "2026-12-03T14:06:55.744733+00:00",
+  "last_run_at": "2026-12-04T07:42:44.699883+00:00",
+  "error": "GeM requires human access verification",
+  "source_checked_at": "2026-12-04T07:43:01.868674+00:00",
   "source_health": {
-    "status": "reachable",
-    "stage": "http",
-    "http_status": 200
+    "status": "blocked",
+    "stage": "http"
   },
   "source_runtime": "cloudflare-workers",
   "newest_refresh_complete": false,
@@ -25,8 +24,8 @@
   "last_success_at": "2026-11-30T01:40:27.098695+00:00",
   "newest_refresh_watermark": "2026-11-15T09:57:42.107791+00:00",
   "newest_refresh_last_complete_at": "2026-11-22T21:22:29.344830+00:00",
-  "mode": "collection",
-  "last_run_kind": "collection",
+  "mode": "documents",
+  "last_run_kind": "documents",
   "last_documents_success_at": "2026-12-03T09:15:35.597314+00:00",
   "document_batch": {
     "attempted": 11,
@@ -34,7 +33,7 @@
     "failed": 5,
     "source_failures": 5
   },
-  "error_message": "Cloud source request failed with HTTP 503.",
+  "error_message": "Cloud source access or official GeM access requires attention.",
   "enabled": true,
   "runtime": "github-actions",
   "automatic": true,
